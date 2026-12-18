@@ -3,6 +3,10 @@ id: transit-and-distance-matrix
 name: London & Brighton Transit & Distance Matrix
 parent_id: london
 location_type: Reference
+atmosphere: Operational London & Brighton transit spine — real walking, cycling, black
+  cab, Uber, Tube, Elizabeth line, and rail timings.
+secrets_here: 'Zero continuity drift across all 80 novellas: every arrival, cab ride,
+  and Brighton escape matches real UK distances.'
 ---
 
 # London & Brighton Transit & Distance Matrix (Anti-Drift Reference)

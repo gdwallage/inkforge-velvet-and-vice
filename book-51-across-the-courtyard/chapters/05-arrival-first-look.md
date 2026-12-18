@@ -1,0 +1,17 @@
+---
+chapter_number: 5
+title: Arrival & First Look
+pov: Tessa Wren (1st Person)
+tone: Window Voyeur · Streetlamp/window watching
+heat_level: 3
+setting: Marylebone / Soho flats
+sexual_activity: Masturbation at open curtains while watched
+status: outlined
+---
+
+# Chapter 05: Arrival & First Look
+
+<!-- Book 51: Across the Courtyard | Window Voyeur · Streetlamp/window watching | Marylebone / Soho flats | Heat 5/5 -->
+
+## Scene Focus
+Stepping into the venue; bar light, crowd hum, and unbroken eye contact.

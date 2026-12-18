@@ -4,51 +4,50 @@ name: Westfield Stratford City
 parent_id: london
 location_type: Venue
 lighting_kelvin: 4000K (Bright Atrium & Rooftop Bars)
-atmosphere: High-energy East London atrium overlooking the Olympic Park, buzzing with
-  late-night shoppers, casino crowds, and high-rise hotels connected directly to the
-  centre.
-where_it_is: Westfield Stratford City, Montfichet Road, E20 — adjacent to Stratford
-  International and Queen Elizabeth Olympic Park.
-appearance: Multi-tier contemporary retail mall flanked by high-rise hotels, rooftop
-  cocktail bars, and gleaming glass skybridges.
-secrets_here: Spontaneous app-swipe dates meeting for cocktails before heading straight
-  up to a connected hotel suite.
-travel_from_home: '11.2 km | Walk: N/A | Cycle: 40 min cycle | Cab/Uber: 35-48 min
-  Uber/Cab (night 22-28 min late-night) | Rail: Bond St -> Stratford (Elizabeth line,
-  16 min; Central, 22 min)'
+atmosphere: Westfield Stratford City is a vibrant, pulsating retail hub nestled in
+  East London's regenerated Olympic quarter. The air hums with the excited chatter
+  of shoppers and diners, punctuated by the occasional burst of music from one of
+  the many stores or eateries. As dusk falls, the towering skylights bathe the expansive
+  atriums in a warm glow, casting long shadows across the gleaming marble floors.
+  The scent of freshly brewed coffee mingles with the aroma of international cuisines
+  wafting from the food court. On higher levels, the gentle murmur of casino activity
+  filters through the air, enticing passersby to indulge in a little evening thrill.
+where_it_is: Stratford, adjacent to Queen Elizabeth Olympic Park in East London.
+appearance: Westfield Stratford City is an architectural marvel, with its soaring
+  glass and steel structure. The main shopping centre sprawls over five levels, connected
+  by escalators, lifts, and a central atrium topped with a striking glass dome. Surrounding
+  the retail core are three high-rise hotels, their sleek facades reflecting the ever-changing
+  East London skyline. Atop these towers, rooftop bars offer panoramic views of the
+  Olympic Park and beyond, their twinkling fairy lights and modernist seating creating
+  an inviting atmosphere long after sunset.
+secrets_here: Beyond its public face as a shopping and dining destination, Westfield
+  Stratford City harbors secrets for those in the know. Discreet entrances lead to
+  VIP gaming rooms in the casino, where high-stakes poker games and private betting
+  sessions take place away from prying eyes. The hotels offer penthouse suites ideal
+  for clandestine trysts or business deals that require a touch of luxury and complete
+  discretion.
 ---
 
 # Westfield Stratford City
 
-## Atmosphere & Sensory Palette
-High-energy East London atrium overlooking the Olympic Park, buzzing with late-night shoppers, casino crowds, and high-rise hotels connected directly to the centre.
+# Spatial & Architectural Details
+- Five levels of shopping, dining, and entertainment.
+- Central atrium with glass dome skylight.
+- Three high-rise hotels surrounding the retail core.
+- Rooftop bars offering panoramic views.
+- Discreet entrances to VIP gaming rooms in the casino.
+- Luxurious penthouse suites for private meetings or encounters. 
 
-## Location & Approach
-Westfield Stratford City, Montfichet Road, E20 — adjacent to Stratford International and Queen Elizabeth Olympic Park.
+# Sensory & Lighting Palette
+- Warm, inviting lighting throughout the shopping centre and hotels.
+- Cool, atmospheric lighting in rooftop bars and gaming areas.
+- Scents of coffee, food, and polished surfaces.
+- Sound of excited chatter, music, and occasional casino activity.
 
-## Architectural & Material Details
-Multi-tier contemporary retail mall flanked by high-rise hotels, rooftop cocktail bars, and gleaming glass skybridges.
-
-## After-Hours & Story Hooks
-Spontaneous app-swipe dates meeting for cocktails before heading straight up to a connected hotel suite.
-
-## Spatial Notes, Props & Sightlines
-- **Atmosphere:** Energetic, modern, anonymous, and fast.
-- **Props:** Rooftop terrace heaters, hotel keycards, city skyline views.
-## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
-- **Straight/Route Distance:** 11.2 km
-- **On Foot:** N/A
-- **Cycle (Lime / Santander):** 40 min cycle
-- **Uber / Black Cab:** 35-48 min Uber/Cab (daytime) · 22-28 min late-night (late night)
-- **Tube / Elizabeth Line / Rail:** Bond St -> Stratford (Elizabeth line, 16 min; Central, 22 min)
-
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** E20 1EJ (Montfichet Rd, Stratford)
-- **Nearest Stations & Drop-Offs:** Stratford (Elizabeth line 16 min from Bond St; Central/Jubilee/DLR/High Speed)
-- **Surrounding Streetscape:** Multi-tier East London retail hub connected directly to high-rise hotels and Olympic Park.
-- **Time-of-Day Rhythm & Acoustics:** Fast, modern, anonymous; popular for late rooftop drinks and connected hotel suites.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+# Props, Doors & Sightlines
+- Escalators, lifts, and glass elevators for vertical circulation.
+- Marble floors, glass walls, and steel railings throughout.
+- Comfortable seating areas for relaxation or people-watching.
+- Large digital screens displaying promotions and events.
+- Discreet doors leading to VIP areas, marked only with subtle signage.
+- Panoramic windows offering views of the Olympic Park and London skyline.
