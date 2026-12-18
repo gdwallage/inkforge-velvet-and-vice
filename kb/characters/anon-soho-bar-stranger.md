@@ -1,0 +1,34 @@
+---
+id: anon-soho-bar-stranger
+name: Anon — The Soho Bar Stranger
+first_name: Stranger
+surname: Anon
+title: Anonymous One-Night-Stand Pickup (Soho / Piccadilly)
+age: 30s
+role: Anonymous Slot (~10% of series) — Hotel Bar Pickup / No-Names Encounter
+voice_tts_id: vv_mike
+public_face: Sharp coat, whisky neat at a dim Piccadilly or Soho hotel bar; zero surnames
+  exchanged.
+secret_life: Purely anonymous, consensual one-night encounters — hotel keycard handed
+  over in silence, intense stranger chemistry, gone by 8am.
+voice: Low, unhurried stranger's voice; minimal small talk, direct eye contact.
+arc: Used for anonymous bar-pickup and roleplay-stranger stories (e.g., 09, 30, 52,
+  58, 74).
+---
+
+# Anon — The Soho Bar Stranger
+
+## Public Face
+Sharp coat, whisky neat at a dim Piccadilly or Soho hotel bar; zero surnames exchanged.
+
+## Secret Life & Desires
+Purely anonymous, consensual one-night encounters — hotel keycard handed over in silence, intense stranger chemistry, gone by 8am.
+
+## Voice
+Low, unhurried stranger's voice; minimal small talk, direct eye contact.
+
+## Arc
+Used for anonymous bar-pickup and roleplay-stranger stories (e.g., 09, 30, 52, 58, 74).
+
+## Backstory & Boundaries
+Purely anonymous (~10% of series). Sharp coat, whisky neat at a Soho or Piccadilly hotel bar — no surnames, no numbers exchanged, just a keycard and mutual appetite until 8am. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.

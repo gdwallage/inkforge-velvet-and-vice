@@ -1,0 +1,38 @@
+---
+id: london
+name: London
+parent_id: england
+location_type: City
+lighting_kelvin: 3200K (Streetlamps) / 2700K (Clubs)
+atmosphere: 'London hums at two speeds: sharp-elbowed ambition by daylight and velvet-curtained
+  anonymity after 10pm. Black cabs hiss across wet tarmac, neon spills out of Soho
+  basements, and forty floors up in Canary Wharf the river bends like dark glass beneath
+  floor-to-ceiling windows.'
+where_it_is: Greater London — spanning the West End (Mayfair, Soho, Theatreland, Piccadilly,
+  Oxford & Regent Streets), Docklands & Greenwich (Canary Wharf, The O2, ExCeL, LCY),
+  West London (Olympia, Westfield, Heathrow), Westfield Stratford, and the mainline
+  termini.
+appearance: Portland stone colonnades, red-brick Mayfair mansion blocks, curved Beaux-Arts
+  shopping facades, Victorian barrel-vaulted exhibition halls, and steel-and-glass
+  dockside towers.
+secrets_here: Unmarked members' club doors, boutique hotel connecting suites, personal-shopping
+  fitting rooms, after-hours ad-agency edit suites, and high-rise penthouses.
+---
+
+# London
+
+## Atmosphere & Sensory Palette
+London hums at two speeds: sharp-elbowed ambition by daylight and velvet-curtained anonymity after 10pm. Black cabs hiss across wet tarmac, neon spills out of Soho basements, and forty floors up in Canary Wharf the river bends like dark glass beneath floor-to-ceiling windows.
+
+## Location & Approach
+Greater London — spanning the West End (Mayfair, Soho, Theatreland, Piccadilly, Oxford & Regent Streets), Docklands & Greenwich (Canary Wharf, The O2, ExCeL, LCY), West London (Olympia, Westfield, Heathrow), Westfield Stratford, and the mainline termini.
+
+## Architectural & Material Details
+Portland stone colonnades, red-brick Mayfair mansion blocks, curved Beaux-Arts shopping facades, Victorian barrel-vaulted exhibition halls, and steel-and-glass dockside towers.
+
+## After-Hours & Story Hooks
+Unmarked members' club doors, boutique hotel connecting suites, personal-shopping fitting rooms, after-hours ad-agency edit suites, and high-rise penthouses.
+
+## Spatial Notes, Props & Sightlines
+- **Sightlines & Access:** Guest-list doors, service lifts, concierge keycards, and black-cab drop-offs.
+- **Soundscape:** Distant sirens, bass muffled behind heavy velvet curtains, heels on marble foyers, and quiet champagne corks.

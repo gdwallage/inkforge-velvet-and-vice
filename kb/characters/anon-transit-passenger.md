@@ -1,0 +1,33 @@
+---
+id: anon-transit-passenger
+name: Anon — The Last-Train / Lounge Stranger
+first_name: Traveller
+surname: Anon
+title: Anonymous Transit / Airport Lounge Encounter (LHR / LCY / Rail)
+age: 30s
+role: Anonymous Slot (~5% of series) — Heathrow, Eurostar or Late-Train Stranger
+voice_tts_id: vv_davis
+public_face: Across the aisle on the last Waterloo train, in a Heathrow First-Class
+  lounge, or boarding Eurostar at St Pancras.
+secret_life: Fleeting high-tension transit risk — brushed knees, silent carriage fingering,
+  or a 90-minute airport-hotel layover before separate flights.
+voice: Quiet, close-to-the-ear whisper.
+arc: Used for transit and airport stories (e.g., 23, 25, 78).
+---
+
+# Anon — The Last-Train / Lounge Stranger
+
+## Public Face
+Across the aisle on the last Waterloo train, in a Heathrow First-Class lounge, or boarding Eurostar at St Pancras.
+
+## Secret Life & Desires
+Fleeting high-tension transit risk — brushed knees, silent carriage fingering, or a 90-minute airport-hotel layover before separate flights.
+
+## Voice
+Quiet, close-to-the-ear whisper.
+
+## Arc
+Used for transit and airport stories (e.g., 23, 25, 78).
+
+## Backstory & Boundaries
+Purely anonymous (~5% of series). Across the aisle on the last Waterloo train, in a Heathrow First-Class lounge, or boarding Eurostar — fleeting high-adrenaline transit chemistry. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.

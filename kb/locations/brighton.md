@@ -1,0 +1,37 @@
+---
+id: brighton
+name: Brighton & Hove
+parent_id: england
+location_type: City
+lighting_kelvin: 4500K (Sea Air) / 2400K (Cocktail Bars)
+atmosphere: 'Brighton hits the moment you step out of the station: gulls wheeling
+  overhead, salt tang in the air, and an immediate, infectious sense that nobody here
+  is keeping score. Regency cream terraces glow warm gold at sunset while Kemptown''s
+  bars spill laughter and bass onto the street.'
+where_it_is: Brighton & Hove, East Sussex — 55 minutes south of London Victoria or
+  London Bridge, stretching from Brighton Palace Pier and the Lanes east into Kemptown.
+appearance: Sweeping Grade I cream-stucco Regency crescents with wrought-iron balconies,
+  steep narrow Lanes packed with independent boutiques, shingle beaches, and intimate
+  boutique seafront hotels.
+secrets_here: Spontaneous weekend getaways, LGBTQ+ club nights in Kemptown, open-balcony
+  sea-breeze mornings, and unapologetic queer/FFM exploration away from London work
+  circles.
+---
+
+# Brighton & Hove
+
+## Atmosphere & Sensory Palette
+Brighton hits the moment you step out of the station: gulls wheeling overhead, salt tang in the air, and an immediate, infectious sense that nobody here is keeping score. Regency cream terraces glow warm gold at sunset while Kemptown's bars spill laughter and bass onto the street.
+
+## Location & Approach
+Brighton & Hove, East Sussex — 55 minutes south of London Victoria or London Bridge, stretching from Brighton Palace Pier and the Lanes east into Kemptown.
+
+## Architectural & Material Details
+Sweeping Grade I cream-stucco Regency crescents with wrought-iron balconies, steep narrow Lanes packed with independent boutiques, shingle beaches, and intimate boutique seafront hotels.
+
+## After-Hours & Story Hooks
+Spontaneous weekend getaways, LGBTQ+ club nights in Kemptown, open-balcony sea-breeze mornings, and unapologetic queer/FFM exploration away from London work circles.
+
+## Spatial Notes, Props & Sightlines
+- **Balconies & Windows:** Tall French doors opening onto narrow iron balconies overlooking the Channel.
+- **Atmosphere:** Loose-limbed, sun-warmed, celebratory, and fiercely welcoming.
