@@ -1,0 +1,12 @@
+# kb/plotlines — Cross-Cutting Threads (*Velvet and Vice*)
+
+- [The Black-Ribbon Notebook (Eighty Nights Before Thirty)](black-ribbon-notebook-eighty-nights.md) (Series-Wide (Books 1–80))
+- [Progressive Kink Escalation (Vanilla -> Deep Fetish)](progressive-escalation-vanilla-to-hardcore.md) (Series-Wide (Phases I–VIII))
+- [Callum Reid — The 'What If Casual Stops Being Enough?' Thread](callum-reid-fwb-to-love-spark.md) (On/Off Romantic Spark (Books 17, 50, 74, 75, 79, 80))
+- [Marcus Sterling — Boardroom Rivalry & Glass-Tower Heat](marcus-sterling-canary-wharf-rivalry.md) (On/Off Rivalry Spark (Books 16, 18, 39, 73, 79))
+- [Julian Cross — Mount Street Library & High-Protocol Surrender](julian-cross-mayfair-velvet-protocol.md) (Recurring Dom Thread (Books 34, 36, 38, 42, 46))
+- [Camille Vance — Theatreland, Shibari & Brighton Kemptown Escapes](camille-vance-brighton-queer-orbit.md) (Sapphic & Switch Thread (Books 21, 24, 25, 30, 49, 57))
+- [Sebastian Kerr — ExCeL Boat Show, O2 VIP & MMF Sharing](sebastian-kerr-excel-yacht-sharing.md) (FWB & Sharing Thread (Books 53, 55, 56, 77))
+- [Theo Bellamy & Elena Alverez — Olympia Lens, Lingerie & Latex](theo-and-elena-olympia-couture-gaze.md) (Glamour & Material Fetish Thread (Books 26, 27, 52, 65, 71))
+- [Dominic Mercer — Holland Park Slow Craft & Trust-Built Anal](dominic-mercer-tantric-and-slow-anal.md) (Age-Gap Mentor Thread (Books 4, 9, 61, 62))
+- [Anonymous London Encounters (~15-20% Bar Pickups, Tinder & Transit)](anonymous-pickups-swipes-and-transit.md) (Anonymous / No-Strings Thread (Books 11, 12, 19, 28, 29))
