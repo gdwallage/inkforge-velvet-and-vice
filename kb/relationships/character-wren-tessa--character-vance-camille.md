@@ -13,4 +13,18 @@ secret_dynamic: Mutual switch play, silk shibari, Brighton weekends, and FFM pai
 power_balance: Balanced switch dynamic — whoever ties first sets the night's pace.
 ---
 
-Theatreland & Kemptown creative collaborators. Mutual switch play, silk shibari, Brighton weekends, and FFM pairings. Balanced switch dynamic — whoever ties first sets the night's pace.
+# Tessa Wren ↔ Camille Vance
+
+## Public Cover
+Theatreland & Kemptown creative collaborators.
+
+## Private & Sexual Dynamic
+Mutual switch play, silk shibari, Brighton weekends, and FFM pairings.
+
+## Power Balance & Emotional Undercurrent
+Balanced switch dynamic — whoever ties first sets the night's pace.
+
+## Logistics, Meeting Spots & Boundaries
+- **Usual Orbit:** Coordinated around Tessa's Marylebone/Soho schedule, Mayfair Velvet suites, Canary Wharf, Olympia/ExCeL, or Brighton weekends.
+- **Discretion & Rules:** No unapproved photos, strict adult consent, and clear separation from Tessa's daytime ad-agency pitch decks.
+- **Aftercare & Exit:** Black cab or Uber home to Chiltern Street (or espresso and sourdough if staying until 8am).

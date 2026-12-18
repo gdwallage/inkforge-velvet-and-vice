@@ -13,4 +13,18 @@ secret_dynamic: High-protocol D/s suites and five-star hotel rooms.
 power_balance: Access by invitation and black cab.
 ---
 
-Client dinners and Velvet Club suites. High-protocol D/s suites and five-star hotel rooms. Access by invitation and black cab.
+# Tessa Wren ↔ Mayfair
+
+## Public Cover
+Client dinners and Velvet Club suites.
+
+## Private & Sexual Dynamic
+High-protocol D/s suites and five-star hotel rooms.
+
+## Power Balance & Emotional Undercurrent
+Access by invitation and black cab.
+
+## Logistics, Meeting Spots & Boundaries
+- **Usual Orbit:** Coordinated around Tessa's Marylebone/Soho schedule, Mayfair Velvet suites, Canary Wharf, Olympia/ExCeL, or Brighton weekends.
+- **Discretion & Rules:** No unapproved photos, strict adult consent, and clear separation from Tessa's daytime ad-agency pitch decks.
+- **Aftercare & Exit:** Black cab or Uber home to Chiltern Street (or espresso and sourdough if staying until 8am).

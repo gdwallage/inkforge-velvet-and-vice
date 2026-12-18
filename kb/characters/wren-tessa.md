@@ -52,3 +52,18 @@ Self-authored protagonist across all 80 standalone stories in Velvet and Vice (V
 - **Dress Sense:** Sharp high-low mix — tailored blazers over silk camisoles, cashmere crewnecks, leather trousers, Louboutin heels for Mayfair dinners, and matching silk/lace underneath every single day (*"even if nobody sees it, I know it's there"*).
 - **Scents:** Daytime: *Jo Malone Wood Sage & Sea Salt* or *Baccarat Rouge 540*; Evening: *Tom Ford Lost Cherry*; Home: espresso, *Diptyque Baies*, cedarwood, and rain on wool.
 - **Home, Pet & Neighbours:** Lives in Flat 3B on Chiltern Street, Marylebone with **Bramble** (her judgemental slate-grey British Shorthair cat). Friendly with **Mrs. Patel** downstairs (parcel-keeper and lemon-drizzle baker), **Arthur & Ben** across the landing (wine & Brighton tips), and **Noel** the daytime porter.
+## Physical Presence, Wardrobe & Signature Scents
+- **Appearance:** 5'9" in bare feet, 6'1" in her favourite four-inch black patent Louboutin So Kate courts; athletic-hourglass build kept sharp by 6:45am Regent's Park 5k runs and twice-weekly Soho reformer Pilates. Long dark chestnut hair (usually twisted up in a tortoiseshell claw clip during morning emails and loose over bare shoulders at night), warm amber-hazel eyes, and a faint half-inch childhood scar along her left collarbone.
+- **Daytime Wardrobe:** Tailored Max Mara or Joseph wool blazers (camel, charcoal, espresso) over ivory or black ribbed silk camisoles, vintage high-waist Levi's 501s or butter-soft leather trousers, gold Mejuri hoops, and a leather Mulberry Bayswater holding her 14-inch MacBook Pro, lip balm, and spare silk hair ties.
+- **Evening & Club Wardrobe:** Backless silk slip dresses, sheer seamed Wolford stockings under tailored trench coats, velvet bodysuits, and matching underwear every single day (Agent Provocateur, Bluebella, La Perla — emerald, oxblood, midnight black).
+- **Scents:** Daytime: *Jo Malone Wood Sage & Sea Salt* or *Maison Francis Kurkdjian Baccarat Rouge 540*; Evening: *Tom Ford Lost Cherry* mixed with skin warmth and rain on wool.
+
+## Daily Vanilla Schedule & Habits
+- **06:45–08:15:** Regent's Park 5k loop, hot rainfall shower (Aesop *Resurrection*, Oribe hair oil), Sage oat flat white and sourdough with smashed avocado, chilli oil, or smoked salmon & poached eggs while Bramble supervises from the marble worktop.
+- **08:45–18:30:** Walks 15 minutes south down Marylebone High Street into Soho (Wren & Co. on Wardour Street) or takes the Elizabeth line from Bond Street to Canary Wharf / ExCeL / Heathrow. Runs pitch decks, brand shoots at Olympia, and VIP guest lists.
+- **19:00–Late:** Client dinners in Mayfair/Piccadilly, theatre openings on Shaftesbury Avenue, or quiet nights on her olive Chesterfield writing at the kitchen island with cold Chablis or a Hendrick's & tonic.
+
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).

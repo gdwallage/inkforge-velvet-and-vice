@@ -32,3 +32,16 @@ Anchors age-gap, tantric, and slow-anal stories in Volumes V, VI, VII, VIII (44,
 
 ## Backstory & Boundaries
 47, West London brutalist architect. Unhurried, deeply attentive older mentor who introduces Tessa to tantric breathwork, warm-oil endurance, and patient, trust-built anal craft. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.
+## Physical Presence, Wardrobe & Signature Scents
+- **Appearance:** 47, 6'0", salt-and-pepper beard trimmed close, calm posture, warm calloused hands used to architectural models and drawing boards.
+- **Wardrobe:** Charcoal linen shirts, unlined cashmere jackets, tortoiseshell glasses.
+- **Scent:** *Aesop Hwyl* (cypress, frankincense, smoked oak) and warm almond massage oil.
+
+## Home Base, Haunts & Etiquette
+- **Residence:** Brutalist concrete-and-oak townhouse in Holland Park / West London (15 min Tube from Bond St), featuring a sunken fireplace and heated massage table in the garden studio.
+- **Shared Dynamic & Boundaries:** Unhurried mentor energy — prioritizes breathwork, slow warming, patience, and zero rush.
+
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).

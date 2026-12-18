@@ -1,0 +1,6 @@
+# 2. London & Brighton Operational Realism (Anti-Drift Reference)
+
+- **Cab & Ride-Hailing Rules:** Black cabs (iconic TX4/TXe) hail on Marylebone High St, Oxford St, Regent St, Piccadilly, and Soho corners; Uber pickups work best from side streets (Chiltern St, Wardour St, Mount St mews). Always respect real transit times in `00-transit-and-distance-matrix.md`.
+- **Tube & Elizabeth Line:** Bond Street (8 min walk from Tessa's flat) connects directly to Canary Wharf (13 min), Custom House/ExCeL (20 min), Stratford (16 min), and Heathrow (30 min) on the air-conditioned Elizabeth line. Baker Street (6 min walk) connects Bakerloo/Jubilee/Circle/H&C. Night Tube runs Friday & Saturday nights on Central, Jubilee, Northern, Piccadilly, and Victoria lines.
+- **Brighton Escapes:** Southern / Thameslink fast trains from London Victoria or London Bridge reach Brighton in 55–62 minutes; Kemptown (St James's St & Marine Parade) is a 6-minute cab or 18-minute seafront walk from the station.
+- **Currency, Licensing & Weather:** Sterling (£), UK 24-hour/12-hour conventions, real pub closing times (11pm–midnight) vs private members' clubs / Kemptown queer venues (2am–3am), and believable British seasons.

@@ -31,3 +31,7 @@ Leads primal and endurance stories in Volumes V, VII, VIII (50, 63, 64, 69, 73).
 
 ## Backstory & Boundaries
 27, Shoreditch creative director at Tessa's agency. Tattooed, playful, primal switch — biting collarbones, woodland chases, lazy Sunday mornings, and the most dangerous on/off 'could this be love?' FWB in Tessa's orbit. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).

@@ -13,4 +13,18 @@ secret_dynamic: Late-night members' clubs, boutique hotels, and agency edit suit
 power_balance: Tessa knows every back door.
 ---
 
-Her ad agency and daily nightlife orbit. Late-night members' clubs, boutique hotels, and agency edit suites. Tessa knows every back door.
+# Tessa Wren ↔ Soho
+
+## Public Cover
+Her ad agency and daily nightlife orbit.
+
+## Private & Sexual Dynamic
+Late-night members' clubs, boutique hotels, and agency edit suites.
+
+## Power Balance & Emotional Undercurrent
+Tessa knows every back door.
+
+## Logistics, Meeting Spots & Boundaries
+- **Usual Orbit:** Coordinated around Tessa's Marylebone/Soho schedule, Mayfair Velvet suites, Canary Wharf, Olympia/ExCeL, or Brighton weekends.
+- **Discretion & Rules:** No unapproved photos, strict adult consent, and clear separation from Tessa's daytime ad-agency pitch decks.
+- **Aftercare & Exit:** Black cab or Uber home to Chiltern Street (or espresso and sourdough if staying until 8am).

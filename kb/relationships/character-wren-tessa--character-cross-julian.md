@@ -14,4 +14,18 @@ power_balance: Julian leads inside the suite; Tessa holds the safeword and intel
   parity outside.
 ---
 
-Discreet Mayfair social acquaintances at Velvet. High-protocol blindfold, restraint, and seven-round edging sessions. Julian leads inside the suite; Tessa holds the safeword and intellectual parity outside.
+# Tessa Wren ↔ Julian Cross
+
+## Public Cover
+Discreet Mayfair social acquaintances at Velvet.
+
+## Private & Sexual Dynamic
+High-protocol blindfold, restraint, and seven-round edging sessions.
+
+## Power Balance & Emotional Undercurrent
+Julian leads inside the suite; Tessa holds the safeword and intellectual parity outside.
+
+## Logistics, Meeting Spots & Boundaries
+- **Usual Orbit:** Coordinated around Tessa's Marylebone/Soho schedule, Mayfair Velvet suites, Canary Wharf, Olympia/ExCeL, or Brighton weekends.
+- **Discretion & Rules:** No unapproved photos, strict adult consent, and clear separation from Tessa's daytime ad-agency pitch decks.
+- **Aftercare & Exit:** Black cab or Uber home to Chiltern Street (or espresso and sourdough if staying until 8am).

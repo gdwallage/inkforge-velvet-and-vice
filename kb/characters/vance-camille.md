@@ -33,3 +33,16 @@ Leads sapphic and switch stories in Volumes I, II, III, IV, and VIII (02, 07, 20
 
 ## Backstory & Boundaries
 31, West End & Kemptown cabaret producer. Smokey-eyed, theatrical, split between Soho and Brighton. Expert in silk shibari, switch dynamics, and joyful sapphic/FFM exploration with zero jealousy. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.
+## Physical Presence, Wardrobe & Signature Scents
+- **Appearance:** 31, 5'6", olive skin, dark bob cut sharp at the collarbone, expressive dark eyes lined with kohl, dancer's posture.
+- **Wardrobe:** Asymmetric black silk tops, tailored wide-leg trousers, vintage velvet dinner jackets, and ankle boots with silver buckles.
+- **Scent:** *Diptyque Philosykos* (fig leaf and cedar) with backstage rosewater mist.
+
+## Home Base, Haunts & Etiquette
+- **Residence:** Splits her week between a small top-floor flat off Brewer Street in Soho (3 minutes from Tessa's agency) and a sun-lit Regency terrace in Kemptown, Brighton (55 minutes from Victoria).
+- **Shared Dynamic & Boundaries:** Fluent in Japanese silk shibari (always keeps EMT shears beside the bed), loves Kemptown queer cabaret bars, and shifts effortlessly between tying Tessa and surrendering under Tessa's hands.
+
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).

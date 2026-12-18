@@ -32,3 +32,7 @@ Appears in Theatreland, retail, and FFM stories in Volumes III, IV, VI (26, 34, 
 
 ## Backstory & Boundaries
 26, West End stage actress. Electric Theatreland energy; shares dressing-room quickies, Westfield fitting-room thrills, and playful FFM evenings. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).

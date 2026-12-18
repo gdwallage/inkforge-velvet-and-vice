@@ -13,4 +13,18 @@ secret_dynamic: Hotwife/stag watching, connecting hotel suites, and orchestrated
 power_balance: Oliver orchestrates the room; Tessa commands the spotlight.
 ---
 
-Mayfair hedge-fund host of discreet lifestyle evenings. Hotwife/stag watching, connecting hotel suites, and orchestrated swaps. Oliver orchestrates the room; Tessa commands the spotlight.
+# Tessa Wren ↔ Oliver Ashford
+
+## Public Cover
+Mayfair hedge-fund host of discreet lifestyle evenings.
+
+## Private & Sexual Dynamic
+Hotwife/stag watching, connecting hotel suites, and orchestrated swaps.
+
+## Power Balance & Emotional Undercurrent
+Oliver orchestrates the room; Tessa commands the spotlight.
+
+## Logistics, Meeting Spots & Boundaries
+- **Usual Orbit:** Coordinated around Tessa's Marylebone/Soho schedule, Mayfair Velvet suites, Canary Wharf, Olympia/ExCeL, or Brighton weekends.
+- **Discretion & Rules:** No unapproved photos, strict adult consent, and clear separation from Tessa's daytime ad-agency pitch decks.
+- **Aftercare & Exit:** Black cab or Uber home to Chiltern Street (or espresso and sourdough if staying until 8am).

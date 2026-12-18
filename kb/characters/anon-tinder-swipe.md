@@ -31,3 +31,7 @@ Used for spontaneous app-hookup stories across Volumes III, V, VI.
 
 ## Backstory & Boundaries
 Purely anonymous (~5% of series). 11pm Tinder/Hinge match within one mile — straight to a boutique hotel or flat for a high-heat quickie with zero morning strings. All scenes strictly 18+ consenting adults, narrated in Tessa Wren's 1st-person ('I') voice.
+## Continuity & Consent Anchors
+- **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
+- **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
+- **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
