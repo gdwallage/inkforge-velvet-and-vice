@@ -13,6 +13,9 @@ appearance: Clustered glass skyscrapers, marble atriums, underground cocktail ba
   and high-rise residential penthouses with floor-to-ceiling curtain walls.
 secrets_here: Marcus Sterling's corner office after the boardroom empties, moving
   glass-elevator risks, and skyline window sex.
+travel_from_home: '10.2 km | Walk: N/A | Cycle: 38 min cycle | Cab/Uber: 32-45 min
+  Uber/Cab (night 20-26 min late-night) | Rail: Bond St -> Canary Wharf (Elizabeth
+  line, 13 min; Jubilee, 19 min)'
 ---
 
 # Canary Wharf
@@ -32,3 +35,14 @@ Marcus Sterling's corner office after the boardroom empties, moving glass-elevat
 ## Spatial Notes, Props & Sightlines
 - **Props:** Mahogany conference tables, keycard lifts, floor-to-ceiling glass overlooking the Thames bend.
 - **Tension:** Bright city skyline vs. dark uncurtained glass.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 10.2 km
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** 38 min cycle
+- **Uber / Black Cab:** 32-45 min Uber/Cab (daytime) · 20-26 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> Canary Wharf (Elizabeth line, 13 min; Jubilee, 19 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

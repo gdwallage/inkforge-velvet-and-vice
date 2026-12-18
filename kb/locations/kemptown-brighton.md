@@ -15,6 +15,9 @@ appearance: Narrow four-storey terraced townhouses with basement cabaret bars, v
 secrets_here: Pride and queer nightlife, sapphic flirtation with Camille Vance, backstage
   cabaret dressing rooms, and loud, unhurried mornings in high-ceilinged seafront
   rooms.
+travel_from_home: '87.5 km | Walk: N/A (18 min from Brighton Stn) | Cycle: 6 min from
+  Brighton Stn | Cab/Uber: 6-9 min cab from Brighton Stn (night 4-6 min cab) | Rail:
+  Train to Brighton Stn (55-60 min) + 18 min seafront walk / 6 min Uber'
 ---
 
 # Kemptown (LGBTQ+ Quarter)
@@ -34,3 +37,14 @@ Pride and queer nightlife, sapphic flirtation with Camille Vance, backstage caba
 ## Spatial Notes, Props & Sightlines
 - **Key Props:** Velvet corner booths, basement stage curtains, heavy sash windows overlooking Marine Parade.
 - **Lighting:** 2400K warm amber bulbs mixed with magenta and cyan neon spill.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 87.5 km
+- **On Foot:** N/A (18 min from Brighton Stn)
+- **Cycle (Lime / Santander):** 6 min from Brighton Stn
+- **Uber / Black Cab:** 6-9 min cab from Brighton Stn (daytime) · 4-6 min cab (late night)
+- **Tube / Elizabeth Line / Rail:** Train to Brighton Stn (55-60 min) + 18 min seafront walk / 6 min Uber
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

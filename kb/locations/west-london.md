@@ -32,3 +32,7 @@ Dominic Mercer's brutalist concrete-and-oak home, Olympia's fashion/erotica/phot
 ## Spatial Notes, Props & Sightlines
 - **Contrast:** Quiet leafy streets hiding soundproofed studios and candlelit basements.
 - **Access:** Central, District, Piccadilly, and Elizabeth lines.
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

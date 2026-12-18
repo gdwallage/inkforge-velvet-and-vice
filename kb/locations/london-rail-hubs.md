@@ -32,3 +32,7 @@ Last-train carriage risks, station-hotel rendezvous, and spontaneous weekend dep
 ## Spatial Notes, Props & Sightlines
 - **Soundscape:** Departure chimes, hiss of brakes, heels clicking across stone concourses.
 - **Props:** First-Class tickets, overnight bags, champagne bars.
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

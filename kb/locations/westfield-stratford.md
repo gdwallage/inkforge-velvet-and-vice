@@ -13,6 +13,9 @@ appearance: Multi-tier contemporary retail mall flanked by high-rise hotels, roo
   cocktail bars, and gleaming glass skybridges.
 secrets_here: Spontaneous app-swipe dates meeting for cocktails before heading straight
   up to a connected hotel suite.
+travel_from_home: '11.2 km | Walk: N/A | Cycle: 40 min cycle | Cab/Uber: 35-48 min
+  Uber/Cab (night 22-28 min late-night) | Rail: Bond St -> Stratford (Elizabeth line,
+  16 min; Central, 22 min)'
 ---
 
 # Westfield Stratford City
@@ -32,3 +35,14 @@ Spontaneous app-swipe dates meeting for cocktails before heading straight up to 
 ## Spatial Notes, Props & Sightlines
 - **Atmosphere:** Energetic, modern, anonymous, and fast.
 - **Props:** Rooftop terrace heaters, hotel keycards, city skyline views.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 11.2 km
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** 40 min cycle
+- **Uber / Black Cab:** 35-48 min Uber/Cab (daytime) · 22-28 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> Stratford (Elizabeth line, 16 min; Central, 22 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

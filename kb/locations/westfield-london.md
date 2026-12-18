@@ -12,6 +12,9 @@ appearance: Vast contemporary glass-and-steel shopping destination anchored by T
   Village luxury wing (Louboutin, Agent Provocateur, Tiffany).
 secrets_here: Fitting-room risks with Elena Alverez or Sienna Locke, champagne-fuelled
   shopping dates, and valet departures.
+travel_from_home: '5.6 km | Walk: N/A (70 min) | Cycle: 21 min cycle | Cab/Uber: 20-30
+  min Uber/Cab (night 13-17 min late-night) | Rail: Bond St -> Shepherd''s Bush (Central,
+  11 min)'
 ---
 
 # Westfield London (White City)
@@ -31,3 +34,14 @@ Fitting-room risks with Elena Alverez or Sienna Locke, champagne-fuelled shoppin
 ## Spatial Notes, Props & Sightlines
 - **Props:** Heavy velvet fitting-room curtains, three-way mirrors, silk shopping bags, and discreet side exits.
 - **Lighting:** 4000K bright luxury retail.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 5.6 km
+- **On Foot:** N/A (70 min)
+- **Cycle (Lime / Santander):** 21 min cycle
+- **Uber / Black Cab:** 20-30 min Uber/Cab (daytime) · 13-17 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> Shepherd's Bush (Central, 11 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

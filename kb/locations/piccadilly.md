@@ -13,6 +13,9 @@ appearance: Portland stone hotel facades, gilded lobbies, mahogany-panelled cock
   bars, and glass-roofed Victorian shopping arcades.
 secrets_here: Classic 'stranger at the bar' pickups, anonymous keycard handoffs, connecting
   hotel suites, and late-night champagne rendezvous.
+travel_from_home: '1.5 km | Walk: 18 min walk | Cycle: 7 min cycle | Cab/Uber: 9-15
+  min Uber/Cab (night 5-7 min late-night) | Rail: Baker St -> Piccadilly Circus (Bakerloo,
+  6 min)'
 ---
 
 # Piccadilly & St James's
@@ -32,3 +35,14 @@ Classic 'stranger at the bar' pickups, anonymous keycard handoffs, connecting ho
 ## Spatial Notes, Props & Sightlines
 - **Lighting:** 2700K chandelier and brass table-lamp pools leaving corner booths in flattering half-shadow.
 - **Props:** Heavy brass room keys, leather bar stools, cut-crystal tumblers.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 1.5 km
+- **On Foot:** 18 min walk
+- **Cycle (Lime / Santander):** 7 min cycle
+- **Uber / Black Cab:** 9-15 min Uber/Cab (daytime) · 5-7 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Baker St -> Piccadilly Circus (Bakerloo, 6 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

@@ -13,6 +13,9 @@ appearance: Classical Wren stonework, riverside promenades, boutique spa hotels,
   glass-balconied peninsula flats.
 secrets_here: Private spa steam-room encounters, quiet riverside flats, and post-concert
   nights spilling out of The O2.
+travel_from_home: '11.5 km | Walk: N/A | Cycle: 42 min cycle | Cab/Uber: 35-50 min
+  Uber/Cab (night 22-28 min late-night) | Rail: Bond St -> North Greenwich (Jubilee,
+  22 min)'
 ---
 
 # Greenwich & Peninsula
@@ -32,3 +35,14 @@ Private spa steam-room encounters, quiet riverside flats, and post-concert night
 ## Spatial Notes, Props & Sightlines
 - **Sensory:** River breeze, warm stone, steam and cedarwood in spa suites.
 - **Access:** Jubilee line to North Greenwich or Thames Clipper boat.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 11.5 km
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** 42 min cycle
+- **Uber / Black Cab:** 35-50 min Uber/Cab (daytime) · 22-28 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> North Greenwich (Jubilee, 22 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

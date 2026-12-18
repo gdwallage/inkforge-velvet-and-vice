@@ -12,6 +12,9 @@ appearance: Grand Gothic clocktower and ironwork hotel facade paired with sleek 
   glass platforms and Granary Square canalside.
 secrets_here: Champagne-bar pickups, spontaneous Paris Eurostar weekends, and candlelit
   St Pancras suites.
+travel_from_home: '2.4 km | Walk: 30 min walk | Cycle: 10 min cycle | Cab/Uber: 12-18
+  min Uber/Cab (night 7-9 min late-night) | Rail: Baker St -> King''s Cross St Pancras
+  (H&C/Circle/Met, 6 min)'
 ---
 
 # King's Cross & St Pancras
@@ -30,3 +33,14 @@ Champagne-bar pickups, spontaneous Paris Eurostar weekends, and candlelit St Pan
 
 ## Spatial Notes, Props & Sightlines
 - **Props:** Eurostar First-Class seats, champagne flutes, Gothic arched windows.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 2.4 km
+- **On Foot:** 30 min walk
+- **Cycle (Lime / Santander):** 10 min cycle
+- **Uber / Black Cab:** 12-18 min Uber/Cab (daytime) · 7-9 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Baker St -> King's Cross St Pancras (H&C/Circle/Met, 6 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

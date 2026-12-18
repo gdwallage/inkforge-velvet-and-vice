@@ -13,6 +13,9 @@ appearance: Curved Portland stone colonnades, wrought-iron Juliet balconies, gle
   flagship boutiques, and discreet side-street doorways.
 secrets_here: Elena Alverez's couture lingerie & latex showroom, private fittings
   after closing time, and champagne-fuelled sapphic encounters.
+travel_from_home: '1.0 km | Walk: 12 min walk | Cycle: 5 min cycle | Cab/Uber: 7-12
+  min Uber/Cab (night 4-6 min late-night) | Rail: Baker St -> Oxford Circus (Bakerloo,
+  3 min)'
 ---
 
 # Regent Street
@@ -32,3 +35,14 @@ Elena Alverez's couture lingerie & latex showroom, private fittings after closin
 ## Spatial Notes, Props & Sightlines
 - **Textures:** Sheer seamed stockings, liquid latex, silk robes, and cold brass clothing rails.
 - **Lighting:** 3500K warm architectural uplighting through tall arched windows.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 1.0 km
+- **On Foot:** 12 min walk
+- **Cycle (Lime / Santander):** 5 min cycle
+- **Uber / Black Cab:** 7-12 min Uber/Cab (daytime) · 4-6 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Baker St -> Oxford Circus (Bakerloo, 3 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

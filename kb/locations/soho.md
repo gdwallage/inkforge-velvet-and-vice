@@ -14,6 +14,9 @@ appearance: Narrow four-storey Georgian brick terraces, neon-lit doorways, steep
   lounges.
 secrets_here: After-hours agency edit suites, Soho boutique hotel rooms for 11pm Tinder
   swipes, private bar booths, and spontaneous cocktail-bar pickups.
+travel_from_home: '1.2 km | Walk: 15 min walk | Cycle: 6 min cycle | Cab/Uber: 8-14
+  min Uber/Cab (night 5-7 min late-night) | Rail: Bond St -> Tottenham Ct Rd (Elizabeth/Central,
+  2 min)'
 ---
 
 # Soho
@@ -33,3 +36,14 @@ After-hours agency edit suites, Soho boutique hotel rooms for 11pm Tinder swipes
 ## Spatial Notes, Props & Sightlines
 - **Sightlines:** Frosted basement windows, heavy brass knockers, narrow attic skylights.
 - **Pace:** Fast, flirtatious, zero judgement, and walkable to Piccadilly or Mayfair in five minutes.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 1.2 km
+- **On Foot:** 15 min walk
+- **Cycle (Lime / Santander):** 6 min cycle
+- **Uber / Black Cab:** 8-14 min Uber/Cab (daytime) · 5-7 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> Tottenham Ct Rd (Elizabeth/Central, 2 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

@@ -12,6 +12,9 @@ appearance: The vast white tensioned-fabric dome housing the arena, Indigo venue
   bars, and multi-level hospitality suites.
 secrets_here: Tessa and Sebastian Kerr's VIP hospitality boxes, backstage artist corridors,
   and late-night promoter after-parties.
+travel_from_home: '11.8 km | Walk: N/A | Cycle: 44 min cycle | Cab/Uber: 35-50 min
+  Uber/Cab (night 22-28 min late-night) | Rail: Bond St -> North Greenwich (Jubilee,
+  22 min)'
 ---
 
 # The O2 Arena & Peninsula
@@ -31,3 +34,14 @@ Tessa and Sebastian Kerr's VIP hospitality boxes, backstage artist corridors, an
 ## Spatial Notes, Props & Sightlines
 - **Props:** Lanyards, frosted VIP lounge glass, leather sofas, and soundproofed heavy doors.
 - **Energy:** High-volume, adrenaline-soaked, and effortlessly glamorous.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 11.8 km
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** 44 min cycle
+- **Uber / Black Cab:** 35-50 min Uber/Cab (daytime) · 22-28 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bond St -> North Greenwich (Jubilee, 22 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

@@ -13,6 +13,8 @@ appearance: Monumental department-store stone facades, towering illuminated disp
   windows, marble escalators, and hidden VIP personal-shopping floors.
 secrets_here: Private after-hours styling appointments, locked fitting-room quickies,
   and luxury lingerie try-ons turning physical.
+travel_from_home: '0.6 km | Walk: 8 min walk | Cycle: 3 min cycle | Cab/Uber: 5-8
+  min Uber/Cab (night 3-4 min late-night) | Rail: Walk south down Marylebone Lane'
 ---
 
 # Oxford Street
@@ -32,3 +34,14 @@ Private after-hours styling appointments, locked fitting-room quickies, and luxu
 ## Spatial Notes, Props & Sightlines
 - **Props:** Three-way full-length mirrors, velvet curtains, heavy wooden hangers, and soft fitting-room ottomans.
 - **Contrast:** Public bustle metres away behind locked frosted glass.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 0.6 km
+- **On Foot:** 8 min walk
+- **Cycle (Lime / Santander):** 3 min cycle
+- **Uber / Black Cab:** 5-8 min Uber/Cab (daytime) · 3-4 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Walk south down Marylebone Lane
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

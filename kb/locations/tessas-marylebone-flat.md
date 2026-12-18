@@ -29,6 +29,8 @@ secrets_here: 'Tessa''s private home base for spontaneous post-date nights, morn
   wand, almond massage oil), the bottom cedar wardrobe drawer (Agent Provocateur,
   Bluebella, seamed stockings), and the kitchen island where she writes her stories
   late at night in a cashmere robe with a cold glass of Chablis.'
+travel_from_home: '0.0 km (Home Base) | Walk: 0 min | Cycle: 0 min | Cab/Uber: 0 min
+  (night 0 min) | Rail: Baker St (6 min walk) / Bond St (8 min walk)'
 ---
 
 # Tessa's Flat — Chiltern Street, Marylebone (W1)
@@ -49,3 +51,14 @@ secrets_here: 'Tessa''s private home base for spontaneous post-date nights, morn
 - **Pet — Bramble:** A plump, slate-grey British Shorthair cat with copper eyes who sleeps on Tessa's cashmere jumpers, demands salmon scraps at 7am, and stares judgementally at morning-after guests from the velvet armchair.
 - **Flat 2B (Below) — Mrs. Patel:** Retired classical violinist in her 70s who takes in Tessa's Net-a-Porter parcels, leaves warm lemon drizzle cake on the hall bench, and never bats an eye at late-night footsteps.
 - **Flat 3A (Across the Landing) — Arthur & Ben:** Late-30s couple (a Savile Row cutter and a Mayfair art dealer) who share spare bottles of Chablis on the landing and trade weekend Brighton recommendations.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 0.0 km (Home Base)
+- **On Foot:** 0 min
+- **Cycle (Lime / Santander):** 0 min
+- **Uber / Black Cab:** 0 min (daytime) · 0 min (late night)
+- **Tube / Elizabeth Line / Rail:** Baker St (6 min walk) / Bond St (8 min walk)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

@@ -13,6 +13,9 @@ appearance: Edwardian stone theatres with gilded canopies, narrow brick cut-thro
   Georgian townhouse clubs, and flagship stone shopping arcades.
 secrets_here: Post-show adrenaline, private theatre boxes, discreet Soho and Mayfair
   hotel suites, and backstage VIP hospitality.
+travel_from_home: '1.2 km | Walk: 15 min walk | Cycle: 6 min cycle | Cab/Uber: 8-14
+  min Uber/Cab (night 5-7 min late-night) | Rail: Bakerloo / Central / Jubilee / Elizabeth
+  lines'
 ---
 
 # The West End
@@ -32,3 +35,14 @@ Post-show adrenaline, private theatre boxes, discreet Soho and Mayfair hotel sui
 ## Spatial Notes, Props & Sightlines
 - **Transitions:** Thirty seconds from crowded neon pavement into dead-quiet velvet-lined corridors.
 - **Wardrobe & Scent:** Cashmere coats, Dior/Tom Ford, champagne and rain.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 1.2 km
+- **On Foot:** 15 min walk
+- **Cycle (Lime / Santander):** 6 min cycle
+- **Uber / Black Cab:** 8-14 min Uber/Cab (daytime) · 5-7 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Bakerloo / Central / Jubilee / Elizabeth lines
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

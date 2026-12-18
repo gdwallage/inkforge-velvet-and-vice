@@ -16,6 +16,9 @@ appearance: Sweeping Grade I cream-stucco Regency crescents with wrought-iron ba
 secrets_here: Spontaneous weekend getaways, LGBTQ+ club nights in Kemptown, open-balcony
   sea-breeze mornings, and unapologetic queer/FFM exploration away from London work
   circles.
+travel_from_home: '86.0 km (53 mi) | Walk: N/A | Cycle: N/A | Cab/Uber: 95-130 min
+  car (night 85-100 min car) | Rail: Victoria -> Brighton (55-60 min fast train) or
+  London Bridge -> Brighton (62 min)'
 ---
 
 # Brighton & Hove
@@ -35,3 +38,14 @@ Spontaneous weekend getaways, LGBTQ+ club nights in Kemptown, open-balcony sea-b
 ## Spatial Notes, Props & Sightlines
 - **Balconies & Windows:** Tall French doors opening onto narrow iron balconies overlooking the Channel.
 - **Atmosphere:** Loose-limbed, sun-warmed, celebratory, and fiercely welcoming.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 86.0 km (53 mi)
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** N/A
+- **Uber / Black Cab:** 95-130 min car (daytime) · 85-100 min car (late night)
+- **Tube / Elizabeth Line / Rail:** Victoria -> Brighton (55-60 min fast train) or London Bridge -> Brighton (62 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).

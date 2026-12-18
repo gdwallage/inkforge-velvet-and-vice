@@ -13,6 +13,9 @@ appearance: Sweeping glass terminal concourses, discreet luxury airline lounges 
   private daybeds and shower suites, and connected five-star terminal hotels.
 secrets_here: Layover hotel quickies, First-Class lounge showers, and anonymous transit-stranger
   encounters before international flights.
+travel_from_home: '27.0 km | Walk: N/A | Cycle: N/A | Cab/Uber: 45-65 min Uber/Cab
+  (night 30-38 min late-night) | Rail: Paddington Heathrow Express (15 min) or Bond
+  St Elizabeth line (30 min)'
 ---
 
 # London Heathrow Airport (LHR)
@@ -32,3 +35,14 @@ Layover hotel quickies, First-Class lounge showers, and anonymous transit-strang
 ## Spatial Notes, Props & Sightlines
 - **Props:** Lounge shower suites, frosted glass doors, roller bags, and runway views at dusk.
 - **Tension:** Boarding clocks ticking down.
+## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
+- **Straight/Route Distance:** 27.0 km
+- **On Foot:** N/A
+- **Cycle (Lime / Santander):** N/A
+- **Uber / Black Cab:** 45-65 min Uber/Cab (daytime) · 30-38 min late-night (late night)
+- **Tube / Elizabeth Line / Rail:** Paddington Heathrow Express (15 min) or Bond St Elizabeth line (30 min)
+
+## Continuity & Anti-Drift Rules
+- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
+- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
+- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
