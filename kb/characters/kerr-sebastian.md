@@ -45,3 +45,8 @@ Leads sharing, yacht-show, and travel stories in Volumes III, IV, and VIII (25, 
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+Raised in Sydney near Manly Beach, Sebastian moved to London at twenty-four after running superyacht charter hospitality in Palma and Monaco. Now thirty, he runs VIP hospitality decks for the London Boat Show at ExCeL, sponsor boxes at The O2, and pop-up summer terraces along the Royal Docks — living in a light-filled dockside apartment fifteen minutes from London City Airport.
+
+## Private Life, Haunts & Chemistry With Tessa
+Sebastian and Tessa are co-promoters and effortless friends-with-benefits: sun-warmed, zero-ego, and always ready to split a bottle of chilled Sauvignon Blanc on an empty yacht deck after the exhibition hall clears. He is Tessa's most trusted partner for MMF sharing (bringing in vetted friends with zero jealousy or awkwardness) and spontaneous Friday-afternoon flights out of LCY to Barcelona or Paris, treating every encounter like a shared adventure.

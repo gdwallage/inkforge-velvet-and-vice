@@ -36,3 +36,8 @@ Appears in Theatreland, retail, and FFM stories in Volumes III, IV, VI (26, 34, 
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+Trained at RADA and cast straight into West End drama and musical leads on Shaftesbury Avenue at twenty-three, Sienna Locke is twenty-six, fearless, and fuelled by post-curtain-call adrenaline. Tessa handles her opening-night press and red-carpet styling.
+
+## Private Life, Haunts & Chemistry With Tessa
+Between matinee and evening shows, or after champagne-soaked Theatreland parties, Sienna pulls Tessa into locked dressing rooms, Westfield designer fitting rooms, or Cotswolds garden hedges — thriving on near-discovery thrills and joyful FFM nights.

@@ -46,3 +46,8 @@ Leads sapphic and switch stories in Volumes I, II, III, IV, and VIII (02, 07, 20
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+Raised in Bristol by a French stage-designer mother and an English jazz-trumpeter father, Camille trained in contemporary dance at Laban before realising at twenty-three that she had a sharper instinct for producing shows than auditioning for them. By thirty-one she had co-produced three hit West End cabaret-theatre revues on Shaftesbury Avenue and bought a sun-lit Regency flat in Brighton's Kemptown so she could wake up to sea air three days a week.
+
+## Private Life, Haunts & Chemistry With Tessa
+Camille met Tessa backstage at a Theatreland opening-night gala Tessa was promoting; within two weeks they were sharing late-night Negronis in Soho and slipping down to Brighton on Friday evenings. Expert in silk shibari (she always keeps EMT shears in her bedside drawer) and effortlessly switch-fluent, Camille brings zero possessiveness to their connection — equally happy tying Tessa's wrists to a Regency bedpost, surrendering under Tessa's hands, or inviting a third partner into a Kemptown seafront suite. Between scenes they gossip about West End casting, eat fish and chips on Marine Parade, and walk barefoot along the shingle at dawn.

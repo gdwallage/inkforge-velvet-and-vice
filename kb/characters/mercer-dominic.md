@@ -45,3 +45,8 @@ Anchors age-gap, tantric, and slow-anal stories in Volumes V, VI, VII, VIII (44,
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+Born in Edinburgh and educated at the Architectural Association in Bedford Square, Dominic Mercer spent fifteen years designing concrete-and-oak galleries in Zurich, Tokyo, and West London. Widowed quietly at forty after his wife's long illness, he rebuilt his life around slow craft — restoring vintage mid-century furniture, cooking elaborate Sunday dinners in his Holland Park brutalist townhouse, and practising tantric breathwork.
+
+## Private Life, Haunts & Chemistry With Tessa
+He met Tessa when she hired his studio space for an exclusive Mayfair-to-West-London watch launch. At forty-seven, with a neatly trimmed salt-and-pepper beard, warm calloused hands, and *Aesop Hwyl* on his collar, Dominic is the antithesis of rushed London hookups. He keeps a heated massage table in his garden studio stocked with warm sweet-almond oil and teaches Tessa patience: 40-minute tantric sessions, unhurried full-body mapping, and trust-built slow anal play where every breath and inch is checked without breaking mood.

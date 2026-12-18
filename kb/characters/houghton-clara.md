@@ -36,3 +36,8 @@ Appears in club and femdom stories across Volumes II, III, IV, VIII (16, 17, 22,
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+A former couture milliner who designed hats for Ascot and West End productions before opening Velvet behind an unmarked black door in Mayfair at thirty-one, Clara Houghton knows half of London's creatives, financiers, and discreet lifestyle couples by their first names and private preferences.
+
+## Private Life, Haunts & Chemistry With Tessa
+Poised, commanding, and impeccably fair, Clara runs Velvet's strict no-camera etiquette, hosts invitation-only femdom salons, and occasionally invites Tessa into FFM keyholder evenings or stage-sofa exhibition nights. Between events she and Tessa meet for midweek matcha and gossip in Mayfair.

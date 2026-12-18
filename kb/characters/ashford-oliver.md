@@ -35,3 +35,8 @@ Anchors stag/vixen and swinger stories in Volume IV (31, 35, 36, 38).
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+A thirty-seven-year-old City hedge-fund manager with a townhouse in Belgravia and a penchant for five-star Piccadilly hotel suites, Oliver discovered early in his lifestyle-club years that nothing excites him more than watching a confident woman take centre stage while he orchestrates the room.
+
+## Private Life, Haunts & Chemistry With Tessa
+Suave, generous, and obsessively respectful of consent, Oliver books connecting Piccadilly suites for hotwife/stag evenings, audio-voyeurism games through half-open doors, and vetted couple-swap parties where Tessa always sets the rules.

@@ -46,3 +46,8 @@ Anchors camera, mirror, and lingerie stories in Volumes III and VII (21, 24, 27,
 - **Age & Consent:** Strictly 18+ consenting adult; all encounters in *Velvet and Vice* involve clear mutual appetite, negotiated boundaries/safewords where kink applies, and zero non-consensual harm.
 - **POV Rule:** Always experienced and narrated through Tessa Wren's **1st-Person ('I')** voice.
 - **Transit Consistency:** Arrival/departure times must match the London & Brighton Transit & Distance Matrix (`kb/locations/00-transit-and-distance-matrix.md`).
+## Full Biographical History & London Roots
+Theo grew up above his father's framing shop in Crouch End, picked up a battered Leica M6 at sixteen, and assisted editorial photographers in Milan and Paris before opening his own daylight studio in a converted Shoreditch warehouse at twenty-nine. He first photographed Tessa when she was twenty-one for a Regent Street swimwear lookbook — even then, they laughed more between frames than anyone else on set.
+
+## Private Life, Haunts & Chemistry With Tessa
+Today Theo shoots major fashion weeks and hosts private boudoir workshops at Olympia London's photography expos. Lean, observant, smelling of *Le Labo Santal 33* and espresso, he has a gift for making women feel electric in front of a lens without ever crossing a line uninvited. With Tessa, their easy friendship evolved into an unapologetic FWB arrangement built around camera gaze, two-way mirror booths, seamed stockings, and daylight loft shoots where the posing gradually gives way to explicit skin-on-skin play. Every intimate frame stays strictly encrypted on an air-gapped drive in his studio safe.
