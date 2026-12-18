@@ -9,3 +9,8 @@
   2. **Escalation & Negotiation (25%):** Verbal/physical boundary-pushing, clothes coming off, anticipation.
   3. **Core Explicit Set-Piece(s) (45%):** Grounded, anatomically accurate, rhythm-varied sexual action matching the story's assigned activity & kink.
   4. **Peak & Aftermath / Aftercare (15%):** Climax, physical decompression, and a sharp closing beat.
+
+## Mandatory Story & Book Bookends
+Every story (and every Volume collection) must close with a short, first-person **"Black-Ribbon Notebook" bookend** containing:
+1. **What Has Happened:** A crisp, honest recap of the encounter(s) — who, where, what crossed a new boundary, and any shift in Tessa's FWB/romantic orbit.
+2. **What Tessa Learnt:** A sharp, self-aware takeaway in Tessa's voice (never moralising or preachy — an insight about her own appetite, trust, power, London life, or what she wants to try next).

@@ -41,6 +41,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 09 | **The Older Architect** | Slow, confident seduction & authoritative pace | Age Gap (28/47) | Experienced mentor, poise | 1st Person (Tessa) | Holland Park townhouse | 4/5 |
 | 10 | **Three Times Before Dawn** | Multi-orgasmic marathon with water breaks | Endurance Romance | Multiple climaxes, exhaustion | 1st Person (Tessa) | Cotswolds cottage (Paddington) | 4/5 |
 
+
+**Bookend — What Has Happened:** Tessa settles into her newly independent Marylebone life (3B Chiltern Street with Bramble), rediscovers unhurried vanilla pleasure, Sunday-morning spooning, reunion trains, warm almond-oil massage, and slow tantric breathwork with Dominic Mercer and familiar lovers.
+**Bookend — What Tessa Learnt:** Sex without performance anxiety or a jealous partner watching the clock feels completely different — slow, attentive touch isn't 'boring vanilla', it's the foundation that makes her curious to push further.
+
 ### Volume II — Cocktails, Swipes & Locked Doors *(Spontaneous Dates, Workplace Tension & First Public Risks)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
@@ -54,6 +58,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 18 | **Glass Elevator** | Skirt-hike handjob & desperate kiss | Urban Risk | Moving glass lift, timer | 1st Person (Tessa) | Canary Wharf tower | 4/5 |
 | 19 | **Last Train Car** | Skirt-lifted fingering & quiet climax | Transit Risk | Anonymous stranger, silence | 1st Person (Tessa) | Late Waterloo train | 4/5 |
 | 20 | **The Hotel Concierge** | Uniform roleplay & late-night room service | Roleplay Erotica | Service-to-dominance flip | 1st Person (Tessa) | St Pancras Grand Hotel | 5/5 |
+
+
+**Bookend — What Has Happened:** Tessa steps out of her flat into London's spontaneous after-hours circuit — Piccadilly bar pickups, an 11pm Tinder swipe in Soho, a Westfield fitting-room quickie, late Waterloo trains, and explosive after-hours Canary Wharf boardroom tension with Marcus Sterling.
+**Bookend — What Tessa Learnt:** Anonymity and public-risk adrenaline sharpen desire fast, and sparring with Marcus in glass offices isn't just work rivalry — he gets under her skin in ways a one-night swipe never does.
 
 ### Volume III — Brighton, Silk & Sapphic Nights *(Queer Awakening, Lingerie & Voyeuristic Sparks)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
@@ -69,6 +77,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 29 | **Watch Me Finish** | Mutual masturbation across a hotel room | Voyeur / Playful | Directed self-pleasure | 1st Person (Tessa) | Boutique suite (Stratford) | 5/5 |
 | 30 | **The Double-Ended Night** | Strap-on / double-ended dildo & shared rhythm | Sapphic Toy Play | Synchronized thrusting | 1st Person (Tessa) | Regent St / Soho flat | 5/5 |
 
+
+**Bookend — What Has Happened:** Through Camille Vance's Kemptown world, Elena Alverez's Regent Street atelier, and Theo Bellamy's Olympia lens, Tessa explores her first full sapphic nights, Brighton seafront weekends, silk shibari, stockings, and camera-gaze exhibitionism.
+**Bookend — What Tessa Learnt:** Desire doesn't fit in one neat heterosexual box — being watched, styled, and touched by women who know every curve wakes up a bold, playful confidence she wants to keep exploring.
+
 ### Volume IV — Blindfolds, Ties & First Surrender *(Sensory Play, Light Bondage & Teasing)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
@@ -82,6 +94,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 38 | **Unwrapped** | Slow unbinding aftercare & tender missionary | Aftercare Focus | Subdrop care, warm tea | 1st Person (Tessa) | Mount Street morning | 4/5 |
 | 39 | **Three Hours Tied** | Timed restraint, denial & desperate release | Psychological Kink | Clockwork teasing | 1st Person (Tessa) | Canary Wharf penthouse | 5/5 |
 | 40 | **Feather and Steel** | Spreader bar, feather teasing & deep thrusting | Structured BDSM | Contrast play, anticipation | 1st Person (Tessa) | Velvet dungeon suite | 5/5 |
+
+
+**Bookend — What Has Happened:** Moving from soft cashmere wrist ties in Marylebone to Julian Cross's Mount Street library and Velvet's suites, Tessa experiences white-leather blindfolds, ice and wax, remote-controlled dinner teasing, and seven-round edging.
+**Bookend — What Tessa Learnt:** Letting go of control in the hands of someone who genuinely listens — and backs every edge with warm aftercare — doesn't make her weak; it quietens the noise in her head completely.
 
 ### Volume V — Collar, Crop & Brat-Taming *(D/s Protocol, Praise, Obedience & Impact)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
@@ -97,6 +113,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 49 | **The Switch's Turn** | Mid-scene power flip: Tessa takes the crop | Switch Erotica | Role reversal, mutual dominance | 1st Person (Tessa) | Camille's Soho loft | 5/5 |
 | 50 | **The Auctioned Hour** | Consensual charity-ball "highest bidder" scene | Fantasy Roleplay | Mock ownership, high stakes | 1st Person (Tessa) | Mayfair ballroom suite | 5/5 |
 
+
+**Bookend — What Has Happened:** Tessa tests real D/s protocol, praise kink, Alistair Thorne's over-the-knee brat-taming in Temple chambers, leather crops at Velvet, and even flips the dynamic to take the crop herself with Camille.
+**Bookend — What Tessa Learnt:** She loves pushing a dominant partner's buttons just to feel the boundary snap back — and discovering she can switch and hold power herself changes how she sees every room she walks into.
+
 ### Volume VI — Windows, Stages & Shared Suites *(Exhibitionism, Voyeurism, Threesomes & Hotwife)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
@@ -110,6 +130,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 58 | **The Hotel Keycard** | Arranged stranger encounter while partner listens | Stag & Vixen | Audio voyeurism, next room | 1st Person (Tessa) | Piccadilly connecting suites | 5/5 |
 | 59 | **Her Husband's Watch** | Hotwife sex while Oliver watches from armchair | Hotwife / Stag | Compersion, voyeur gaze | 1st Person (Tessa) | Belgravia / Piccadilly suite | 5/5 |
 | 60 | **Four Hands on Silk** | Couple-swap / soft-to-full foursome | Swinger / Lifestyle | Negotiation, partner swap | 1st Person (Tessa) | Mayfair townhouse party | 5/5 |
+
+
+**Bookend — What Has Happened:** Tessa steps onto bigger stages: open-curtain courtyard play, Olympia mirror booths, Velvet's open-front stage, Sebastian Kerr's ExCeL Boat Show MMF yacht nights, Kemptown FFM trios, and Oliver Ashford's Piccadilly hotwife suites.
+**Bookend — What Tessa Learnt:** Sharing attention without jealousy feels electric when everyone is generous — yet watching other men and couples also makes her notice who she actually misses when the room empties.
 
 ### Volume VII — Anal Craft, Denial & Femdom Control *(Deep Taboo Acts, Ruined Orgasms & Keyholding)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
@@ -125,6 +149,10 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 69 | **The Cuckold's Errand** | Clean-up & teasing denial after staged date | Cuckold / Humiliation | Reclaimed power, Oliver | 1st Person (Tessa) | Piccadilly suite | 5/5 |
 | 70 | **The Private Tutor** | Desk-side teasing & thighs-apart domination | Power Roleplay | Mentor/student inversion | 1st Person (Tessa) | Bloomsbury library | 4/5 |
 
+
+**Bookend — What Has Happened:** Guided by Dominic Mercer's patience, Tessa masters slow, trust-built anal play, endures ruined orgasms and wand overstimulation with Elena, and steps into Mistress boots alongside Clara Houghton for keyholding and cuckold play.
+**Bookend — What Tessa Learnt:** Patience unlocks intensities she used to think were impossible, and holding the key — deciding *when* and *whether* someone else gets release — is every bit as intoxicating as surrendering.
+
 ### Volume VIII — Deep Hardcore, Primal & Total Fetish *(Extreme Edge, DP, Latex, Primal CNC & Finale)*
 | # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
@@ -138,3 +166,6 @@ What links all 80 stories is **not** a crime mystery — it is **Tessa's own app
 | 78 | **Reverse Harem Night** | Three men, Tessa — paced multi-round play | Group / Stamina | Complete attention, O2/VIP | 1st Person (Tessa) | Mayfair private suite | 5/5 |
 | 79 | **Cum-Marked & Claimed** | Breeding fantasy & possessive hold | Primal / Breeding | Internal finish, Callum/Marcus | 1st Person (Tessa) | Rain-lashed cottage | 5/5 |
 | 80 | **Last Call at Velvet** | Closing-night finale: notebook locked, full circle | Series Finale | Choice between freedom & love | 1st Person (Tessa) | Velvet Club at 3am | 5/5 |
+
+**Bookend — What Has Happened:** Tessa goes all the way into liquid latex, filthy dirty talk, Callum Reid's primal chases and collarbone bites, total mummification, DP, a Velvet reverse-harem night, and finally closes the black-ribbon notebook at 3am.
+**Bookend — What Tessa Learnt:** Eighty nights taught her she doesn't need to apologise for wanting everything — vanilla, filthy, tender, or extreme — and now she knows exactly who she wants beside her when the club doors lock and the sun comes up over Chiltern Street.
