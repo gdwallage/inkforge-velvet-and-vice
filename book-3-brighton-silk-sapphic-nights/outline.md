@@ -3,7 +3,7 @@ book_id: book-3-brighton-silk-sapphic-nights
 series_id: velvet-and-vice
 book_number: 3
 title: Brighton, Silk & Sapphic Nights
-target_words: 50000
+target_words: 38000
 status: draft
 published: false
 adult_content: true

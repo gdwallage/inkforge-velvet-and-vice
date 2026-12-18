@@ -3,7 +3,7 @@ book_id: book-5-collar-crop-brat-taming
 series_id: velvet-and-vice
 book_number: 5
 title: Collar, Crop & Brat-Taming
-target_words: 50000
+target_words: 38000
 status: draft
 published: false
 adult_content: true

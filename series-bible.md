@@ -9,7 +9,7 @@ status: active
 # Series Bible: Velvet and Vice (80-Story Progressive Escalation)
 
 > **Author & Protagonist (Self-Authored 1st-Person "I"):** Tessa Wren (28, She/Her, single, Marylebone-based ex-model turned Senior Account Director & luxury event promoter)
-> **Format:** 80 Standalone NSFW Erotic Short Stories (3,500–7,000 words each), structured as **8 Progressive Volumes × 10 Stories** moving from **ultra-vanilla heterosexual romance** to **deep hardcore fetish & kink**.
+> **Format:** 80 Standalone NSFW Erotic Short Stories (3,500–4,200 words (Novella plan: ~38,000w per 10-story Book) each), structured as **8 Progressive Volumes × 10 Stories** moving from **ultra-vanilla heterosexual romance** to **deep hardcore fetish & kink**.
 
 ---
 

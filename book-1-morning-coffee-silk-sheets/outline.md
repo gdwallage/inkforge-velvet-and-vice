@@ -3,7 +3,7 @@ book_id: book-1-morning-coffee-silk-sheets
 series_id: velvet-and-vice
 book_number: 1
 title: Morning Coffee & Silk Sheets
-target_words: 50000
+target_words: 38000
 status: draft
 published: false
 adult_content: true

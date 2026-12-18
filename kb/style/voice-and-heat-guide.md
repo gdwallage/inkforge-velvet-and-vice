@@ -4,7 +4,7 @@
 - **Heat Scale:**
   - `4/5 (Steamy / Sensual Explicit)`: Full explicit anatomy and acts, paced with emotional/psychological build-up and unhurried sensory detail.
   - `5/5 (Unfiltered / High-Heat Explicit)`: Raw, multi-act explicit scenes with dirty talk, kink mechanics, visceral rhythm, and zero fade-to-black.
-- **Story Structure (3,500-7,000 words):**
+- **Story Structure (3,500-4,200 words (Novella plan: ~38,000w per 10-story Book)):**
   1. **Hook & Tension (15%):** Drop straight into the dynamic, rule, or setting.
   2. **Escalation & Negotiation (25%):** Verbal/physical boundary-pushing, clothes coming off, anticipation.
   3. **Core Explicit Set-Piece(s) (45%):** Grounded, anatomically accurate, rhythm-varied sexual action matching the story's assigned activity & kink.

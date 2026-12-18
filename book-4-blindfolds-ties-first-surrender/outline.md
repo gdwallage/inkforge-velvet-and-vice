@@ -3,7 +3,7 @@ book_id: book-4-blindfolds-ties-first-surrender
 series_id: velvet-and-vice
 book_number: 4
 title: Blindfolds, Ties & First Surrender
-target_words: 50000
+target_words: 38000
 status: draft
 published: false
 adult_content: true

@@ -3,7 +3,7 @@ book_id: book-6-windows-stages-shared-suites
 series_id: velvet-and-vice
 book_number: 6
 title: Windows, Stages & Shared Suites
-target_words: 50000
+target_words: 38000
 status: draft
 published: false
 adult_content: true
