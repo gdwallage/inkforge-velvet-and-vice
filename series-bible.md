@@ -1,163 +1,140 @@
 ---
 series_id: velvet-and-vice
 title: Velvet and Vice
-genre: NSFW Erotic Short Stories / Anthology / Kink & Romance
-setting: England -> London (West End, Soho, Mayfair, Canary Wharf, Greenwich, O2, ExCeL, Olympia, Westfields, Rail Termini, LHR/LCY) & Brighton (LGBTQ+ Coastal Retreats)
+genre: NSFW Erotic Short Stories / Anthology / Progressive Kink Escalation
+setting: England -> London (Marylebone, West End, Soho, Mayfair, Canary Wharf, Greenwich, O2, ExCeL, Olympia, Westfields, Rail Termini, LHR/LCY) & Brighton (LGBTQ+ Coastal Retreats)
 status: active
 ---
 
-# Series Bible: Velvet and Vice (80-Story Master Anthology)
+# Series Bible: Velvet and Vice (80-Story Progressive Escalation)
 
-> **Author Persona:** Tessa Wren (28, She/Her, single, London-based ex-model turned advertising executive & luxury event promoter)
-> **Format:** Standalone NSFW Erotic Short Stories (3,500-7,000 words each), organized into **8 Volumes x 10 Stories = 80 Distinct Concepts**.
-> **Research Grounding:** Built from a 24-cluster `pgvector` semantic scan across **1.35M+ embedded research chunks** (erotic novels, kink manuals, couples guides, dark romance, and adult transcripts).
-
----
-
-## 1. Series Architecture, Tone & Story Formula
-- **Core Genre Identity:** Near pure-play **"mummy porn" / high-heat female-gaze erotica** — unapologetic, glamorous, guilty-pleasure escapism built to keep women readers coming back story after story.
-- **No Heavy Mystery or Long Crime Plots:** Unlike *Suburban Secrets*, Tessa's world has **no murder mysteries, blackmail ledgers, or multi-book crime arcs**. Every story is a standalone slice of her young, free, single London & Brighton life — spontaneous dates, backstage thrills, VIP suites, app swipes, and friends-with-benefits.
-- **Light Recurring Threads (FWBs & Slow-Burn Romance Potential):**
-  - **Purely Anonymous (~15-20%):** One-night-stand bar pickups, 11pm Tinder/Hinge swipes, or airport/train strangers with zero strings.
-  - **Friends With Benefits & Regulars (~60%):** Familiar faces (Sebastian Kerr, Theo Bellamy, Elena Alverez, Alistair Thorne, Clara Houghton, Oliver Ashford) who know exactly what Tessa likes.
-  - **On/Off Love-Story Spark (~20%):** Recurring chemistry with **Callum Reid**, **Julian Cross**, **Marcus Sterling**, and **Camille Vance** — carrying just enough *"what if we stopped pretending this is casual?"* tension to hook readers emotionally without slowing down the heat.
-
-### Pacing & Craft Rules for Every Story
-- **Strict POV Rule (Self-Authored):** **100% First-Person ('I')** — Tessa Wren is both the author and main protagonist in every story.
-- **No generic openings:** Start *in media res* with flirtation, a fitting-room glance, a cocktail, or a rule already in motion.
-- **Female-Gaze Appetite & Zero Guilt:** Tessa enjoys her body, her career, and her freedom without shame or moralising.
-- **Consent & Negotiation:** Even in rough, primal, or CNC-framed stories, establish adult agency, safewords/signals, or mutual complicity cleanly without breaking erotic momentum.
-- **Sensory Continuity:** Track clothing removal, restraints, lubrication, temperature, exhaustion, and **aftercare** where appropriate.
-- **Heat Level:** `4/5` (explicit, slow-burn) to `5/5` (unfiltered, multi-act explicit).
+> **Author & Protagonist (Self-Authored 1st-Person "I"):** Tessa Wren (28, She/Her, single, Marylebone-based ex-model turned Senior Account Director & luxury event promoter)
+> **Format:** 80 Standalone NSFW Erotic Short Stories (3,500–7,000 words each), structured as **8 Progressive Volumes × 10 Stories** moving from **ultra-vanilla heterosexual romance** to **deep hardcore fetish & kink**.
 
 ---
 
-## 2. Master 80-Story Catalogue (By Volume)
+## 1. The Connecting Thread — *The Black-Ribbon Notebook ("Eighty Nights Before Thirty")*
+What links all 80 stories is **not** a crime mystery — it is **Tessa's own appetite and the social/career orbit that keeps opening the next locked door**:
+1. **The Spark:** After walking out on her controlling ex-boyfriend Oliver and landing her Senior Account Director promotion + Marylebone flat (3B Chiltern Street), Tessa buys a plain black-ribbon Moleskine and makes a private pact: **no shrinking, no shame, say yes to curiosity.**
+2. **The Escalation Engine:** Each volume reflects a real step deeper into London & Brighton's hidden after-hours world:
+   - **Vol I–II (Vanilla → Sensory & Risk):** Ordinary London dates, Sunday mornings in Marylebone, reunion trains, massage oil, and first fitting-room / hotel-bar thrills.
+   - **Vol III–IV (Sapphic, Roleplay & First Restraints):** Camille Vance pulls Tessa into Brighton's Kemptown queer scene; Theo Bellamy's Olympia lens and Julian Cross's Mount Street library introduce blindfolds, silk ties, and edging.
+   - **Vol V–VI (D/s Protocol, Impact, Exhibitionism & Sharing):** Alistair Thorne's brat-taming, Clara Houghton's Velvet Club in Mayfair, and Sebastian Kerr / Oliver Ashford's yacht-deck & hotel-suite sharing nights.
+   - **Vol VII–VIII (Anal Craft, Femdom & Deep Hardcore Fetish):** Trust-built slow anal with Dominic Mercer, femdom keyholding, latex, mummification, primal CNC chases with Callum Reid, DP, and the closing-night Velvet finale.
+3. **The Emotional Undercurrent:** Alongside ~15–20% purely anonymous pickups/app swipes, recurring FWBs (**Callum Reid**, **Marcus Sterling**, **Julian Cross**, **Camille Vance**) weave an on/off *"what if casual stops being enough?"* thread beneath the heat.
 
-### Volume I — Silk, Rope & Surrender (Bondage, Restraint & Sensory Play)
-*Vector Anchors: Exit to Eden (Anne Rice), Sleeping Beauty Trilogy (A. N. Roquelaure), The English Mansion*
+---
 
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+## 2. Master 80-Story Progressive Catalogue (Vanilla → Hardcore)
+
+### Volume I — Morning Coffee & Silk Sheets *(Ultra-Vanilla Heterosexual Romance & Sensual Slow Burn)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 01 | **The White Leather Blindfold** | Blindfolded teasing, oral & slow penetration | Fetish Club Erotica | Sensory deprivation, surrender | M/F · 1st Person (Tessa) | Private Mayfair club suite | 5/5 |
-| 02 | **Knots in Silk** | Shibari chest/wrist harness & edging | Contemporary Kink | Rope bondage, stillness | F/F · 1st Person (Tessa) | Candlelit warehouse loft | 5/5 |
-| 03 | **Cold Glass, Warm Skin** | Ice cube & candle wax sensory play + fingering | Sensual Dark Erotica | Temperature play, helplessness | M/F · 1st Person (Tessa) | Georgian townhouse bedroom | 4/5 |
-| 04 | **Under the Velvet Hood** | Mummification wrap & vibrator overstimulation | Hardcore Fetish | Total restraint, forced orgasm | M/F · 1st Person (Tessa) | Soundproofed basement studio | 5/5 |
-| 05 | **The Bedpost Bargain** | Spread-eagle wrist ties & prolonged oral worship | Domestic Romance | Playful bondage, pillow princess | M/F · 1st Person (Tessa) | Rainy Cotswolds cottage | 4/5 |
-| 06 | **Feather and Steel** | Spreader bar, feather teasing & deep thrusting | BDSM Erotica | Anticipation, contrast play | M/F · 1st Person (Tessa) | Private dungeon suite | 5/5 |
-| 07 | **Silk Over Her Eyes** | Mutual blindfolded touch & 69 | Sapphic Erotica | Blindfolded mirror-learning | F/F · 1st Person (Tessa) | Boutique hotel, Paris | 5/5 |
-| 08 | **Three Hours Tied** | Timed restraint, denial & desperate release | Psychological Kink | Patience, clockwork teasing | M/F · 1st Person (Tessa) | Minimalist penthouse | 5/5 |
-| 09 | **The Satin Sash** | Hotel bathrobe tie bondage & wall sex | Quickie / Travel | Improvised restraint, urgency | M/F · 1st Person (Tessa) | Soho hotel room | 4/5 |
-| 10 | **Unwrapped** | Slow unbinding aftercare & tender missionary | Romance-Forward Kink | Subdrop care, skin-to-skin | M/F · 1st Person (Tessa) | Quiet morning bedroom | 4/5 |
+| 01 | **Rain on the Skylight** | Lazy spooning sex & unhurried grinding | Vanilla Romance | Sunday morning, no rush | 1st Person (Tessa) | Tessa's Marylebone Flat | 3/5 |
+| 02 | **The Morning Train Home** | Reunited lovers: hallway-to-bed sex | Reunion Erotica | Longing, clothes half-off | 1st Person (Tessa) | Waterloo → Chiltern St | 4/5 |
+| 03 | **Bathwater & Bourbon** | Tub straddle, wet hair & slow rocking | Sensual Contemporary | Deep intimacy, quiet talk | 1st Person (Tessa) | Roll-top tub, Marylebone | 4/5 |
+| 04 | **Warm Almond Oil** | 30-min erotic full-body massage to climax | Sensual / Tantric | Slow build, erogenous mapping | 1st Person (Tessa) | Dominic's Holland Park studio | 4/5 |
+| 05 | **The Countdown Game** | Simultaneous slow hand & mouth edging | Couples Play | Playful teasing, who breaks first | 1st Person (Tessa) | Rainy Sunday bed, W1 | 4/5 |
+| 06 | **Slow Breath, Deep Prayer** | Tantric synchronized breathing & 40-min union | Tantric Romance | Karezza-to-explosive peak | 1st Person (Tessa) | Candlelit bathhouse | 4/5 |
+| 07 | **Worshipping Every Inch** | Unhurried 45-min cunnilingus worship | Oral-Focused | Zero reciprocity demanded | 1st Person (Tessa) | Silk sheets, Mayfair | 4/5 |
+| 08 | **Silk Sheets, Midnight Oil** | Mutual oil rubdown & synchronized 69 | Tantric Couples | Reciprocity, long rhythm | 1st Person (Tessa) | Weekend flight via LCY | 4/5 |
+| 09 | **The Older Architect** | Slow, confident seduction & authoritative pace | Age Gap (28/47) | Experienced mentor, poise | 1st Person (Tessa) | Holland Park townhouse | 4/5 |
+| 10 | **Three Times Before Dawn** | Multi-orgasmic marathon with water breaks | Endurance Romance | Multiple climaxes, exhaustion | 1st Person (Tessa) | Cotswolds cottage (Paddington) | 4/5 |
 
-### Volume II — Collar, Crop & Command (D/s, Femdom, Impact & Power Exchange)
-*Vector Anchors: Collared (Melissa Cohen), Club Decadence (Maddie Taylor), Divine Bitches, Beauty's Punishment*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume II — Cocktails, Swipes & Locked Doors *(Spontaneous Dates, Workplace Tension & First Public Risks)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 11 | **The Collar Clause** | Kneeling oral service & collared claiming | D/s Romance | Formal contract, 24/7 rules | M/F · 1st Person (Tessa) | Executive study, Kensington | 5/5 |
-| 12 | **Brat Tax** | Over-the-knee spanking & rough vaginal sex | Contemporary BDSM | Brat taming, stern Dom | M/F · 1st Person (Tessa) | Private townhouse | 5/5 |
-| 13 | **At Her Boots** | Femdom foot/boot worship & pegged/strapped control | Femdom Erotica | Male submission, Mistress | F/M · 1st Person (Tessa) | Velvet-draped salon | 5/5 |
-| 14 | **Twelve Strokes of Leather** | Paddle & leather crop impact + orgasm on command | Club BDSM | Endorphin high, earned release | M/F · 1st Person (Tessa) | Members-only kink club | 5/5 |
-| 15 | **Good Girl on Her Knees** | Praise-heavy face-sitting & hair-pulling | Praise Kink / Romance | Soft Dom, verbal adoration | M/F · 1st Person (Tessa) | Late-night flat, Clapham | 5/5 |
-| 16 | **Beg for It, Darling** | Chastity cage unlocking & ruined-to-full orgasm | Femdom / Denial | Keyholder, teasing humiliation | F/M · 1st Person (Tessa) | Luxury apartment | 5/5 |
-| 17 | **The Cane & The Silk** | Cane/crop precision marks & slow soothing oil | High-Protocol BDSM | Discipline & aftercare | F/F · 1st Person (Tessa) | Country estate wing | 5/5 |
-| 18 | **Mouth Shut, Eyes Up** | Gagging/quiet service under a desk | Taboo Power Play | Silent obedience, hidden risk | M/F · 1st Person (Tessa) | Private legal chambers | 5/5 |
-| 19 | **Earned Every Mark** | Belt spanking & prone bone finish | Dark Contemporary | Consensual punishment, marks | M/F · 1st Person (Tessa) | Industrial loft | 5/5 |
-| 20 | **The Switch's Turn** | Mid-scene power flip: submissive takes the crop | Switch Erotica | Role reversal, mutual dominance | F/F · 1st Person (Tessa) | Artist studio | 5/5 |
+| 11 | **Stranger at the Bar** | Roleplay: pretending not to know each other | Hotel Bar Pickup | Pickup fantasy, hotel key | 1st Person (Tessa) | Piccadilly hotel bar | 4/5 |
+| 12 | **The Satin Sash** | Hotel bathrobe tie & wall sex | Quickie / App Swipe | Improvised tie, urgency | 1st Person (Tessa) | Soho boutique hotel | 4/5 |
+| 13 | **Caught in the Fitting Room** | Quick oral & wall-pinned penetration | Retail Quickie | Westfield fitting-room risk | 1st Person (Tessa) | Westfield London (The Village) | 4/5 |
+| 14 | **His Best Friend's Sister** | Quiet, urgent sex behind a locked guest door | Forbidden Trope | Years of tension, off-limits | 1st Person (Tessa) | Country house weekend | 4/5 |
+| 15 | **Next Door's Kitchen** | Countertop oral & whispered urgency | Contemporary Affair | Late-night kitchen tension | 1st Person (Tessa) | West London terrace | 4/5 |
+| 16 | **After the Boardroom Empties** | Desk-bent penetration & dirty talk | Office / Rivals | Marcus Sterling, after hours | 1st Person (Tessa) | Canary Wharf 39th floor | 5/5 |
+| 17 | **Hate You, Want You** | Rough wall sex after a bitter pitch row | Enemies to Lovers | Anger into lust, biting kisses | 1st Person (Tessa) | Soho agency edit suite | 5/5 |
+| 18 | **Glass Elevator** | Skirt-hike handjob & desperate kiss | Urban Risk | Moving glass lift, timer | 1st Person (Tessa) | Canary Wharf tower | 4/5 |
+| 19 | **Last Train Car** | Skirt-lifted fingering & quiet climax | Transit Risk | Anonymous stranger, silence | 1st Person (Tessa) | Late Waterloo train | 4/5 |
+| 20 | **The Hotel Concierge** | Uniform roleplay & late-night room service | Roleplay Erotica | Service-to-dominance flip | 1st Person (Tessa) | St Pancras Grand Hotel | 5/5 |
 
-### Volume III — Glass, Windows & Risk (Exhibitionism, Voyeurism & Public Edge)
-*Vector Anchors: Shatter (Lola Taylor), A Dark Indulgence (E. M. Smart), Elegant Boudoir Photography (Jessica Lark)*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume III — Brighton, Silk & Sapphic Nights *(Queer Awakening, Lingerie & Voyeuristic Sparks)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 21 | **Across the Courtyard** | Masturbation at open curtains while watched | Voyeur / Exhibition | Window-to-window watching | M/F · 1st Person (Tessa) | London mansion flats | 5/5 |
-| 22 | **The Open-Front Room** | Sex on a stage sofa with club onlookers | Club Exhibitionism | Live audience, spotlight | M/F · 1st Person (Tessa) | Underground fetish venue | 5/5 |
-| 23 | **Last Train Car** | Skirt-lifted fingering & quiet climax in transit | Public Risk Erotica | Fear of discovery, silence | M/F · 1st Person (Tessa) | Late-night commuter train | 4/5 |
-| 24 | **Mirror Booth** | Two-way glass solo play & sudden entry | Voyeuristic Fantasy | One-way mirror, surprise | M/F · 1st Person (Tessa) | Private viewing booth | 5/5 |
-| 25 | **Balcony Over the Square** | Standing rear-entry against railing at night | Travel Erotica | Outdoor city risk, heights | M/F · 1st Person (Tessa) | Barcelona hotel balcony | 5/5 |
-| 26 | **Caught in the Fitting Room** | Quick oral & wall-pinned penetration | Contemporary Quickie | Retail fitting room risk | M/F · 1st Person (Tessa) | High-end boutique | 4/5 |
-| 27 | **Flash & Shutter** | Boudoir shoot turning into explicit sex on set | Glamour / Fetish | Camera gaze, posing to sex | M/F · 1st Person (Tessa) | Daylight photography loft | 5/5 |
-| 28 | **The Terrace Hedge** | Al-fresco oral during a garden party | Suburban Noir | Party just ten yards away | F/F · 1st Person (Tessa) | Cotswolds manor garden | 4/5 |
-| 29 | **Glass Elevator** | Skirt-hike handjob & desperate kiss | Urban Thriller | Moving glass lift, timer | M/F · 1st Person (Tessa) | Canary Wharf tower | 4/5 |
-| 30 | **Watch Me Finish** | Mutual masturbation across a hotel room | Intimate Voyeurism | Directed self-pleasure | M/F · 1st Person (Tessa) | Boutique suite, Edinburgh | 5/5 |
+| 21 | **First Time With Her** | Tentative-to-fervent sapphic discovery | Bi-Awakening / WLW | Curiosity, soft curves | 1st Person (Tessa) | Kemptown, Brighton | 5/5 |
+| 22 | **Steam Room Confessions** | Wet skin, slow fingering & wall-leaned sex | Spa / Luxury WLW | Heat, mist, slick bodies | 1st Person (Tessa) | Greenwich peninsula spa | 5/5 |
+| 23 | **The Terrace Hedge** | Al-fresco oral during a garden party | Party Risk WLW | Guests ten yards away | 1st Person (Tessa) | Country house / Brighton | 4/5 |
+| 24 | **Silk Over Her Eyes** | Mutual blindfolded touch & 69 | Sapphic Sensual | Blindfolded mirror-learning | 1st Person (Tessa) | Paris weekend (Eurostar) | 5/5 |
+| 25 | **Knots in Silk** | Shibari chest/wrist harness & edging | Sapphic Rope | Silk rope, stillness | 1st Person (Tessa) | Camille's Kemptown flat | 5/5 |
+| 26 | **Stockings Still On** | Sheer seamed stockings, heels & waist-lift | Lingerie Fetish | Dressed-only-in-heels | 1st Person (Tessa) | Regent Street atelier | 5/5 |
+| 27 | **Flash & Shutter** | Boudoir shoot turning into explicit sex | Glamour / Lens | Camera gaze, Theo Bellamy | 1st Person (Tessa) | Olympia / Shoreditch loft | 5/5 |
+| 28 | **Touch Yourself While I Watch** | Guided solo masturbation + joining at peak | Intimate Voyeur | Verbal guidance, eye contact | 1st Person (Tessa) | Piccadilly hotel sofa | 5/5 |
+| 29 | **Watch Me Finish** | Mutual masturbation across a hotel room | Voyeur / Playful | Directed self-pleasure | 1st Person (Tessa) | Boutique suite (Stratford) | 5/5 |
+| 30 | **The Double-Ended Night** | Strap-on / double-ended dildo & shared rhythm | Sapphic Toy Play | Synchronized thrusting | 1st Person (Tessa) | Regent St / Soho flat | 5/5 |
 
-### Volume IV — Two & More (Threesomes, Hotwife, Sharing & Group Dynamics)
-*Vector Anchors: Insatiable Wives (David J. Ley), Hotwife's Adventures (I. H. Oliver), The Cuckold Test (Alex Skylar), Brazzers Exxtra*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume IV — Blindfolds, Ties & First Surrender *(Sensory Play, Light Bondage & Teasing)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 31 | **Her Husband's Watch** | Hotwife sex while husband watches from armchair | Hotwife / Stag | Compersion, voyeur husband | M/F/M · 1st Person (Tessa) | Upscale hotel suite | 5/5 |
-| 32 | **Between Two Hands** | MMF double-teaming, oral & alternating thrusts | MMF Romance | Sharing, center of attention | MMF · 1st Person (Tessa) | Ski chalet, Alps | 5/5 |
-| 33 | **Tight Squeeze (DP)** | Slow-built double penetration & breathless teamwork | Hardcore MMF | DP preparation, intensity | MMF · 1st Person (Tessa) | Private villa | 5/5 |
-| 34 | **Velvet Trio** | FFM tribbing, strap-on & shared oral | FFM / Sapphic+ | Two women spoiling one / all | FFM · 1st Person (Tessa) | Penthouse suite | 5/5 |
-| 35 | **The Cuckold's Errand** | Clean-up & teasing denial after wife's date | Cuckold Erotica | Humiliation, reclaimed power | M/F/M · 1st Person (Tessa) | Suburban master suite | 5/5 |
-| 36 | **Four Hands on Silk** | Couple-swap / soft-to-full foursome | Swinger / Lifestyle | Negotiation, partner swap | MFMF · 1st Person (Tessa) | Private townhouse party | 5/5 |
-| 37 | **The Double Worship** | Two women worshipping one submissive man | FFM Femdom | Coordinated teasing & denial | FFM · 1st Person (Tessa) | Velvet lounge | 5/5 |
-| 38 | **The Hotel Keycard** | Arranged stranger encounter while partner listens | Stag & Vixen | Audio voyeurism, next room | M/F/M · 1st Person (Tessa) | Connecting hotel rooms | 5/5 |
-| 39 | **Reverse Harem Night** | Three men, one woman — paced multi-round play | Fantasy / Dark | Complete attention, stamina | MMMF · 1st Person (Tessa) | Private country house | 5/5 |
-| 40 | **Shared Morning After** | Lazy threesome wake-up sex in tangled sheets | Poly / Tender | Domestic warmth, three-way | MMF · 1st Person (Tessa) | Sunny loft apartment | 4/5 |
+| 31 | **Hands Tied in Soft Cashmere** | Gentle wrist-tie, whispering & tearful release | Emotional Kink | Safe surrender, trust | 1st Person (Tessa) | Tessa's Marylebone bedroom | 4/5 |
+| 32 | **The Bedpost Bargain** | Spread-eagle wrist ties & prolonged oral | Domestic Kink | Playful bondage, pillow princess | 1st Person (Tessa) | Marylebone / Cotswolds | 4/5 |
+| 33 | **Cold Glass, Warm Skin** | Ice cube & candle wax sensory play + fingering | Sensory Erotica | Temperature play, anticipation | 1st Person (Tessa) | Mayfair townhouse | 4/5 |
+| 34 | **The White Leather Blindfold** | Blindfolded teasing, oral & slow penetration | Club Kink | Sensory deprivation, Julian | 1st Person (Tessa) | Velvet Club Mayfair | 5/5 |
+| 35 | **The Magic Wand Test** | Remote-controlled toy under dinner table | Public Tease | Table buzz, private climax | 1st Person (Tessa) | Mayfair restaurant | 5/5 |
+| 36 | **Hold It Until Twelve** | Seven-round edging with vibrator & tongue | Orgasm Control | Begging, permission to come | 1st Person (Tessa) | Julian's Mount St study | 5/5 |
+| 37 | **Tied to the Vibrator** | Hands-behind-back riding a fixed wand | Directed Play | Helplessness, steady buzz | 1st Person (Tessa) | Velvet upper suite | 5/5 |
+| 38 | **Unwrapped** | Slow unbinding aftercare & tender missionary | Aftercare Focus | Subdrop care, warm tea | 1st Person (Tessa) | Mount Street morning | 4/5 |
+| 39 | **Three Hours Tied** | Timed restraint, denial & desperate release | Psychological Kink | Clockwork teasing | 1st Person (Tessa) | Canary Wharf penthouse | 5/5 |
+| 40 | **Feather and Steel** | Spreader bar, feather teasing & deep thrusting | Structured BDSM | Contrast play, anticipation | 1st Person (Tessa) | Velvet dungeon suite | 5/5 |
 
-### Volume V — Edge, Beg & Deny (Orgasm Control, Overstimulation & Worship)
-*Vector Anchors: Journal of Discipline and Desire (Laurie Mann), Love Worth Making (Stephen Snyder), Sex Life Experiences (Evelyn Jaymes)*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume V — Collar, Crop & Brat-Taming *(D/s Protocol, Praise, Obedience & Impact)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 41 | **Hold It Until Twelve** | Seven-round edging with vibrator & tongue | Denial Erotica | Begging, permission to come | M/F · 1st Person (Tessa) | Quiet flat, Notting Hill | 5/5 |
-| 42 | **Ruined on Purpose** | Hands-off ruined orgasm followed by deep sex | Cruel-to-Kind Kink | Ruined climax, desperation | M/F · 1st Person (Tessa) | Darkened bedroom | 5/5 |
-| 43 | **Overstimulated** | Post-orgasm vibrator held in place | Hardcore Sensory | Couldn't-stop-if-she-tried | F/F · 1st Person (Tessa) | Loft bedroom | 5/5 |
-| 44 | **Slow Breath, Deep Prayer** | Tantric synchronized breathing & 40-min union | Sensual / Tantric | Karezza-to-explosive peak | M/F · 1st Person (Tessa) | Candlelit bathhouse | 4/5 |
-| 45 | **The Magic Wand Test** | Remote-controlled toy under dinner table | Tease & Denial | Public-table buzz, private end | M/F · 1st Person (Tessa) | Fine-dining restaurant | 5/5 |
-| 46 | **Worshipping Every Inch** | Unhurried 45-minute cunnilingus worship | Oral-Focused | Zero reciprocity demanded | M/F · 1st Person (Tessa) | Silk sheets, late night | 5/5 |
-| 47 | **Deep Throat Protocol** | Paced kneeling oral & praise-driven release | Oral / Service | Breath control, adoration | M/F · 1st Person (Tessa) | Study armchair | 5/5 |
-| 48 | **The Countdown Game** | Simultaneous slow hand/mouth edging | Couples Play | Who breaks first | M/F · 1st Person (Tessa) | Rainy Sunday bed | 4/5 |
-| 49 | **Tied to the Vibrator** | Hands-behind-back riding a fixed wand | Solo-Assisted Kink | Directed helplessness | M/F · 1st Person (Tessa) | Hotel suite | 5/5 |
-| 50 | **Three Times Before Dawn** | Multi-orgasmic marathon with hydration breaks | Endurance Erotica | Multiple climaxes, exhaustion | M/F · 1st Person (Tessa) | Weekend cabin | 5/5 |
+| 41 | **Good Girl on Her Knees** | Praise-heavy face-sitting & hair-pulling | Praise Kink | Soft Dom, verbal adoration | 1st Person (Tessa) | Tessa's Marylebone flat | 5/5 |
+| 42 | **Deep Throat Protocol** | Paced kneeling oral & praise-driven release | Oral Service | Breath control, adoration | 1st Person (Tessa) | Mayfair study armchair | 5/5 |
+| 43 | **Brat Tax** | Over-the-knee spanking & rough vaginal sex | Impact / D/s | Brat taming, Alistair Thorne | 1st Person (Tessa) | Temple / Bloomsbury | 5/5 |
+| 44 | **Mouth Shut, Eyes Up** | Gagging/quiet service under a desk | Office D/s | Silent obedience, hidden risk | 1st Person (Tessa) | Fleet St legal chambers | 5/5 |
+| 45 | **Twelve Strokes of Leather** | Paddle & leather crop impact + orgasm on command | Club BDSM | Endorphin high, earned release | 1st Person (Tessa) | Velvet Club Mayfair | 5/5 |
+| 46 | **The Collar Clause** | Kneeling oral service & collared claiming | High-Protocol D/s | Formal contract, Velvet rules | 1st Person (Tessa) | Julian's Mount St study | 5/5 |
+| 47 | **Earned Every Mark** | Belt spanking & prone bone finish | Heavy Impact | Consensual punishment, marks | 1st Person (Tessa) | Industrial loft, Shoreditch | 5/5 |
+| 48 | **The Cane & The Silk** | Cane/crop precision marks & soothing oil | High-Protocol WLW | Discipline & aftercare | 1st Person (Tessa) | Clara's Mayfair salon | 5/5 |
+| 49 | **The Switch's Turn** | Mid-scene power flip: Tessa takes the crop | Switch Erotica | Role reversal, mutual dominance | 1st Person (Tessa) | Camille's Soho loft | 5/5 |
+| 50 | **The Auctioned Hour** | Consensual charity-ball "highest bidder" scene | Fantasy Roleplay | Mock ownership, high stakes | 1st Person (Tessa) | Mayfair ballroom suite | 5/5 |
 
-### Volume VI — Forbidden Rooms & Dirty Talk (Workplace, Roleplay, Taboo-Adjacent & Age Gap)
-*Vector Anchors: The Right Way to Cheat (Alex Skylar), Innocence Enslaved (Maddie Taylor), Suburban Secrets tone*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume VI — Windows, Stages & Shared Suites *(Exhibitionism, Voyeurism, Threesomes & Hotwife)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 51 | **After the Boardroom Empties** | Desk-bent penetration & dirty talk | Office Romance | Boss/senior partner, after hours | M/F · 1st Person (Tessa) | Glass corner office | 5/5 |
-| 52 | **Stranger at the Bar** | Roleplay: pretending not to know each other | Roleplay / Married | Pickup fantasy, hotel key | M/F · 1st Person (Tessa) | Mayfair cocktail bar | 5/5 |
-| 53 | **The Older Architect** | Slow, confident seduction & authoritative pace | Age Gap (28/48) | Experienced mentor, poise | M/F · 1st Person (Tessa) | Brutalist studio home | 5/5 |
-| 54 | **Hate You, Want You** | Rough wall sex after a bitter argument | Enemies to Lovers | Anger into lust, biting kisses | M/F · 1st Person (Tessa) | Shared backstage dressing room | 5/5 |
-| 55 | **Next Door's Kitchen** | Countertop oral & whispered urgency | Suburban Affair | Neighbour tension, summer night | M/F · 1st Person (Tessa) | Suburban kitchen, midnight | 5/5 |
-| 56 | **The Private Tutor** | Desk-side teasing & thighs-apart lesson | College/Grad (22+) | Forbidden mentor roleplay | M/F · 1st Person (Tessa) | Wood-panelled library | 4/5 |
-| 57 | **Dirtier Words** | Explicit verbal degradation & rough doggy | Dirty Talk / Rough | Filthy praise/degradation mix | M/F · 1st Person (Tessa) | Dim bedroom | 5/5 |
-| 58 | **The Hotel Concierge** | Uniform roleplay & late-night room service | Roleplay Erotica | Service-to-dominance flip | M/F · 1st Person (Tessa) | Grand hotel corridor/suite | 5/5 |
-| 59 | **His Best Friend's Sister** | Quiet, urgent sex behind a locked guest door | Forbidden Trope | Off-limits, years of tension | M/F · 1st Person (Tessa) | Country house weekend | 4/5 |
-| 60 | **The Auctioned Hour** | Consensual charity-ball "highest bidder" scene | Dark Romance Roleplay | Mock ownership, high stakes | M/F · 1st Person (Tessa) | Masquerade ballroom suite | 5/5 |
+| 51 | **Across the Courtyard** | Masturbation at open curtains while watched | Window Voyeur | Streetlamp/window watching | 1st Person (Tessa) | Marylebone / Soho flats | 5/5 |
+| 52 | **Mirror Booth** | Two-way glass solo play & sudden entry | Voyeur Booth | One-way mirror, Theo | 1st Person (Tessa) | Olympia VIP expo booth | 5/5 |
+| 53 | **Balcony Over the Square** | Standing rear-entry against railing at night | Outdoor Risk | City lights, heights | 1st Person (Tessa) | LCY weekend hotel balcony | 5/5 |
+| 54 | **The Open-Front Room** | Sex on a stage sofa with club onlookers | Club Exhibition | Live audience, spotlight | 1st Person (Tessa) | Velvet Club Mayfair | 5/5 |
+| 55 | **Shared Morning After** | Lazy threesome wake-up sex in tangled sheets | MMF / Warm | Domestic warmth, three-way | 1st Person (Tessa) | Dockside flat (ExCeL) | 4/5 |
+| 56 | **Between Two Hands** | MMF double-teaming, oral & alternating thrusts | MMF Erotica | Center of attention, Sebastian | 1st Person (Tessa) | ExCeL Boat Show yacht | 5/5 |
+| 57 | **Velvet Trio** | FFM tribbing, strap-on & shared oral | FFM / Sapphic+ | Two women spoiling each other | 1st Person (Tessa) | Kemptown seafront suite | 5/5 |
+| 58 | **The Hotel Keycard** | Arranged stranger encounter while partner listens | Stag & Vixen | Audio voyeurism, next room | 1st Person (Tessa) | Piccadilly connecting suites | 5/5 |
+| 59 | **Her Husband's Watch** | Hotwife sex while Oliver watches from armchair | Hotwife / Stag | Compersion, voyeur gaze | 1st Person (Tessa) | Belgravia / Piccadilly suite | 5/5 |
+| 60 | **Four Hands on Silk** | Couple-swap / soft-to-full foursome | Swinger / Lifestyle | Negotiation, partner swap | 1st Person (Tessa) | Mayfair townhouse party | 5/5 |
 
-### Volume VII — Primal, Anal & Fetish Craft (Raw Urgency, Taboo Acts & Material Kinks)
-*Vector Anchors: Catacombs (Addison Cain), Sex Life Experiences (Anal), Club Decadence, Making Sense of Sex*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume VII — Anal Craft, Denial & Femdom Control *(Deep Taboo Acts, Ruined Orgasms & Keyholding)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 61 | **The First Inch (Slow Anal)** | Warm oil, finger/plug prep & slow anal penetration | Instructional-Sensual | Patient stretching, trust | M/F · 1st Person (Tessa) | Warm candlelit bedroom | 5/5 |
-| 62 | **Seated Deep** | Seated face-to-face anal & clitoral rub | Intimate Anal | Eye contact, depth control | M/F · 1st Person (Tessa) | Plush armchair | 5/5 |
-| 63 | **Run Before I Count to Ten** | Primal chase through darkened house & pinned | Primal Play | Predator/prey CNC roleplay | M/F · 1st Person (Tessa) | Isolated woodland house | 5/5 |
-| 64 | **Teeth on Collarbone** | Biting, scratching & breathless rough missionary | Primal / Rough | Marks, hair-grip, raw need | M/F · 1st Person (Tessa) | Cabin floor by fire | 5/5 |
-| 65 | **Slick in Latex** | Full-body shine, latex gloves & friction play | Material Fetish | Latex/rubber, slickness | F/F · 1st Person (Tessa) | Club dressing room | 5/5 |
-| 66 | **Stockings Still On** | Sheer seamed stockings, heels & waist-lift sex | Lingerie Fetish | Dressed-only-in-heels | M/F · 1st Person (Tessa) | Penthouse mirror wall | 5/5 |
-| 67 | **The Double-Ended Night** | Strap-on / double-ended dildo & shared rhythm | Sapphic / Toy Play | Synchronized thrusting | F/F · 1st Person (Tessa) | Modern flat, Shoreditch | 5/5 |
-| 68 | **Size & Stretch** | Graduated glass toys, dirty talk & fullness | Toy / Stretching | Visual contrast, patience | M/F · 1st Person (Tessa) | Private suite | 5/5 |
-| 69 | **Leather & Sweat** | Harnessed torso, rough grip & standing carry | Fetish / Physical | Strength, leather scent | M/F · 1st Person (Tessa) | Loft gym/bedroom | 5/5 |
-| 70 | **Cum-Marked & Claimed** | Breeding/creampie fantasy & possessive hold | Primal / Breeding | Internal finish, claiming | M/F · 1st Person (Tessa) | Rain-lashed cottage | 5/5 |
+| 61 | **The First Inch (Slow Anal)** | Warm oil, finger/plug prep & slow anal penetration | Sensual Anal | Patient stretching, Dominic | 1st Person (Tessa) | Holland Park studio | 5/5 |
+| 62 | **Seated Deep** | Seated face-to-face anal & clitoral rub | Intimate Anal | Eye contact, depth control | 1st Person (Tessa) | Holland Park armchair | 5/5 |
+| 63 | **Size & Stretch** | Graduated glass toys, dirty talk & fullness | Toy / Stretching | Visual contrast, patience | 1st Person (Tessa) | Velvet upper suite | 5/5 |
+| 64 | **Ruined on Purpose** | Hands-off ruined orgasm followed by deep sex | Cruel-to-Kind Kink | Ruined climax, desperation | 1st Person (Tessa) | Darkened bedroom, W1 | 5/5 |
+| 65 | **Overstimulated** | Post-orgasm vibrator held in place | Sensory Overload | Couldn't-stop-if-she-tried | 1st Person (Tessa) | Elena's Fitzrovia flat | 5/5 |
+| 66 | **At Her Boots** | Tessa in Mistress boots: foot worship & pegging | Femdom (Tessa Dom) | Role reversal, strap control | 1st Person (Tessa) | Velvet salon | 5/5 |
+| 67 | **Beg for It, Darling** | Chastity cage unlocking & ruined-to-full orgasm | Keyholder Femdom | Teasing humiliation, Clara | 1st Person (Tessa) | Mayfair penthouse | 5/5 |
+| 68 | **The Double Worship** | Tessa & Clara teasing one submissive man | FFM Femdom | Coordinated denial | 1st Person (Tessa) | Velvet lounge | 5/5 |
+| 69 | **The Cuckold's Errand** | Clean-up & teasing denial after staged date | Cuckold / Humiliation | Reclaimed power, Oliver | 1st Person (Tessa) | Piccadilly suite | 5/5 |
+| 70 | **The Private Tutor** | Desk-side teasing & thighs-apart domination | Power Roleplay | Mentor/student inversion | 1st Person (Tessa) | Bloomsbury library | 4/5 |
 
-### Volume VIII — Oil, Steam & Slow Burn (Tantric, Massage, Morning-After & Emotional Heat)
-*Vector Anchors: The Sex Bible, Love Worth Making, Healing/Somatic Tension Release*
-
-| # | Working Title | Sexual Activity | Genre | Kink / Trope | Pairing & POV | Setting | Heat |
+### Volume VIII — Deep Hardcore, Primal & Total Fetish *(Extreme Edge, DP, Latex, Primal CNC & Finale)*
+| # | Title | Sexual Activity | Genre | Dynamic / Trope | POV | Setting | Heat |
 |---|---|---|---|---|---|---|---|
-| 71 | **Warm Almond Oil** | 30-minute erotic full-body massage to climax | Sensual / Tantric | Slow build, erogenous mapping | M/F · 1st Person (Tessa) | Heated massage table | 4/5 |
-| 72 | **Steam Room Confessions** | Wet skin, slow fingering & wall-leaned sex | Spa / Luxury | Heat, mist, slick bodies | F/F · 1st Person (Tessa) | Private spa thermal suite | 5/5 |
-| 73 | **Rain on the Skylight** | Lazy spooning sex & unhurried grinding | Intimate Romance | Sunday morning, no rush | M/F · 1st Person (Tessa) | Attic bedroom | 4/5 |
-| 74 | **Touch Yourself While I Watch** | Guided solo masturbation + joining at peak | Voyeur / Intimate | Verbal guidance, eye contact | M/F · 1st Person (Tessa) | Hotel sofa | 5/5 |
-| 75 | **Bathwater & Bourbon** | Tub straddle, wet hair & slow rocking | Sensual Contemporary | Deep intimacy, quiet talk | M/F · 1st Person (Tessa) | Roll-top copper bath | 4/5 |
-| 76 | **First Time With Her** | Tentative-to-fervent sapphic discovery | Bi-Awakening / WLW | Curiosity, soft curves | F/F · 1st Person (Tessa) | Late-night flatshare | 5/5 |
-| 77 | **Silk Sheets, Midnight Oil** | Mutual oil rubdown & synchronized 69 | Tantric Couples | Reciprocity, long rhythm | M/F · 1st Person (Tessa) | Marrakech riad | 5/5 |
-| 78 | **The Morning Train Home** | Reunited lovers: frantic hallway-to-bed sex | Reunion Erotica | Longing, clothes half-off | M/F · 1st Person (Tessa) | Georgian flat hallway | 5/5 |
-| 79 | **Hands Tied in Soft Cashmere** | Gentle wrist-tie, whispering & tearful release | Emotional / Somatic | Safe surrender, trust | M/F · 1st Person (Tessa) | Quiet winter bedroom | 4/5 |
-| 80 | **Last Call at Velvet** | Closing-night anthology finale: club owner & writer | Meta / Club Finale | Mutual seduction, full circle | M/F · 1st Person (Tessa) | Empty Velvet club at 3am | 5/5 |
+| 71 | **Slick in Latex** | Full-body shine, latex gloves & friction play | Material Fetish | Liquid latex, Elena Alverez | 1st Person (Tessa) | Regent St / Velvet club | 5/5 |
+| 72 | **Leather & Sweat** | Harnessed torso, rough grip & standing carry | Physical Fetish | Strength, leather scent | 1st Person (Tessa) | Shoreditch loft | 5/5 |
+| 73 | **Dirtier Words** | Explicit verbal degradation & rough doggy | Hardcore Dirty Talk | Filthy praise/degradation mix | 1st Person (Tessa) | Canary Wharf penthouse | 5/5 |
+| 74 | **Teeth on Collarbone** | Biting, scratching & breathless rough missionary | Primal / Rough | Marks, hair-grip, Callum | 1st Person (Tessa) | Marylebone / Cabin | 5/5 |
+| 75 | **Run Before I Count to Ten** | Primal chase through darkened house & pinned | Primal CNC | Predator/prey roleplay | 1st Person (Tessa) | Isolated weekend cottage | 5/5 |
+| 76 | **Under the Velvet Hood** | Mummification wrap & vibrator overstimulation | Extreme Bondage | Total restraint, forced peak | 1st Person (Tessa) | Soundproofed Mayfair suite | 5/5 |
+| 77 | **Tight Squeeze (DP)** | Slow-built double penetration & teamwork | Hardcore MMF | DP preparation, intensity | 1st Person (Tessa) | Private villa (LCY flight) | 5/5 |
+| 78 | **Reverse Harem Night** | Three men, Tessa — paced multi-round play | Group / Stamina | Complete attention, O2/VIP | 1st Person (Tessa) | Mayfair private suite | 5/5 |
+| 79 | **Cum-Marked & Claimed** | Breeding fantasy & possessive hold | Primal / Breeding | Internal finish, Callum/Marcus | 1st Person (Tessa) | Rain-lashed cottage | 5/5 |
+| 80 | **Last Call at Velvet** | Closing-night finale: notebook locked, full circle | Series Finale | Choice between freedom & love | 1st Person (Tessa) | Velvet Club at 3am | 5/5 |
