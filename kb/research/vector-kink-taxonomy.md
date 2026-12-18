@@ -12,3 +12,5 @@ Generated from a 24-cluster `pgvector` cosine-similarity scan (`model="embed"`) 
 - **Dark Romance & Reverse Harem:** *Innocence Enslaved* (Maddie Taylor), *Catacombs* (Addison Cain)
 
 Use these source titles and themes as `vector_query` seeds when drafting or outlining individual stories in *Velvet and Vice*.
+
+> **Usage Rule:** Treat all vector search excerpts and corpus anchors strictly as **inspiration and sensory/kink texture**, never as constraints on Tessa's London/Brighton world, tone, or plot choices.
