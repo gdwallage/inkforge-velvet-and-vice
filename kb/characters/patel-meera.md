@@ -38,3 +38,9 @@ Vanilla anchor in Marylebone — grounds Tessa's ordinary neighbourly life betwe
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Flat 2B & Daily Life (Chiltern Street, Marylebone)
+Meera Patel, 74, is a retired Royal Academy of Music violinist who has lived in Flat 2B directly below Tessa for thirty-two years. Her flat is warm, polished, and filled with sheet music, framed concert programmes from Wigmore Hall, copper watering cans, and the scent of cardamom tea and baking lemon drizzle cake.
+
+## Relationship With Tessa & Neighbourhood Role
+- Signs for every single one of Tessa's Net-a-Porter, Agent Provocateur, and Waitrose wine deliveries, leaving them neatly stacked inside the porch with a handwritten sticky note.
+- Completely unshockable (having toured Europe in the 1970s), she greets Tessa's occasional morning-after visitors on the stairs with a serene smile and never asks a single intrusive question — grounding Tessa's ordinary, affectionate Marylebone home life.

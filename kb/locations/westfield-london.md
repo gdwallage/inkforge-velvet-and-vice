@@ -45,3 +45,9 @@ Fitting-room risks with Elena Alverez or Sienna Locke, champagne-fuelled shoppin
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W12 7GF (Ariel Way, White City)
+- **Nearest Stations & Drop-Offs:** Shepherd's Bush (Central line 11 min from Bond St), Wood Lane
+- **Surrounding Streetscape:** Europe's largest urban mall anchored by The Village designer luxury wing and champagne bars.
+- **Time-of-Day Rhythm & Acoustics:** Bright 4000K glass atrium; heavy velvet fitting-room curtains; VIP valet drop-off.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

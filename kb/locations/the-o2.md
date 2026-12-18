@@ -45,3 +45,9 @@ Tessa and Sebastian Kerr's VIP hospitality boxes, backstage artist corridors, an
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** SE10 0DX (Peninsula Square)
+- **Nearest Stations & Drop-Offs:** North Greenwich (Jubilee line — 2 min from Canary Wharf)
+- **Surrounding Streetscape:** Iconic white-domed arena, Indigo club, waterfront restaurants, and private sponsor hospitality suites.
+- **Time-of-Day Rhythm & Acoustics:** Sub-bass thump through VIP corridors; 11pm Uber surge managed via VIP lane.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

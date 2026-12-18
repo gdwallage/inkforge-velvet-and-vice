@@ -62,3 +62,9 @@ travel_from_home: '0.0 km (Home Base) | Walk: 0 min | Cycle: 0 min | Cab/Uber: 0
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1U 7NY (Chiltern Street)
+- **Nearest Stations & Drop-Offs:** Baker Street (6 min walk), Bond Street (8 min walk)
+- **Surrounding Streetscape:** Boutique independent streetscape — Chiltern Firehouse opposite, Monocle Cafe, Daunt Books on Marylebone High St 2 min east.
+- **Time-of-Day Rhythm & Acoustics:** Quiet residential luxury by 10pm; muffled distant Marylebone Rd traffic; brass lift hums gently.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

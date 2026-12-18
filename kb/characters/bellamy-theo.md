@@ -51,3 +51,15 @@ Theo grew up above his father's framing shop in Crouch End, picked up a battered
 
 ## Private Life, Haunts & Chemistry With Tessa
 Today Theo shoots major fashion weeks and hosts private boudoir workshops at Olympia London's photography expos. Lean, observant, smelling of *Le Labo Santal 33* and espresso, he has a gift for making women feel electric in front of a lens without ever crossing a line uninvited. With Tessa, their easy friendship evolved into an unapologetic FWB arrangement built around camera gaze, two-way mirror booths, seamed stockings, and daylight loft shoots where the posing gradually gives way to explicit skin-on-skin play. Every intimate frame stays strictly encrypted on an air-gapped drive in his studio safe.
+## Studio Loft & Olympia Set-Up (Shoreditch & W14)
+Theo lives and shoots out of a converted Victorian printworks loft off Redchurch Street in Shoreditch — fourteen-foot ceilings, whitewashed brick walls, tall north-facing Crittall windows, seamless paper backdrops rolled along steel ceiling tracks, and a mezzanine bedroom tucked behind heavy charcoal acoustic curtains. At Olympia London's photography and boudoir expos he runs a private, curtained VIP lighting booth equipped with Profoto strobes, vintage medium-format film cameras, and a velvet chaise longue.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Starts at 8am with pour-over coffee and contact-sheet edits, shoots editorial lookbooks or portrait commissions through the afternoon, and hits Shoreditch wine bars or Soho darkroom labs in the evening.
+- **Wardrobe:** Black merino rollnecks, raw Japanese selvedge denim, worn suede Chelsea boots, vintage silver watch, and a Leica M11 permanently slung over one shoulder.
+- **Food & Drink:** Flat whites from Allpress, wood-fired sourdough pizza, natural skin-contact orange wine, and dark chocolate espresso beans.
+- **Scent:** *Le Labo Santal 33* (sandalwood, cardamom, leather) and warm studio coffee.
+
+## Dialogue Cadence, Mannerisms & Lens Etiquette
+- Calm, unhurried, deeply observant; squints slightly with his left eye when framing a shot and talks to models in a steady, reassuring murmur that strips away self-consciousness within minutes.
+- **Strict Trust Rule:** Every intimate boudoir or explicit frame taken of Tessa is shot on digital cards that never touch cloud storage — encrypted onto a single offline SSD locked in his studio safe, with Tessa holding the second key.

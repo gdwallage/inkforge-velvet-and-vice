@@ -46,3 +46,9 @@ Post-show adrenaline, private theatre boxes, discreet Soho and Mayfair hotel sui
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1 / WC2
+- **Nearest Stations & Drop-Offs:** Oxford Circus, Bond Street, Piccadilly Circus, Tottenham Ct Rd
+- **Surrounding Streetscape:** Overarching central entertainment, retail, agency, and private-club district.
+- **Time-of-Day Rhythm & Acoustics:** Walkable 5-15 min grid between every West End venue; Night Tube Fri/Sat.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

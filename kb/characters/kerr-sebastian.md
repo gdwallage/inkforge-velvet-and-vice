@@ -50,3 +50,14 @@ Raised in Sydney near Manly Beach, Sebastian moved to London at twenty-four afte
 
 ## Private Life, Haunts & Chemistry With Tessa
 Sebastian and Tessa are co-promoters and effortless friends-with-benefits: sun-warmed, zero-ego, and always ready to split a bottle of chilled Sauvignon Blanc on an empty yacht deck after the exhibition hall clears. He is Tessa's most trusted partner for MMF sharing (bringing in vetted friends with zero jealousy or awkwardness) and spontaneous Friday-afternoon flights out of LCY to Barcelona or Paris, treating every encounter like a shared adventure.
+## Residence & Dockside Base (Royal Victoria Dock / Canary Wharf)
+Sebastian lives in a bright ninth-floor corner apartment overlooking Royal Victoria Dock — five minutes' walk from ExCeL London's marina pontoons and eight minutes by DLR from London City Airport. His flat is breezy, uncluttered, and always half-packed for the next boat show or Mediterranean charter: teak dining table, framed aerial yacht photographs, surfboards stored neatly in the hall cupboard, and a balcony catching sunset reflections off the Thames docks.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Early-morning runs along the dockside boardwalk, site walks at ExCeL or The O2 VIP suites, client lunches over chilled seafood, and evening hospitality hosting.
+- **Wardrobe:** Unstructured sand or navy linen blazers, crisp white crew-neck tees, tailored chinos, suede loafers without socks in summer, and Ray-Ban Wayfarers.
+- **Food & Drink:** Grilled sea bream, avocado and poached eggs, Marlborough Sauvignon Blanc, crisp pale ales, and espresso martinis at VIP after-parties.
+- **Scent:** *Acqua di Parma Blu Mediterraneo Fico di Amalfi* and clean sea-salt breeze.
+
+## Dialogue Cadence, Mannerisms & Sharing Dynamic
+- Warm, upbeat Sydney-meets-London cadence; grins easily, squeezes Tessa's hip playfully behind sponsor bars, and brings zero ego or possessiveness into MMF threesomes — making him Tessa's safest, most joyful partner for two-on-one nights and spontaneous LCY weekend flights.

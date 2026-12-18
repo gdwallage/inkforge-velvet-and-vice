@@ -50,3 +50,15 @@ Born in Edinburgh and educated at the Architectural Association in Bedford Squar
 
 ## Private Life, Haunts & Chemistry With Tessa
 He met Tessa when she hired his studio space for an exclusive Mayfair-to-West-London watch launch. At forty-seven, with a neatly trimmed salt-and-pepper beard, warm calloused hands, and *Aesop Hwyl* on his collar, Dominic is the antithesis of rushed London hookups. He keeps a heated massage table in his garden studio stocked with warm sweet-almond oil and teaches Tessa patience: 40-minute tantric sessions, unhurried full-body mapping, and trust-built slow anal play where every breath and inch is checked without breaking mood.
+## Residence & Garden Studio (Holland Park, West London)
+Dominic lives in a self-designed brutalist townhouse tucked behind leafy plane trees in Holland Park (15 minutes from Bond Street on the Central line). The interior balances board-marked concrete walls with warm smoked oak joinery, a sunken limestone conversation pit around a wood-burning hearth, shelves of Japanese architecture monographs, and a glass walkway leading to a heated cedarwood garden studio containing a wide professional massage table, towel warmer, and organic sweet-almond and jojoba oils.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Sketches architectural elevations by hand from 7:30am to noon with classical vinyl playing softly, meets structural engineers and Mayfair developers in the afternoon, and cooks slow, unhurried dinners from scratch in the evening.
+- **Wardrobe:** Charcoal Belgian linen shirts, unlined cashmere blazers, tailored dark wool trousers, tortoiseshell Oliver Peoples spectacles, and handmade Italian leather boots.
+- **Food & Drink:** Slow-braised lamb ragù, sea bass baked in salt crust, crusty sourdough, Barolo and white Burgundy, figs, and dark roast espresso.
+- **Scent:** *Aesop Hwyl* (hinoki cypress, frankincense, smoked vetiver) and warm sweet-almond oil.
+
+## Dialogue Cadence, Mannerisms & Intimate Philosophy
+- Deep, unhurried Edinburgh-softened RP voice; never interrupts, maintains warm palm contact, and narrates physical transitions calmly (*"Breathe out slowly for me — good, just like that"*).
+- **Mentor Dynamic:** Teaches Tessa the luxury of unhurried 40-minute tantric pacing and patient, trust-first anal preparation — proving that intensity comes from breath and stillness, never speed.

@@ -46,3 +46,9 @@ Marcus Sterling's corner office after the boardroom empties, moving glass-elevat
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** E14 (One Canada Square, Cabot Square, Landmark Pinnacle)
+- **Nearest Stations & Drop-Offs:** Canary Wharf (Elizabeth line 13 min from Bond St; Jubilee line; DLR)
+- **Surrounding Streetscape:** Glass skyscrapers, heated underground malls, waterside cocktail bars, and 45th-floor skyline apartments.
+- **Time-of-Day Rhythm & Acoustics:** Intense suit-and-lanyard rush 8am-7pm; eerily quiet glass boardrooms after 8:30pm.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

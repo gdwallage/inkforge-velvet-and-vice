@@ -43,3 +43,9 @@ Fast Heathrow transfers and weekend cottage escapes with Julian Cross or Dominic
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W2 1HQ (Praed St)
+- **Nearest Stations & Drop-Offs:** Bakerloo, Circle, District, H&C, Elizabeth line, Heathrow Express, GWR
+- **Surrounding Streetscape:** Brunel's triple-arched wrought-iron train shed connecting London to Heathrow and the Cotswolds.
+- **Time-of-Day Rhythm & Acoustics:** 17 min walk or 4 min Tube from Tessa's flat.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

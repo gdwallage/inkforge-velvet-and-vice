@@ -39,3 +39,7 @@ Purely anonymous (~5% of series). 11pm Tinder/Hinge match within one mile — st
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Archetype Profile & Encounter Rules (~5% of Series)
+- **Who He Is:** A vetted, witty 11pm Tinder or Hinge match within one mile of Soho, Marylebone, or Westfield Stratford — late twenties to mid-thirties, sharp banter in three messages, meeting straight at a boutique hotel bar or flat.
+- **Sensory Signature:** Rain-damp jacket, cheeky half-smile at the lift doors, urgent hallway kisses before the door even latches, casual modern London cadence.
+- **Narrative Purpose:** Spontaneous, high-heat modern app hookup reflecting Tessa's single, unattached freedom in her late twenties.

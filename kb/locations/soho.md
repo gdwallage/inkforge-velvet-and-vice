@@ -47,3 +47,9 @@ After-hours agency edit suites, Soho boutique hotel rooms for 11pm Tinder swipes
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1F / W1D (Wardour St, Brewer St, Old Compton St)
+- **Nearest Stations & Drop-Offs:** Tottenham Court Rd (Elizabeth/Central), Oxford Circus, Piccadilly Circus
+- **Surrounding Streetscape:** Georgian brick terraces packed with ad agencies, edit suites, cocktail basements, Chinatown alleys, and boutique hotels.
+- **Time-of-Day Rhythm & Acoustics:** Bustling until 1am Thu-Sat; 3am members' club licences; rain-slicked cobbles reflecting neon.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

@@ -39,3 +39,7 @@ Purely anonymous (~5% of series). Across the aisle on the last Waterloo train, i
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Archetype Profile & Encounter Rules (~5% of Series)
+- **Who He Is:** An intriguing co-passenger encountered in transit — across the aisle on the 11:42pm Waterloo commuter train, sharing a table in the St Pancras Eurostar champagne bar, or waiting out a storm delay in a Heathrow Terminal 5 First-Class lounge.
+- **Sensory Signature:** Carry-on luggage, boarding passes, rain streaking train glass, hushed adrenaline under tight departure clocks.
+- **Narrative Purpose:** Captures the electric, fleeting "now or never" risk of London's rail and airport hubs.

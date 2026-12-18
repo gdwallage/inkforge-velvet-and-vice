@@ -31,3 +31,9 @@ Tessa and Sebastian Kerr's Boat Show turf — below-deck quickies and dockside h
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 14.5 km | Elizabeth line: 20 min from Bond St | Cab: 24-55 min
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** E16 1XL (Royal Victoria Dock Marina)
+- **Nearest Stations & Drop-Offs:** Custom House (Elizabeth line 20 min from Bond St)
+- **Surrounding Streetscape:** Teak yacht decks inside the indoor marina, polished mahogany below-deck saloons, and skybridge-linked hotel suites.
+- **Time-of-Day Rhythm & Acoustics:** Exhibition hum above; quiet cabin privacy below deck.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

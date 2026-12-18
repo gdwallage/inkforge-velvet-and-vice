@@ -51,3 +51,15 @@ Raised in Bristol by a French stage-designer mother and an English jazz-trumpete
 
 ## Private Life, Haunts & Chemistry With Tessa
 Camille met Tessa backstage at a Theatreland opening-night gala Tessa was promoting; within two weeks they were sharing late-night Negronis in Soho and slipping down to Brighton on Friday evenings. Expert in silk shibari (she always keeps EMT shears in her bedside drawer) and effortlessly switch-fluent, Camille brings zero possessiveness to their connection — equally happy tying Tessa's wrists to a Regency bedpost, surrendering under Tessa's hands, or inviting a third partner into a Kemptown seafront suite. Between scenes they gossip about West End casting, eat fish and chips on Marine Parade, and walk barefoot along the shingle at dawn.
+## Dual Residences (Brewer Street Soho & Kemptown, Brighton)
+Camille splits her life between two contrasting homes: a compact, sun-angled top-floor loft above a wine merchant on Brewer Street in Soho (three minutes' walk from Tessa's Wardour Street agency), and a high-ceilinged Regency garden flat just off Marine Parade in Brighton's Kemptown (55 minutes from Victoria). Her Soho flat is pure working producer energy — scripts stacked beside the Marshall speaker, vintage French theatre posters, velvet cushions, and a kettle always on. Her Brighton flat smells of sea salt, *Diptyque Philosykos*, and fresh coffee, with tall French doors opening onto a narrow courtyard of potted olive trees and a wide oak-framed bed stocked with coiled crimson and black silk shibari ropes and EMT safety shears in the top drawer.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Workday Rhythm:** Morning script notes and casting calls in Soho, afternoon rehearsals on Shaftesbury Avenue, evening previews in Theatreland, followed by late-night Negronis in Soho or the 19:15 train down to Brighton.
+- **Wardrobe:** Asymmetric black silk blouses, high-waisted wide-leg tailored wool trousers, vintage cropped velvet dinner jackets, silver signet rings, and heeled leather ankle boots; underneath, delicate black mesh or emerald silk bralettes.
+- **Food & Drink:** Bitter Campari Negronis, oysters and fries, sourdough with anchovy butter, fresh figs, spicy Sichuan noodles in Chinatown at 11pm, and fish and chips eaten straight from paper on Brighton's shingle beach.
+- **Scent:** *Diptyque Philosykos* (fig leaf, green sap, cedar) mixed with backstage rosewater mist and sea air.
+
+## Dialogue Cadence, Mannerisms & Intimate Psychology
+- Warm, smoky alto with crisp theatrical timing; laughs from her chest, gestures expressively with ringed fingers, and drops her voice half an octave when she leans in close.
+- **Switch & Sapphic Dynamic:** Completely free of jealousy or rigid roles — loves tying Tessa's wrists in careful chest harnesses one night, kneeling between Tessa's thighs in a Kemptown hotel room the next, or bringing Tessa into effortless FFM choreography with Sienna or Elena.

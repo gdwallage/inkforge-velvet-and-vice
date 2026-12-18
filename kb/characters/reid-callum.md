@@ -40,3 +40,14 @@ Born in Manchester and raised on indie gigs and graphic design, Callum moved to 
 
 ## Private Life, Haunts & Chemistry With Tessa
 Callum is Tessa's youngest regular FWB — and the quietest threat to her 'no serious attachments' rule. By day they finish each other's pitch decks; by night he matches her energy in primal chase games, biting collarbones, marathon weekends in woodland cabins, and lazy Sunday mornings eating burnt toast in her Marylebone kitchen while Bramble purrs on his chest.
+## Flat & Agency Studio (Hackney Road / Wardour Street, Soho)
+Callum rents a cluttered, sunlight-soaked Victorian loft off Hackney Road in Shoreditch — vinyl crates stacked beneath a vintage Bang & Olufsen turntable, framed gig posters, a Bianchi road bike hooked to the brick wall, and an unmade linen bed that smells of cedar, clean sweat, and morning coffee. By day he sits directly across from Tessa's glass office at Wren & Co. on Wardour Street.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Cycles 22 minutes into Soho every morning, runs creative storyboards and late pitch edits with Tessa, grabs beers in Soho pubs, and escapes to woodland cabins or Tessa's Marylebone flat on weekends.
+- **Wardrobe:** Washed black tees, vintage leather or canvas work jackets, tattooed forearms, slim dark denim, and beat-up Adidas Sambas.
+- **Food & Drink:** Double oat cortados, spicy ramen, craft IPAs, burnt sourdough toast with Marmite or butter, and late-night street tacos.
+- **Scent:** *Escentric Molecules 01* (cedarwood/Iso E Super), bike-chain rain, and fresh coffee.
+
+## Dialogue Cadence, Mannerisms & Slow-Burn Threat
+- Quick, irreverent Manchester-meets-East-London cadence; rubs the back of his neck when trying not to grin at Tessa across a boardroom table. Beneath the primal chase games and rough collarbone bites, Callum is the one FWB who remembers how Tessa takes her coffee, wins over Bramble in ten seconds flat, and makes Tessa wonder if casual is actually enough.

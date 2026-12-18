@@ -46,3 +46,9 @@ Private spa steam-room encounters, quiet riverside flats, and post-concert night
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** SE10 (Greenwich Peninsula & Maritime Town Centre)
+- **Nearest Stations & Drop-Offs:** North Greenwich (Jubilee line), Cutty Sark (DLR), Thames Clipper
+- **Surrounding Streetscape:** Wren's Naval College colonnades, Cutty Sark, riverside promenades, and luxury peninsula spa hotels.
+- **Time-of-Day Rhythm & Acoustics:** Cool river breeze, warm limestone, quiet riverside balconies facing Canary Wharf's lights.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

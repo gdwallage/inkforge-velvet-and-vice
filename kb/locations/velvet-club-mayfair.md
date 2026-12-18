@@ -34,3 +34,9 @@ Clara Houghton's domain and Julian Cross's preferred venue. Strict no-phones pol
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 0.9 km | Walk: 11 min | Cycle: 4 min | Cab/Uber: 6-10 min (night 4-5 min) | Tube: Bond St -> Green Park
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1K (Off Mount St, Mayfair)
+- **Nearest Stations & Drop-Offs:** Bond Street / Green Park (11 min walk from Tessa's flat)
+- **Surrounding Streetscape:** Unmarked black Georgian door, brass bell, crimson-velvet basement bar, and six keycarded upper play suites.
+- **Time-of-Day Rhythm & Acoustics:** Phone-camera stickers at reception; 3am licence; complimentary silk robes and aftercare tea.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

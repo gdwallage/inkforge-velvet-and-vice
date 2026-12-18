@@ -49,3 +49,15 @@ The eldest son of a Leeds civil engineer, Marcus earned a scholarship to Cambrid
 
 ## Private Life, Haunts & Chemistry With Tessa
 Marcus and Tessa clash constantly by daylight whenever her Soho agency pitches luxury lifestyle budgets to his portfolio brands — he accuses her of inflating VIP hospitality lines; she tells him he wouldn't recognise atmosphere if it bit him. That friction detonated one rainy Thursday at 9:30pm after everyone else left his One Canada Square boardroom. Since then they have maintained an addictive, unspoken on/off arrangement of locked boardroom desks, moving glass lifts, and skyline windows — punctuated by rare, disarming moments when Marcus drops the corporate armour and admits he clears his Friday diary whenever she texts.
+## Residence & Corporate Domain (Canary Wharf, E14)
+Marcus works on the 39th floor of One Canada Square in Canary Wharf and lives eight minutes' walk away in a 45th-floor glass-walled penthouse in Landmark Pinnacle overlooking the sweeping bend of the Thames toward Greenwich and The O2. His apartment is razor-clean architectural minimalism: smoked-oak floors, charcoal B&B Italia sofa, floor-to-ceiling triple-glazed windows whose motorised blinds stay open all night so London's skyline glitters across the dark bedroom, a stainless-steel kitchen stocked mainly with San Pellegrino, espresso pods, protein shakes, and vintage Burgundy, and an underground bay housing a dark-green Aston Martin Vantage.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **05:45–08:00:** Heavy deadlifts and rowing intervals at Third Space Canary Wharf, double black Americano, straight into 8am Frankfurt and New York M&A calls.
+- **Wardrobe:** Slim-tailored Tom Ford midnight-navy and slate suits, crisp white poplin shirts (sleeves rolled to mid-forearm by 7pm), steel Jaeger-LeCoultre Reverso on his left wrist, and black cashmere scarves.
+- **Food & Drink:** Dry-aged sirloin at Goodman Canary Wharf, sashimi, black coffee, cold sparkling water, and neat Macallan or Pinot Noir after closing a deal.
+- **Scent:** *Tom Ford Oud Wood*, cold espresso, and crisp ozone from high-altitude air conditioning.
+
+## Dialogue Cadence, Mannerisms & Unspoken Tension
+- Clipped, competitive, fast-paced London/Yorkshire-edged baritone; taps his Montblanc pen once when impatient and loosens his tie the second the boardroom glass doors lock.
+- **Chemistry With Tessa:** Professional sparring is their foreplay. Every argument over agency hospitality margins crackles with unresolved attraction — and beneath the rough wall-pinned urgency sits a quiet, dangerous tenderness neither of them admits out loud (though Marcus routinely cancels Friday dinners in Mayfair the moment Tessa texts *"Still at the Wharf?"*).

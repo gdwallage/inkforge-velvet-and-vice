@@ -49,3 +49,9 @@ Spontaneous weekend getaways, LGBTQ+ club nights in Kemptown, open-balcony sea-b
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** BN1 / BN2 (Seafront, The Lanes, Kemptown)
+- **Nearest Stations & Drop-Offs:** Brighton Station (55-60 min fast train from London Victoria / London Bridge)
+- **Surrounding Streetscape:** Regency cream-stucco crescents, Brighton Palace Pier, pebble beach, queer-friendly nightlife, and boutique seafront hotels.
+- **Time-of-Day Rhythm & Acoustics:** Salt air, gulls, loose weekend rhythm; zero London corporate stiffness.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

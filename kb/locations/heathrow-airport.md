@@ -46,3 +46,9 @@ Layover hotel quickies, First-Class lounge showers, and anonymous transit-strang
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** TW6 (Terminals 2, 3, 4, 5)
+- **Nearest Stations & Drop-Offs:** Heathrow Express (15 min from Paddington), Elizabeth line (30 min from Bond St)
+- **Surrounding Streetscape:** International gateway terminals, Concorde Room / First-Class lounges, private shower suites, and Sofitel T5.
+- **Time-of-Day Rhythm & Acoustics:** 24/7 international glamour; tight boarding clocks; soundproofed terminal suites.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

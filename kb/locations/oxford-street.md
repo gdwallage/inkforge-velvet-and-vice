@@ -45,3 +45,9 @@ Private after-hours styling appointments, locked fitting-room quickies, and luxu
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1C / W1D (Marble Arch to Tottenham Ct Rd)
+- **Nearest Stations & Drop-Offs:** Bond Street, Oxford Circus, Tottenham Court Road
+- **Surrounding Streetscape:** Selfridges, John Lewis, flagship boutiques, and upper-floor personal-shopping suites.
+- **Time-of-Day Rhythm & Acoustics:** 90,000+ daily shoppers by afternoon; shutters down and quiet upper showrooms after 9pm.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

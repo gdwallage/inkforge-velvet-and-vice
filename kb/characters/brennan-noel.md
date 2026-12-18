@@ -35,3 +35,8 @@ Lobby gatekeeper grounding Tessa's Marylebone building.
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Lobby Desk & Marylebone Watch (Chiltern Street Mansion Block)
+Noel Brennan, 58, has been the daytime porter at Tessa's Chiltern Street mansion block for fourteen years — stationed behind the polished oak desk in the black-and-white chequered marble lobby from 7am to 6pm Monday to Saturday.
+
+## Relationship With Tessa & Neighbourhood Role
+- Keeps spare golf umbrellas for sudden London downpours, knows every local black cabbie by first name, accepts dry cleaning, and greets 8am sunglasses-wearing guests exiting the brass cage lift with a deadpan, impeccably polite *"Morning, sir — mind the step."*

@@ -32,3 +32,9 @@ Pre-Paris champagne dates, anonymous traveller flirtations, and spontaneous week
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 2.4 km | Walk: 30 min | Cycle: 10 min | Cab/Uber: 12-18 min (night 7-9 min) | Tube: Baker St -> King's Cross St Pancras (6 min)
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** N1C 4QP (Upper Concourse, St Pancras)
+- **Nearest Stations & Drop-Offs:** King's Cross St Pancras (6 min Tube from Baker St)
+- **Surrounding Streetscape:** Art Deco brass booths, 'Press for Champagne' buttons, and glass screens overlooking Eurostar platforms.
+- **Time-of-Day Rhythm & Acoustics:** Sparkling, celebratory, steps from Paris departures.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

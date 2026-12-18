@@ -39,3 +39,14 @@ Educated at Winchester and Gray's Inn, Alistair Thorne is a formidable commercia
 
 ## Private Life, Haunts & Chemistry With Tessa
 He met Tessa when she consulted him on an Olympia expo sponsorship contract. Within twenty minutes of signing off the final clause, Tessa's deliberate verbal sparring earned a raised eyebrow and an invitation to stay after his clerk left. Alistair specialises in brat-taming, over-the-knee spanking, leather crops, silent under-desk service, and immaculate aftercare — never losing his dry judicial wit even while enforcing every rule.
+## Chambers & Weekend Cottage (Temple, EC4 & Henley-on-Thames)
+Alistair practises commercial law from oak-panelled chambers in Inner Temple (15 minutes by cab from Soho) and keeps a quiet Georgian pied-à-terre in Bloomsbury plus a flint-walled weekend cottage outside Henley. His chambers feature tall leaded windows, leather-topped partner desks, heavy soundproofed oak doors, and a locked walnut credenza holding neatly rolled leather crops and silk ties.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** 7am case prep, court appearances or arbitrations until 5pm, quiet evening claret at his club or late-night private sessions once his clerk locks up at 7:30pm.
+- **Wardrobe:** Dark chalk-stripe bespoke suits, crisp cutaway collars, silk pocket squares, and handmade Church's brogues.
+- **Food & Drink:** Smoked salmon on brown bread, roast grouse in season, aged Cheddar, claret, and dry Martinis.
+- **Scent:** *Floris No. 89* (bergamot, lavender, sandalwood, vetiver).
+
+## Dialogue Cadence, Mannerisms & Discipline Style
+- Crisp, razor-sharp judicial RP; raises one eyebrow when Tessa gives him cheek, counts strokes aloud in an even voice, and balances stern brat-taming with attentive, warm-blanket aftercare.

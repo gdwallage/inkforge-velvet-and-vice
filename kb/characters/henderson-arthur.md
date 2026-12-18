@@ -37,3 +37,8 @@ Vanilla & Brighton social anchor across the landing.
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Flat 3A & Savile Row Craft (Chiltern Street / Mayfair)
+Arthur Henderson, 38, lives directly across the third-floor landing from Tessa with his partner Ben Okafor. Senior bespoke cutter on Savile Row, Arthur's half of Flat 3A features framed tailoring patterns, fresh white peonies, and immaculate wool coats.
+
+## Relationship With Tessa & Neighbourhood Role
+- Frequently pins Tessa's sample-sale blazers before Olympia or Mayfair launches, swaps spare bottles of Chablis on Friday evenings, feeds Bramble when Tessa flies out of LCY or takes the Eurostar, and trades sharp Kemptown Brighton recommendations with Ben.

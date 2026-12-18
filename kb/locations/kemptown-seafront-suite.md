@@ -31,3 +31,9 @@ Camille Vance and Tessa's favourite Brighton escape after Kemptown queer club ni
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 87.5 km | Train: 55-60 min to Brighton + 18 min walk / 6 min cab
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** BN2 1TL (Marine Parade, Brighton)
+- **Nearest Stations & Drop-Offs:** Brighton Station (6 min cab)
+- **Surrounding Streetscape:** High-ceilinged Regency bow-window suite with freestanding copper bath facing the Channel and wrought-iron balcony.
+- **Time-of-Day Rhythm & Acoustics:** 2400K warm lamps, sea breeze through French doors, crisp linen.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

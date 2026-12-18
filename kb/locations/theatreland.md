@@ -46,3 +46,9 @@ Dressing-room quickies during intervals or after curtain call, VIP opening-night
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** WC2H / WC2E (Shaftesbury Ave, Drury Lane, Covent Garden)
+- **Nearest Stations & Drop-Offs:** Leicester Square, Covent Garden, Holborn
+- **Surrounding Streetscape:** Gilded Edwardian proscenium theatres, stage doors in narrow alleys, pre-theatre champagne bars, and cast pubs.
+- **Time-of-Day Rhythm & Acoustics:** 7:15pm rush, dead-quiet 8pm-10pm during Act I/II, electric stage-door buzz at 10:30pm.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

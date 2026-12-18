@@ -48,3 +48,9 @@ High-protocol D/s suites at Velvet, Julian Cross's townhouse study, connecting f
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1K / W1S (Mount St, Berkeley Sq, Savile Row)
+- **Nearest Stations & Drop-Offs:** Bond Street (Elizabeth/Jubilee), Green Park (Jubilee/Piccadilly/Victoria)
+- **Surrounding Streetscape:** Flagship bespoke tailors, art galleries, Scott's, Connaught Bar, and unmarked private club doors.
+- **Time-of-Day Rhythm & Acoustics:** Discreet black-cab drop-offs along Mount St mews; zero paparazzi tolerance; 2600K warm chandelier spill.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

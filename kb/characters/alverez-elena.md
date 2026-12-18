@@ -40,3 +40,14 @@ Born in Madrid to a family of leather-goods artisans and educated at Central Sai
 
 ## Private Life, Haunts & Chemistry With Tessa
 Sharp-eyed, velvety-voiced, and smelling of *Byredo Velvet Haze*, Elena turns late-evening showroom fittings on Regent Street and Westfield's Village VIP suites into slow-burning sapphic encounters. She has an encyclopaedic knowledge of fit, seamed hosiery, wand overstimulation, and ergonomic harness play, and joins Tessa and Camille in Brighton whenever she wants a break from West End retail.
+## Atelier & Flat (Regent Street / Fitzrovia, W1)
+Elena runs a velvet-draped couture lingerie and fetish-wear showroom on a quiet side street just off Regent Street (12 minutes' walk from Tessa's Marylebone flat) and lives ten minutes north in a sunlit Fitzrovia mansion flat above a gallery. Her showroom houses custom glass cases of French Chantilly lace, Italian liquid latex, Japanese silk cords, bespoke harnesses, and three-way gilded fitting mirrors behind heavy emerald curtains.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Morning supplier calls with Madrid and Paris pattern-makers, private daytime fittings for fashion stylists and West End stars, and late-evening champagne appointments.
+- **Wardrobe:** Architectural black midi skirts, sheer silk blouses, razor-sharp stiletto boots, and tailored coats hiding couture lace or latex underneath.
+- **Food & Drink:** Jamón ibérico, manchego, Rioja reserva, chilled cava, espresso with a twist of lemon peel, and dark-chocolate-dipped figs.
+- **Scent:** *Byredo Velvet Haze* (patchouli, cacao, musk) and fresh leather/latex polish.
+
+## Dialogue Cadence, Mannerisms & Sapphic Chemistry
+- Velvety, unhurried, subtly Madrid-accented English; traces fabric along a woman's ribs while adjusting a strap and drops her gaze slowly to lips and collarbone.

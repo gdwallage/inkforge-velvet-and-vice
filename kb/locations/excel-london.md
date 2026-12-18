@@ -46,3 +46,9 @@ Boat-show yacht-cabin trysts, promoter VIP suite encounters, and connecting hote
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** E16 1XL (Royal Victoria Dock)
+- **Nearest Stations & Drop-Offs:** Custom House (Elizabeth line — 20 min from Bond St; DLR)
+- **Surrounding Streetscape:** 100,000 sqm waterfront exhibition halls, indoor marina for London Boat Show, skybridges to Novotel/Aloft/Sunborn Yacht Hotel.
+- **Time-of-Day Rhythm & Acoustics:** Crisp trade-show lighting inside; reflective dock water outside.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

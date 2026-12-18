@@ -44,3 +44,9 @@ Champagne-bar pickups, spontaneous Paris Eurostar weekends, and candlelit St Pan
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** N1C 4AP (Euston Rd)
+- **Nearest Stations & Drop-Offs:** Circle, H&C, Met, Northern, Piccadilly, Victoria lines, Eurostar
+- **Surrounding Streetscape:** Diagrid King's Cross concourse beside St Pancras's Victorian Gothic hotel and Europe's longest champagne bar.
+- **Time-of-Day Rhythm & Acoustics:** 10 min Tube or 7-9 min late-night cab from Marylebone.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

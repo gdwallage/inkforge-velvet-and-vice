@@ -33,3 +33,9 @@ Pre-flight quickies and anonymous transit-lounge chemistry before long-haul depa
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 27.0 km | Express: 15 min from Paddington | Elizabeth line: 30 min | Cab: 30-65 min
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** TW6 2GA (Terminal 5, Heathrow)
+- **Nearest Stations & Drop-Offs:** Heathrow Express (15 min from Paddington) / Elizabeth line (30 min)
+- **Surrounding Streetscape:** Frosted-glass marble shower suites, private daybeds, chilled champagne, and runway views.
+- **Time-of-Day Rhythm & Acoustics:** Hushed luxury under a ticking boarding clock.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

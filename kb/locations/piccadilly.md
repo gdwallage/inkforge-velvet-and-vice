@@ -46,3 +46,9 @@ Classic 'stranger at the bar' pickups, anonymous keycard handoffs, connecting ho
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1J / SW1Y (Piccadilly, Burlington Arcade, St James's)
+- **Nearest Stations & Drop-Offs:** Piccadilly Circus, Green Park
+- **Surrounding Streetscape:** Grand five-star hotel foyers (Ritz, Hotel Cafe Royal, Claridge's nearby), Burlington Arcade glass roof, leather cocktail booths.
+- **Time-of-Day Rhythm & Acoustics:** Polished mahogany hush; brass room keys; late-night black cabs queued outside hotel canopies.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

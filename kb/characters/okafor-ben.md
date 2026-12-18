@@ -36,3 +36,8 @@ Vanilla & art-world social anchor.
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Flat 3A & Mayfair Gallery Orbit (Chiltern Street / Cork Street)
+Ben Okafor, 36, directs a contemporary photography and sculpture gallery off Cork Street in Mayfair and shares Flat 3A with Arthur Henderson. Warm, loud-laughing, and endlessly well-connected, Ben introduces Tessa to photographers, stylists, and Brighton weekend hosts.
+
+## Relationship With Tessa & Neighbourhood Role
+- Always keeps cold Sancerre in the fridge for landing catch-ups, spoils Bramble shamelessly with tuna treats when Tessa is away, and acts as Tessa's trusted gay best-friend sounding board whenever an FWB like Callum or Marcus starts getting too close to her heart.

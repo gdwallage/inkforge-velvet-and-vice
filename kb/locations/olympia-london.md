@@ -45,3 +45,9 @@ Fashion-week backstage quickies, Theo Bellamy's boudoir photography booths, and 
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W14 8UX (Hammersmith Rd, West Kensington)
+- **Nearest Stations & Drop-Offs:** Kensington (Olympia) Overground, Hammersmith, Shepherd's Bush
+- **Surrounding Streetscape:** Grade II* Victorian barrel-vaulted iron-and-glass Grand Hall hosting fashion weeks, photography expos, and adult lifestyle/erotica shows.
+- **Time-of-Day Rhythm & Acoustics:** Daylight streaming through ironwork onto catwalks and curtained backstage/VIP booths.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

@@ -36,3 +36,9 @@ Dominic Mercer's brutalist concrete-and-oak home, Olympia's fashion/erotica/phot
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W8 / W11 / W12 / W14 / TW6
+- **Nearest Stations & Drop-Offs:** Central, District, Piccadilly, Elizabeth lines
+- **Surrounding Streetscape:** Leafy Holland Park & Kensington stucco terraces, Olympia, Westfield White City, and Heathrow corridor.
+- **Time-of-Day Rhythm & Acoustics:** Quiet residential streets hiding brutalist architectural studios and exhibition halls.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

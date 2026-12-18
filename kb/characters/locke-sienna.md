@@ -41,3 +41,14 @@ Trained at RADA and cast straight into West End drama and musical leads on Shaft
 
 ## Private Life, Haunts & Chemistry With Tessa
 Between matinee and evening shows, or after champagne-soaked Theatreland parties, Sienna pulls Tessa into locked dressing rooms, Westfield designer fitting rooms, or Cotswolds garden hedges — thriving on near-discovery thrills and joyful FFM nights.
+## Dressing Room & Flat (Shaftesbury Avenue / Covent Garden)
+Sienna rents a bright one-bedroom flat above a floral shop near Seven Dials in Covent Garden (five minutes' walk from Theatreland stage doors and 18 minutes' walk from Tessa's flat). Between matinees and evening curtain calls, her dressing room off Shaftesbury Avenue is a warm chaos of ring-lit vanity mirrors, silk dressing gowns, half-empty champagne flutes, and stage bouquets.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Afternoon vocal warm-ups, 7:30pm curtain up, 10:30pm stage-door exits straight into Soho cocktail bars or VIP opening-night after-parties promoted by Tessa.
+- **Wardrobe:** Bias-cut silk slip dresses, oversized vintage leather jackets, strappy heels, and bold statement earrings.
+- **Food & Drink:** Green smoothies before shows, champagne and salted almonds after curtain call, truffle pasta at midnight.
+- **Scent:** *YSL Libre* and warm theatrical hairspray/rosewater.
+
+## Dialogue Cadence, Mannerisms & Thrill-Seeking Energy
+- Expressive, breathless, effortlessly flirtatious; drops her clear West End projection straight into a conspiratorial whisper against Tessa's ear in crowded VIP rooms and fitting booths.

@@ -40,3 +40,7 @@ Purely anonymous (~10% of series). Sharp coat, whisky neat at a Soho or Piccadil
 - **London Context:** Grounded in authentic W1/Soho/Brighton daily rhythms, real cab/rail timings, and crisp British dialogue.
 - **Sensory Cues:** Specific wardrobe textures, ambient lighting, cologne/perfume notes, and realistic post-encounter exits so even brief appearances feel three-dimensional.
 - **Continuity Guardrail:** Consistent with Tessa's 1st-person ('I') voice, 18+ adult consent rules, and `00-transit-and-distance-matrix.md`.
+## Archetype Profile & Encounter Rules (~10% of Series)
+- **Who He Is:** A sharp-coated, self-assured stranger in his early-to-mid thirties met across a dimly lit Piccadilly hotel bar or Soho cocktail lounge — perhaps a visiting Milanese architect, an Edinburgh barrister in town for an appeal, or an off-duty film editor. No surnames, no LinkedIn, no phone numbers.
+- **Sensory Signature:** Neat whisky or dry Martini, wool coat over crisp collar, direct eye contact across the bar, a brass hotel keycard slid quietly across polished mahogany.
+- **Narrative Purpose:** Pure, guilt-free female-gaze stranger fantasy — intense mutual appetite, zero morning-after strings, gone by 8am into a waiting cab back to Chiltern Street.

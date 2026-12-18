@@ -46,3 +46,9 @@ Spontaneous European weekend getaways, pre-flight lounge flirtation, and Sunday-
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** E16 2PX (Hartmann Rd, Royal Docks)
+- **Nearest Stations & Drop-Offs:** London City Airport DLR (12 min from Canary Wharf)
+- **Surrounding Streetscape:** Compact single-runway dockside terminal with 20-minute check-in to gate efficiency.
+- **Time-of-Day Rhythm & Acoustics:** Brisk business-flyer tempo; effortless Friday afternoon European escapes.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

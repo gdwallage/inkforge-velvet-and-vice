@@ -34,3 +34,9 @@ After-hours pitch prep with Callum Reid or Marcus Sterling, locked office sofa s
 
 ## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
 - 1.2 km | Walk: 15 min | Cycle: 6 min | Cab/Uber: 8-14 min (night 5-7 min) | Tube: Bond St -> Tottenham Ct Rd
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** W1F (Wardour St, Soho)
+- **Nearest Stations & Drop-Offs:** Tottenham Court Rd / Oxford Circus (15 min walk from Tessa's flat)
+- **Surrounding Streetscape:** Third-floor Georgian ad-agency loft with pale-oak pitch table, edit bays, velvet office sofa, and chilled Sancerre fridge.
+- **Time-of-Day Rhythm & Acoustics:** Creative buzz 9am-6:30pm; dead-quiet Soho neon sanctuary after 7:30pm.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

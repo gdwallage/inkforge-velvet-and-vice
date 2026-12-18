@@ -48,3 +48,9 @@ Pride and queer nightlife, sapphic flirtation with Camille Vance, backstage caba
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** BN2 1 (St James's St & Marine Parade)
+- **Nearest Stations & Drop-Offs:** 18 min seafront walk or 6 min cab from Brighton Station
+- **Surrounding Streetscape:** Brighton's historic LGBTQ+ quarter packed with cabaret cellars, leather/kink bars, Georgian guesthouses, and seafront suites.
+- **Time-of-Day Rhythm & Acoustics:** Warm amber lamps + neon spill; 2am-3am cabaret energy; open French balcony doors.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.

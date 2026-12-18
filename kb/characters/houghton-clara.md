@@ -41,3 +41,14 @@ A former couture milliner who designed hats for Ascot and West End productions b
 
 ## Private Life, Haunts & Chemistry With Tessa
 Poised, commanding, and impeccably fair, Clara runs Velvet's strict no-camera etiquette, hosts invitation-only femdom salons, and occasionally invites Tessa into FFM keyholder evenings or stage-sofa exhibition nights. Between events she and Tessa meet for midweek matcha and gossip in Mayfair.
+## Velvet Club & Residence (Mount Street, Mayfair, W1)
+Clara owns and hosts **Velvet**, the discreet Mayfair members' club behind an unmarked black door off Mount Street, and lives in a jewel-box penthouse apartment directly above the club's top-floor suites. Her private drawing room is lined with antique hat blocks from her couture millinery years, velvet chaises, and a mirrored dressing alcove.
+
+## Daily Vanilla Routine, Wardrobe, Food & Scents
+- **Routine:** Afternoon millinery commissions and club curation, midweek matcha catch-ups with Tessa in Mayfair, and 9pm–3am hosting at Velvet's door and upstairs salons.
+- **Wardrobe:** Structured corseted evening dresses, vintage Dior bar jackets, sheer opera gloves, and immaculate red lipstick.
+- **Food & Drink:** Ceremonial matcha, Champagne Laurent-Perrier Rosé, truffled brie, and spiced figs.
+- **Scent:** *Guerlain Shalimar* or *Maison Crivelli Rose Saltifolia*.
+
+## Dialogue Cadence, Mannerisms & Club Authority
+- Poised, unhurried, warmly formidable; never needs to raise her voice to clear a room or set a boundary, and delights in mentoring Tessa's dominant/keyholder confidence during FFM salons.

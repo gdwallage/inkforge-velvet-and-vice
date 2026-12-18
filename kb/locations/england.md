@@ -39,3 +39,9 @@ Cross-country First-Class rail escapes, coastal hotel weekends, and strict UK ad
 - Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
 - Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
 - Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
+## Micro-Geography & Crowd Rhythms
+- **Postcode / Axis:** UK
+- **Nearest Stations & Drop-Offs:** National Rail, Heathrow (LHR), London City (LCY)
+- **Surrounding Streetscape:** Sovereign English setting anchoring British English, UK licensing laws, Sterling currency, and London-to-Brighton geography.
+- **Time-of-Day Rhythm & Acoustics:** Authentic seasons, rail timetables, and contemporary UK urban/coastal texture.
+- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
