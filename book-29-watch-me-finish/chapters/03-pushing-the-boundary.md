@@ -1,0 +1,18 @@
+---
+chapter_number: 3
+title: Pushing the Boundary
+pov: Tessa Wren (1st Person)
+tone: Voyeur / Playful
+heat_level: 4
+setting: Boutique suite (Stratford)
+sexual_activity: Mutual masturbation across a hotel room
+kink_trope: Directed self-pleasure
+status: outlined
+---
+
+# Chapter 03: Pushing the Boundary
+
+<!-- Book 29: Watch Me Finish | Voyeur / Playful | Directed self-pleasure | Boutique suite (Stratford) | Heat 5/5 -->
+
+## Scene Focus
+Drinks, wardrobe details, quiet teasing, and stepping past polite small talk.
