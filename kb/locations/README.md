@@ -5,6 +5,7 @@
   - [Brighton & Hove](brighton.md) (`City`)
   - [Kemptown (LGBTQ+ Quarter)](kemptown-brighton.md) (`District`)
   - [The West End](west-end.md) (`District`)
+    - [Tessa's Flat — Chiltern Street, Marylebone (W1)](tessas-marylebone-flat.md) (`Residence`)
   - [Theatreland (Shaftesbury Ave & Covent Garden)](theatreland.md) (`District`)
   - [Soho](soho.md) (`District`)
   - [Mayfair](mayfair.md) (`District`)
