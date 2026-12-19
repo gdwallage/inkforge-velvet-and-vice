@@ -7,6 +7,7 @@ heat_level: 3
 setting: Tessa's Marylebone Flat
 sexual_activity: Lazy spooning sex & unhurried grinding
 status: outlined
+published: true
 ---
 
 # Chapter 16: The Core Set-Piece (Part II)

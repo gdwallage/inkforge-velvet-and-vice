@@ -5,7 +5,7 @@ book_number: 1
 title: Rain on the Skylight
 target_words: 38000
 status: draft
-published: false
+published: true
 adult_content: true
 blurb: 'Book 1 of Velvet and Vice (Phase I: Morning Coffee & Silk Sheets): Rain on
   the Skylight. Set in Tessa''s Marylebone Flat, Tessa Wren dives into lazy spooning

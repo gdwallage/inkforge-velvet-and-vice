@@ -7,6 +7,7 @@ heat_level: 3
 setting: Tessa's Marylebone Flat
 sexual_activity: Lazy spooning sex & unhurried grinding
 status: outlined
+published: true
 ---
 
 # Chapter 07: Leaving the Crowd
