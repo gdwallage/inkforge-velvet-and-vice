@@ -12,11 +12,6 @@ published: true
 
 # Chapter 05: Arrival & First Look
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Stepping into the venue; bar light, crowd hum, and unbroken eye contact.
-
 The moment I step through the velvet curtain, the world shifts. The air is thick with anticipation and the soft hum of conversation, punctuated by the clink of glasses and the occasional burst of laughter. The bar stretches before me, a sleek expanse of polished wood and gleaming glass, bathed in the warm glow of low-hanging lamps. I scan the room, my heart beating a little faster as I take in the scene.
 
 And then I see him.

@@ -12,11 +12,6 @@ published: true
 
 # Chapter 18: Aftercare & Quiet Truth
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Water, warm tea/Chablis, cashmere, and unguarded post-sex conversation.
-
 As Tessa toweled off her damp skin, she could hear Ben puttering around in the kitchen — the soft clink of a teacup being set on a saucer, the gentle gurgle of the kettle. A moment later, he appeared at the bathroom doorway, holding out a steaming mug of chamomile tea. His hair was rumpled from their earlier activities, and his cheeks were still flushed with exertion.
 
 "Thought you might like this," he said, his voice low and intimate in the quiet of the early morning.
@@ -133,11 +128,6 @@ The end (For now).
 
 # Chapter 19: The Cab Home (or Morning After)
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
-
 ## Chapter Summary
 - **Tessa:** Drunk on post-club endorphins and champagne, she texts Ben a sleepy 'coming home' message as she steps into her Chiltern Street building at 3am.
 - **Ben:** Wakes to find Tessa passed out naked on top of the duvet, still wearing his dress shirt. He smirks, slips back under the covers, and wakes her with slow kisses along her spine.
@@ -210,11 +200,6 @@ The end. (For now.)
 ### IMMEDIATELY FOLLOWING CHAPTER ON DISK (Ch 19: The Cab Home (or Morning After))
 (Opening / beat sheet — set up smoothly into this):
 # Chapter 19: The Cab Home (or Morning After)
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
 
 ## Chapter Summary
 - **Tessa:** Drunk on post-club endorphins and champagne, she texts Ben a sleepy 'coming home' message as she steps into her Chiltern Street building at 3am.
@@ -289,11 +274,6 @@ The end. (For now.)
 (Opening / beat sheet — set up smoothly into this):
 
 # Chapter 19: The Cab Home (or Morning After)
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
 
 As Tessa stumbled into her flat at 3am, her head swimming with a mix of champagne and endorphins, she fumbled for her phone and sent Ben a quick text: "Home safe. See you in bed."
 

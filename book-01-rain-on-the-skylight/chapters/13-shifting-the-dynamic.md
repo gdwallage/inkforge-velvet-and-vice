@@ -12,11 +12,6 @@ published: true
 
 # Chapter 13: Shifting the Dynamic
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Introducing the book's specific kink, restraint, toy, or power exchange.
-
 As the evening sun cast a warm glow through the windows of her Marylebone flat, Tessa settled back onto her velvet-covered chaise longue. She had been looking forward to this moment all week — an evening alone, free from the demands of work and social obligations. Reaching into the drawer of her bedside table, she pulled out a small, discreet package wrapped in black tissue paper. With practiced ease, she untied the bow and unfolded the layers of paper to reveal a sleek, elegant leather harness. The soft, supple material glistened under the golden light, and Tessa couldn't help but run her fingers over its surface, feeling the smooth grain beneath her fingertips.
 
 She had purchased this harness on a whim after a particularly intense evening at Velvet — Julian's exclusive members-only club in Mayfair. There, she had watched as Clara, one of the club's most experienced dominatrixes, had expertly guided a submissive male through a complex series of restraints and sensations. The way Clara had moved with such confidence and control had left Tessa feeling both aroused and curious. She had always been open to new experiences, but this was something different — a step into the unknown that she found herself eager to explore.
@@ -70,11 +65,6 @@ Task: Ghostwrite 4-6 rich, immersive paragraphs (approx. 500-700 words) continui
 
 Current Chapter (Shifting the Dynamic):
 # Chapter 13: Shifting the Dynamic
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Introducing the book's specific kink, restraint, toy, or power exchange.
 
 As Ben continued to explore her body with his hands and mouth, Tessa felt herself being drawn deeper into the experience. The sensation of the leather harness against her skin combined with Ben's expert touch was a heady mix that had her senses reeling. She could feel the heat building between her legs, her body aching for more.
 

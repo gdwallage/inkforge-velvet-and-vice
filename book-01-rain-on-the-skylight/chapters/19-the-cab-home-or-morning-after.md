@@ -12,11 +12,6 @@ published: true
 
 # Chapter 19: The Cab Home (or Morning After)
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
-
 The neon lights of Soho blurred past as the cab lurched through the night traffic. Tessa leaned her head against the cool glass, watching the cityscape morph into familiar territory: the curve of Oxford Street, the stately brick facades of Marylebone, and finally the cobbled stretch of Chiltern Street. As the cab pulled up outside Flat 3B, she fumbled in her clutch for her keys, her fingers clumsy with fatigue and a few too many glasses of champagne.
 
 Climbing the stairs to her door, Tessa felt a familiar sense of anticipation wash over her — not just for the comfort of her own bed, but for what the morning might bring. She knew that Ben would be waiting for her; he always was, ready with breakfast and his easy smile, making their Sunday mornings feel like the best part of the week.

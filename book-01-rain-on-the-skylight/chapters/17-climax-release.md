@@ -12,11 +12,6 @@ published: true
 
 # Chapter 17: Climax & Release
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Unfiltered, visceral orgasm and trembling immediate aftermath.
-
 As his hands traveled over her body, his fingers exploring every curve and dip, she felt a heat building inside her that was unlike anything she had ever experienced before. Her heart raced, her breath grew shallow, and her skin felt as if it were on fire with desire. She could feel herself getting wetter with each passing second, her body yearning for more of his touch.
 
 But just when she thought she couldn't take anymore, he slowed down, his hands becoming gentler, more tender. He kissed her again, this time slower and deeper, exploring her mouth with a newfound passion. She could feel the tension building inside her, the need for release growing stronger with each passing second.

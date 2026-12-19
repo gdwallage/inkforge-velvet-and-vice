@@ -12,11 +12,6 @@ published: true
 
 # Chapter 15: Raising the Edge
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Position change, tempo shift, dirty talk, or sensory intensification.
-
 Tessa felt Ben shift beneath her, his hands moving to grip her hips as he guided her movements. She could feel the heat of his body through the thin fabric of her silk robe, his chest rising and falling in time with her own breath. As they moved together, she let her head fall back, eyes closed, completely lost in the sensation.
 
 Ben's lips found the sensitive spot just below her ear, and he began to trail soft kisses down her neck, sending shivers down her spine. "You feel so good," he murmured, his voice low and husky with desire. "I could do this all day."
@@ -61,11 +56,6 @@ And so, as the sun began to rise outside our window, casting its warm golden glo
 
 # Chapter 16: The Core Set-Piece (Part II)
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Peak physical rhythm, breathlessness, and mutual surrender/control.
-
 Tessa felt Ben shift beneath her, his hands moving to grip her hips as he guided their movements. She could feel the heat of his body through the thin fabric of her silk robe, his chest rising and falling in time with her own breath. As they moved together, she let her head fall back, eyes closed, completely lost in the sensation.
 
 Ben's lips found the sensitive spot just below her ear, and he began to trail soft kisses down her neck, sending shivers down her spine. "You feel so good," he murmured, his voice low and husky with desire. "I could do this all day."
@@ -97,11 +87,6 @@ As we drifted off, I couldn't help but think about how lucky I was to have found
 And so, as the sun began to rise outside our window, casting its warm golden glow over the city, I snuggled in closer to Ben's side, ready to face whatever adventures lay ahead on the road to true love and self-discovery. The end.
 
 # Chapter 17: Afterglow & New Morning
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Post-coital intimacy, emotional connection, and quiet domesticity.
 
 As the first rays of sunlight began to peek through the curtains, casting a soft glow over the room, Tessa lay there wrapped in Ben's arms, feeling completely content. Their bodies were still intertwined, hearts beating in sync, as they basked in the warm afterglow of their lovemaking.
 

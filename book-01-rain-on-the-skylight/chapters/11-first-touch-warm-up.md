@@ -12,11 +12,6 @@ published: true
 
 # Chapter 11: First Touch & Warm-Up
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Hands, breath, temperature, and teasing focus before escalation.
-
 Tessa leaned in close, her breath warm against his ear as she whispered, "I want to touch you." She let her hands slide down his chest, feeling the muscles tense beneath her fingertips. He let out a soft groan, tilting his head back to give her better access.
 
 She traced the lines of his abs with her fingers, marveling at how they quivered under her touch. Her hands moved lower, cupping him through his pants and feeling him harden instantly. He gasped, his hips bucking slightly into her hand.

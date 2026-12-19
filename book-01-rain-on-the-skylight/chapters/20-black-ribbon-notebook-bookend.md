@@ -12,11 +12,6 @@ published: true
 
 # Chapter 20: Black-Ribbon Notebook Bookend
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Closing 1st-person reflection: What Has Happened & What Tessa Learnt.
-
 Tessa sat on her white IKEA chaise longue in her Marylebone flat, the black-ribbon Moleskine notebook open on her lap. She had just finished filling out the final page — eighty nights before she turned thirty. As she closed it gently and set the pen aside, a profound sense of peace washed over her. In the last eight weeks, she had lived every ounce of her life to the fullest.
 
 The soft glow from the table lamp illuminated her bare skin, the silk sheets tangled around her long legs. She could hear the rain pattering against the windows, the city humming outside. And for once, it was a sound that filled her with comfort rather than restlessness. Because in that moment, she knew exactly what she wanted — and who she wanted to share it with.

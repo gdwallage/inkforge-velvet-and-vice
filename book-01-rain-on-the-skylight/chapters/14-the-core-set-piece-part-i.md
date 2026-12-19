@@ -12,11 +12,6 @@ published: true
 
 # Chapter 14: The Core Set-Piece (Part I)
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Entering the signature sexual activity in vivid, grounded 1st-person sensory detail.
-
 As Ben's hand slid lower, his fingertips brushing the sensitive skin at the small of my back, I couldn't help but arch into his touch. The sensation was electric, sending shivers down my spine and making me forget all about the world outside this room.
 
 He leaned in closer, his breath warm against my neck as he whispered, "Tessa, you're so beautiful." His words sent a flutter through my stomach, and I felt myself melting under his gaze. His hands continued their exploration, mapping every curve of my body with an almost reverent touch.

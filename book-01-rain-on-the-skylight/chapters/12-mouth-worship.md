@@ -12,11 +12,6 @@ published: true
 
 # Chapter 12: Mouth & Worship
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Unhurried oral attention, pacing, and vocal responsiveness.
-
 Tessa's hands slid down to his hips, her fingers splaying wide as she pulled him closer. She could feel the muscles beneath the fabric of his shirt tensing under her touch, and a shiver ran through her at the thought of what lay underneath. His breath hitched slightly as she pressed herself against him, and she could feel the heat of his body through their clothes.
 
 Slowly, deliberately, Tessa began to unbutton his shirt, one small white disk at a time. With each button, more of his chest was revealed — smooth, tanned skin that felt like velvet under her fingertips. She traced the line of his collarbones with her thumbs, feeling him shiver again as she did so.

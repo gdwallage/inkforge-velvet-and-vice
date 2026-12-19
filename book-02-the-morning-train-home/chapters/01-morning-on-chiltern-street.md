@@ -11,11 +11,6 @@ status: outlined
 
 # Chapter 01: Morning on Chiltern Street
 
-<!-- Book 02: The Morning Train Home | Reunion Erotica · Longing, clothes half-off | Waterloo → Chiltern St | Heat 4/5 -->
-
-## Scene Focus
-Ordinary W1 morning: Regent's Park run, Bramble, espresso, and the day's mood.
-
 The sun was just beginning to peek over the horizon as Tessa laced up her running shoes, the familiar tightness of the double knots a comforting ritual in the early morning quiet. She stepped out onto Chiltern Street, the cool air stinging her lungs as she set off at a steady pace towards Regent's Park. The rhythmic thud of her feet on the pavement grounded her, each step an anchor against the whirlwind of thoughts that had kept her awake most of the night.
 
 Bramble trotted alongside her, his wagging tail swishing against her leg in sync with their shared rhythm. She smiled down at him, grateful for the company. At thirty-four, most of Tessa's friends had long since moved out to leafy suburbs or converted mews in Hackney, but Bramble was a constant presence — a furry confidant who never judged and always listened.

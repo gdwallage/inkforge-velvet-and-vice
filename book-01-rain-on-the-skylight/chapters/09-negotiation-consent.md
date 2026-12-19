@@ -12,11 +12,6 @@ published: true
 
 # Chapter 09: Negotiation & Consent
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Clear adult boundaries, safewords/signals if kink applies, and quiet anticipation.
-
 The soft rustle of silk filled the dimly lit bedroom as Tessa slowly unbuttoned her blouse, letting it slip from her shoulders to pool on the hardwood floor. She stood before him in nothing but a lacy bra, feeling more exposed than she had in months — not just physically, but emotionally as well. It was one thing to have casual encounters with strangers or even friends-with-benefits, but this...this felt different somehow. More intimate. More meaningful.
 
 She took a deep breath and reached behind her back to unclasp her bra, letting it fall away to join the blouse on the floor. She stood before him now, completely bare, feeling vulnerable yet powerful at the same time. His eyes roamed over her body hungrily, but there was something else in them as well — a quiet reverence that made her heart flutter.
@@ -114,11 +109,6 @@ Because that's what love was. And with [Name] in her corner, Tessa felt like she
 
 # Chapter 10: Undressing Slowly
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Tracking every piece of tailoring, silk, or heels hitting the floor.
-
 ### Chapter 10: Undressing Slowly
 
 Tessa stood in the middle of her bedroom, her heart pounding in her chest as she looked at the man standing before her. She had been wanting this for so long, and now that it was finally happening, she couldn't believe how nervous she felt.
@@ -198,11 +188,6 @@ But that's a story for another time. For now, all that mattered was this perfect
 The end... for now. Stay tuned for Book 2: Midnight on the Thames, where Tessa and her mystery lover's journey continues to unfold against the vibrant backdrop of London's nightlife.
 
 # Chapter 10: Undressing Slowly
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Tracking every piece of tailoring, silk, or heels hitting the floor.
 
 ### Chapter 10: Undressing Slowly
 

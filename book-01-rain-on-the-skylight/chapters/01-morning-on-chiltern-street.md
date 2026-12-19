@@ -12,11 +12,6 @@ published: true
 
 # Chapter 01: Morning on Chiltern Street
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Ordinary W1 morning: Regent's Park run, Bramble, espresso, and the day's mood.
-
 The rain in Marylebone doesn't usually arrive with a bang; it’s a polite, persistent grey smear against the glass, turning the world outside into a charcoal drawing. I lay still for a moment, buried under the weight of a heavy duvet and the lingering warmth of sleep, listening to the rhythmic patter against the skylight. It was that specific kind of Sunday morning where the air feels heavy with possibility, but the immediate priority is simply staying horizontal for five minutes more. The flat is quiet, save for the distant, muffled hum of a delivery van navigating the nearby side streets and the soft, wet thud of Bramble’s tail hitting the floorboards in the next room.
 
 A soft whine broke my sanctuary. Bramble, my oversized, slightly neurotic spaniel mix, had decided that the sun—or at least the grey approximation of it—was up, and his breakfast schedule was being flagrantly ignored. I felt the mattress dip as he hopped up, his damp nose pressing against my cheek with a cold, insistent pressure. He was a mess of bedraggled fur and soulful eyes, smelling faintly of damp grass and the London streets. I groaned, my voice thick with sleep, as I buried my face in his neck. He was my primary alarm clock, and he was never one for the snooze button.

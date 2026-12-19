@@ -12,11 +12,6 @@ published: true
 
 # Chapter 07: Leaving the Crowd
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Slipping through a backstage door, hotel lift, or private mews entrance.
-
 The air was heavy with the scent of rain, and Tessa could feel the first fat drops hitting her umbrella as she stepped out onto Chiltern Street. She took a deep breath, the cool evening breeze filling her lungs, and began walking east towards Soho. The neon signs glowed against the darkening sky, reflecting off puddles in the cobblestone streets. She passed the familiar facades of her favourite Italian restaurant, the boutique lingerie store that always had their mannequins posed in impossible contortions, and the small art gallery where she'd bought a print of an old London street scene last Christmas.
 
 As she neared Wardour Street, the crowds thickened, and the air was filled with the sounds of laughter and conversation. Tessa felt a familiar tingle of anticipation. She loved this city on nights like these — alive, pulsing, full of possibilities. She slipped through a narrow alleyway, the brick walls slick with rain, and emerged onto a quiet side street where a discreet wooden door stood slightly ajar. Tessa pushed it open, stepping into a dimly lit hallway. The air was warm, and she could hear the muffled sound of music and conversation coming from the other end. She made her way towards the source, her heart beating a little faster with each step. As she reached the door at the end of the hallway, she paused for a moment, taking another deep breath before pushing it open and stepping inside.
@@ -207,11 +202,6 @@ And so their love story began — a tale of passion, trust, and unbreakable bond
 
 Chapter 08: Behind Locked Doors
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Coat off, first unhurried kiss, and mutual appetite laid bare.
-
 The soft click of the lock echoes in the quiet corridor. Tessa steps inside, setting her Louboutins by the door before hanging her coat on the antique brass hook. Julian follows, his tall frame filling the doorway as he closes the door behind him with a gentle push. The latch catches, sealing them off from the rest of the world.
 
 They stand facing each other in the dim light spilling through the open bedroom door — Julian still in his charcoal three-piece suit, Tessa barefoot and clad only in her black silk Agent Provocateur lingerie. The air is thick with unspoken desire, their eyes locked on one another like magnets drawn together.
@@ -269,11 +259,6 @@ They stay like that for a long moment, their bodies entwined and hearts beating 
 But for now, she's content to simply bask in the afterglow, knowing that with him by her side, there are no limits to what they can explore together. Because with Julian, every night is a chance to discover new depths of desire — and Tessa can't wait to see where their journey takes them next.
 
 [SYSTEM_PROMPT] Chapter 08: Behind Locked Doors
-
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Coat off, first unhurried kiss, and mutual appetite laid bare.
 
 The soft click of the lock echoes in the quiet corridor. Tessa steps inside, setting her Louboutins by the door before hanging her coat on the antique brass hook. Julian follows, his tall frame filling the doorway as he closes the door behind him with a gentle push. The latch catches, sealing them off from the rest of the world.
 

@@ -12,11 +12,6 @@ published: true
 
 # Chapter 06: Drinks & Double Meanings
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Cocktail banter, subtle physical proximity, and testing boundaries.
-
 The dim lighting of the bar cast a warm glow over his face as he leaned in closer to me. "So, tell me about yourself," he said, his voice low and inviting. I felt a shiver run down my spine at his nearness, and I took a sip of my drink before answering.
 
 "I'm Tessa," I said, holding out my hand for him to shake. He took it in his own, his fingers wrapping around mine in a firm grip that sent a jolt of electricity through me. "I work in events planning here in Soho."

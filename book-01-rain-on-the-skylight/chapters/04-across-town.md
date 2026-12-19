@@ -12,11 +12,6 @@ published: true
 
 # Chapter 04: Across Town
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Real London/Brighton transit (cab, Tube, Elizabeth line, or Victoria train) building anticipation.
-
 The train pulls away from Paddington, the familiar rhythm of the wheels on the track a soothing lullaby. I lean back into my seat, watching the cityscape unfurl outside my window. As we pass through West London, I can't help but think about how different this journey is from my usual commute. Normally, I'd be buried in work emails or scanning the latest industry news on my phone, but today all of that feels worlds away. Today, I'm allowing myself to just... be.
 
 My mind drifts back to our breakfast together, the way Oliver's hand felt on mine as we planned our day. There's something about that simple act of sharing a meal and talking about the future that makes me feel more connected to him than any moment of passion ever could. Maybe it's because in those quiet moments, I can see the man behind the confident exterior — the one who dreams of traveling the world together, of building a life filled with laughter and warmth.

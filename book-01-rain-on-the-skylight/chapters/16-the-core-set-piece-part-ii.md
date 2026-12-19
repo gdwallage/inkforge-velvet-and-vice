@@ -12,11 +12,6 @@ published: true
 
 # Chapter 16: The Core Set-Piece (Part II)
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Peak physical rhythm, breathlessness, and mutual surrender/control.
-
 Tessa gasped as Ben pushed her onto the bed, his strong hands holding her wrists above her head. His eyes were dark with desire, and she could feel his erection pressing against her thigh. She arched her back, pushing her breasts towards him, silently begging for more.
 
 Ben groaned and lowered his mouth to her neck, kissing and biting gently. Tessa moaned, wrapping her legs around his waist and grinding against him. Ben's hands released her wrists and moved to cup her breasts, thumbs teasing her hardened nipples through the thin fabric of her shirt.

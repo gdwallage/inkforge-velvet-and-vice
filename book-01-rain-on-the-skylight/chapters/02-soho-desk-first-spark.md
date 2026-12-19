@@ -12,11 +12,6 @@ published: true
 
 # Chapter 02: Soho Desk & First Spark
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Wardour Street agency rhythm, pitch banter, or the message that sets tonight in motion.
-
 As I cross the threshold of Wren & Co. on Wardour Street, the familiar hum of my Soho office wraps around me like a second skin. The air is thick with the scent of espresso and expensive perfume, punctuated by the clacking of keyboards and the low murmur of telephone conversations. It's Sunday morning, but in this world, there's no such thing as a day off.
 
 I drop my bag on the chair beside my desk and boot up my computer, feeling the familiar rush of adrenaline that comes with starting a new week. Today is going to be a big one—we've got a major pitch for an upcoming luxury boat show at ExCeL, and I want to make sure we're ready.

@@ -12,11 +12,6 @@ published: true
 
 # Chapter 08: Behind Locked Doors
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Coat off, first unhurried kiss, and mutual appetite laid bare.
-
 The moment they were inside with the door closed behind them, Julian pulled her against him, one hand tangling in her hair to tilt her head back as he captured her mouth in a searing kiss. Tessa melted into it, all the tension of the evening melting away under his expert touch.
 
 When he finally broke away, she was breathless and flushed, her lips tingling from the pressure of his. "I've been wanting to do that since I first saw you across that bar," Julian murmured, his voice low and rough with desire.

@@ -12,11 +12,6 @@ published: true
 
 # Chapter 10: Undressing Slowly
 
-<!-- Book 01: Rain on the Skylight | Vanilla Romance · Sunday morning, no rush | Tessa's Marylebone Flat | Heat 3/5 -->
-
-## Scene Focus
-Tracking every piece of tailoring, silk, or heels hitting the floor.
-
 Tessa stood there for a moment, taking him in. He was beautiful — broad shoulders and lean hips under tailored charcoal Joseph, with dark hair and a jawline that made her want to trace it with her fingers. She could see the outline of his body through the fabric: strong arms, a chest she wanted to rest against, and thighs that spoke of late nights at the gym rather than football on the telly.
 
 Slowly, deliberately, Tessa began to undress herself. She unbuttoned her blazer, sliding it off one shoulder before letting it fall to the floor. Her silk camisole followed, a whisper of fabric as it caught on the hard peaks of her nipples before pooling at her feet. She stepped out of her vintage Levi's 501s, the denim rustling against her stockings and revealing matching emerald-green Agent Provocateur briefs.
