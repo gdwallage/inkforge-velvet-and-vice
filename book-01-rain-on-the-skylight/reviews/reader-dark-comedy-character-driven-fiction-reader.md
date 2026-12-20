@@ -23,6 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.5
   14-the-core-set-piece-part-i: 7.2
+  15-raising-the-edge: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -38,13 +39,14 @@ chapters_reviewed:
 - 12-mouth-worship
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
-updated_at: '2026-12-20T16:40:23.123351+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+- 15-raising-the-edge
+updated_at: '2026-12-20T16:43:17.393822+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (14 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (15 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -411,3 +413,36 @@ The opening scene’s sensory immersion (beeswax candles, aged leather, the tact
 **Score: 7.2/10**  
 The chapter has strong sensory and emotional hooks but struggles with pacing repetition and regional dialect authenticity. Tightening the dialogue to reflect West Midlands cadences and trimming redundant physical descriptions would elevate the tension and character believability.
 <!-- /CHAPTER:14-the-core-set-piece-part-i -->
+
+<!-- CHAPTER:15-raising-the-edge -->
+### Raising the Edge (`15-raising-the-edge`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:43 UTC
+
+**What hooked me:**  
+- The **intimate physicality** of Scene 1 ("his hands on her hips guiding their rhythm," "stubble rough against her skin") creates immediate visceral tension. The dialogue feels warm and playful, with Ben's "I could do this all day" and Tessa's teasing "I don't know if I'd survive that" establish a comfortable, flirtatious dynamic.  
+- The **emotional stakes** in Scene 2 are palpable: Tessa’s internal conflict about Oliver is hinted at through subtle body language ("dark circles under her eyes," "stomach twisted with nerves") rather than overt exposition.  
+
+**Where tension dipped or felt artificial:**  
+- **Scene 2’s pacing** lags in the middle. After Ben’s phone call ("I've got to go into the office"), the dialogue between Tessa and Ben feels overly polite and under-edgy. The line "I could get used to waking up like this every day" is sweet but lacks the simmering unease that should underpin their relationship.  
+- **Dialogue authenticity** for West Midlands UK feels inconsistent. Phrases like "I think we might need to make this a regular thing" and "I've got to head into the office" lean too heavily on RP/standard English. West Midlands speech often includes contractions like "I’ve got to go" (not "head into") and colloquialisms like "I’m knackered" or "chuffed."  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent: observant, witty, and grounded in modern London English. However, her hesitation about Oliver is **underdeveloped**—she’s too calm and composed, lacking the raw vulnerability that would make her fear of confrontation feel real.  
+- **Ben’s dialogue** is warm but underutilizes regional quirks. His line "I could do this all day" is smooth, but a West Midlands twist might be "I could do this all day, love" or "I’d sooner do this than go to the office."  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1, post-climax:** Replace "I think we might need to make this a regular thing" with something more regionally grounded:  
+   *"I’d sooner do this than go to the office, mate."*  
+   (Adds West Midlands casualness and contrasts the intimacy with the mundane.)  
+
+2. **Scene 2, Tessa’s internal conflict:** Instead of "my stomach twisted with nerves," show her hesitation through **micro-actions**:  
+   *"She bit her lip, the old habit of hiding from Oliver’s ghost returning like a curse."*  
+   (Adds texture without over-explaining.)  
+
+3. **Scene 3’s transition:** The line "I have plans with Camille later" feels abrupt. Soften it with **subtext**:  
+   *"She had to go—Camille’s waiting, and she couldn’t keep putting it off. But the thought of leaving Ben made her chest ache."*  
+   (Maintains tension while hinting at future conflict.)  
+
+**Score: 8.2/10**  
+The chapter excels in sensual pacing and emotional undercurrents, but regional dialect authenticity and character vulnerability could be sharpened. The hook with Oliver is strong, but the West Midlands voice needs more grit to feel fully realized.
+<!-- /CHAPTER:15-raising-the-edge -->
