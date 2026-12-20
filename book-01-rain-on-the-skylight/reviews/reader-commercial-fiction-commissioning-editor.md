@@ -20,6 +20,7 @@ chapter_scores:
   09-negotiation-consent: 7.2
   10-undressing-slowly: 8.2
   11-first-touch-warm-up: 7.5
+  12-mouth-worship: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -32,13 +33,14 @@ chapters_reviewed:
 - 09-negotiation-consent
 - 10-undressing-slowly
 - 11-first-touch-warm-up
-updated_at: '2026-12-20T16:33:50.112349+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
+- 12-mouth-worship
+updated_at: '2026-12-20T16:36:32.474805+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (11 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (12 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -341,3 +343,28 @@ The opening scene is a strong hook with vivid sensory details (e.g., "the faint 
 **Score: 7.5/10**  
 The chapter excels in atmosphere and emotional intimacy but risks falling into AI-generated clichés with its repetitive physical descriptions and underdeveloped secondary character. Tighter pacing, regional dialect integration, and deeper character agency would elevate the tension and authenticity.
 <!-- /CHAPTER:11-first-touch-warm-up -->
+
+<!-- CHAPTER:12-mouth-worship -->
+### Mouth & Worship (`12-mouth-worship`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:36 UTC
+
+**What hooked you:**  
+The chapter opens with vivid physical intimacy and a slow, deliberate build-up of tension. The descriptions of Tessa’s touch and the protagonist’s reactions are sensual and immersive, creating a strong hook through visceral detail (e.g., “his pulse pounded against her mouth,” “the sound of their mingled moans”). The dialogue (“Let me worship you,” “I want you to beg for it”) adds a layer of power dynamics that feels intentional and engaging.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Repetition of scenes:** The same sequence (Tessa’s oral attention, the dialogue about “not yet,” and the bed scene) appears twice, creating a jarring continuity error. This feels like a copy-paste mistake, breaking immersion.  
+- **Unrealistic pacing in the climax:** The transition from Tessa’s climax to the aftermath feels abrupt. The emotional resolution (“their love, their connection, their future”) is overly sentimental and lacks the grounded, intimate closure that the rest of the chapter achieves.  
+- **Dialogue flatness:** The male character’s lines (“I want you,” “Come for me”) are generic and lack distinct personality or regional flavor, making him feel like a trope rather than a fully realized individual.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent with her established persona—confident, self-aware, and linguistically grounded in modern London English (e.g., “I want to take my time,” “I want to explore every inch of his body”).  
+- **Male character’s voice:** Lacks regional specificity (West Midlands dialect is not reflected) and feels underdeveloped. His dialogue is formulaic, missing the nuance that would make him feel like a unique individual.  
+
+**Specific line/scene suggestions:**  
+1. **Remove redundancy:** The repeated scene (oral attention, dialogue about “not yet,” and the bed sequence) must be deleted or revised to avoid confusion.  
+2. **Deepen the male character:** Add subtle quirks or dialogue that reflect his personality (e.g., a dry joke, a specific phrase, or a reaction that hints at his background).  
+3. **Refine the ending:** Replace the overly sentimental conclusion with a quieter, more tactile moment (e.g., Tessa tracing his scars, him whispering a private nickname, or a shared laugh that underscores their connection).  
+4. **Regional authenticity:** If the setting is West Midlands, incorporate dialect markers (e.g., “I’m meself” instead of “I’m myself,” or “nowt” for “nothing”) to align with the requested focus.  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:12-mouth-worship -->
