@@ -22,6 +22,7 @@ chapter_scores:
   11-first-touch-warm-up: 7.5
   12-mouth-worship: 7.2
   13-shifting-the-dynamic: 7.5
+  14-the-core-set-piece-part-i: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -36,13 +37,14 @@ chapters_reviewed:
 - 11-first-touch-warm-up
 - 12-mouth-worship
 - 13-shifting-the-dynamic
-updated_at: '2026-12-20T16:39:21.410395+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
+- 14-the-core-set-piece-part-i
+updated_at: '2026-12-20T16:42:10.301551+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (13 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (14 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -403,3 +405,28 @@ The chapter opens with rich sensory details (sunset, wine, leather harness) that
 
 **Score: 7.5/10**
 <!-- /CHAPTER:13-shifting-the-dynamic -->
+
+<!-- CHAPTER:14-the-core-set-piece-part-i -->
+### The Core Set-Piece (Part I) (`14-the-core-set-piece-part-i`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:42 UTC
+
+**What hooked you:**  
+The sensual, slow-burn physical intimacy in Scene 1 is effective, with vivid sensory details (beeswax candles, aged leather) that ground the reader in Ben’s loft. The emotional vulnerability in Scene 3’s conversation about Oliver adds stakes, though it’s underdeveloped. The transition from physical passion to emotional conflict is a strong hook, but the pacing between scenes feels abrupt.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Dialogue authenticity (West Midlands UK):** The phrase “you’re so bloody beautiful” feels overly clichéd and lacks regional specificity. West Midlands dialects often use “bloody” but with a more colloquial, working-class edge (e.g., “You’re *proper* beautiful” or “You’re *right* bloody stunning”). The dialogue leans too heavily on polished, literary phrasing (“soft and warm,” “reverent touch”) that feels sanitized, not raw.  
+- **Tension dip:** The second scene’s dialogue about Oliver is emotionally charged but lacks urgency. Tessa’s hesitation (“I don’t know”) and Ben’s advice (“people like that rarely do”) feel generic. The reader wants to see Tessa’s internal conflict—how Oliver’s return challenges her trust in Ben, not just a rehash of past trauma.  
+- **AI-written feel:** Repetitive phrases like “the tension building inside me” and “coiling tighter” are overused. The physical descriptions of their lovemaking are lush but lack visceral uniqueness (e.g., “electric,” “trails of fire” are stock phrases).  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her internal monologue is consistent with a 28-year-old Londoner, but her dialogue with Ben is too emotionally guarded. A West Midlands character might use more contractions (“I’ve” instead of “I have”) and colloquialisms (“I’m not sure” vs. “I don’t know”).  
+- **Ben’s voice:** His lines (“you must remember why you left him”) sound like a therapist’s advice, not a lover’s. A West Midlands man might use more direct, blunt phrasing (“You’re better off without him, Tessa”).  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace “you’re so bloody beautiful” with something like, “You’re *proper* beautiful, Tessa. Like I’ve been waiting for you all my life.” This adds regional flavor and emotional weight.  
+2. **Scene 3:** Tighten the dialogue about Oliver. Instead of Ben’s generic advice, have him say, “Oliver’s not the first man who’s tried to drag you back, Tessa. But you’ve got me now. Don’t let him take that from you.” This shows Ben’s agency and stakes.  
+3. **Continuation:** When Ben asks, “Are you sure about this? About us?” add a physical detail to ground the tension—e.g., “His thumb brushed the scar on her wrist, the one she’d never told him about.” This ties their emotional history to the present.  
+
+**Score: 7.2/10**  
+The chapter has strong sensual prose and emotional potential, but the dialogue lacks regional authenticity, and the tension between Tessa and Ben’s relationship feels underexplored. Tightening the West Midlands dialect, adding visceral uniqueness to physical descriptions, and deepening the conflict with Oliver would elevate the score.
+<!-- /CHAPTER:14-the-core-set-piece-part-i -->

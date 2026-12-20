@@ -10,7 +10,7 @@
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 14 | **7.5/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 14 | **7.8/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 14 | **7.7/10** |
-| [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 13 | **7.5/10** |
+| [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 14 | **7.5/10** |
 
 ## Editor Reports & Action Items
 | Editor Style | Status | Chapters Reviewed | Actions |
