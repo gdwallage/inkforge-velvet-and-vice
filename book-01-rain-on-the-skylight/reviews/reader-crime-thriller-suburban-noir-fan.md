@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 6.9
+score: 7.0
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -20,6 +20,7 @@ chapter_scores:
   09-negotiation-consent: 7.2
   10-undressing-slowly: 3.5
   11-first-touch-warm-up: 7.5
+  12-mouth-worship: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -32,13 +33,14 @@ chapters_reviewed:
 - 09-negotiation-consent
 - 10-undressing-slowly
 - 11-first-touch-warm-up
-updated_at: '2026-12-20T10:33:02.777649+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
+- 12-mouth-worship
+updated_at: '2026-12-20T10:33:37.585326+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **6.9 / 10** (11 chapter(s) reviewed)
+**Overall Book Score:** **7.0 / 10** (12 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -341,3 +343,32 @@ The slow-burn physical intimacy and emotional vulnerability in Scene 1 are compe
 - The pacing is effective in Scene 1 but falters in later scenes with over-description.  
 - Consider weaving West Midlands idioms into the male lead’s dialogue to ground the setting and deepen his character.
 <!-- /CHAPTER:11-first-touch-warm-up -->
+
+<!-- CHAPTER:12-mouth-worship -->
+### Mouth & Worship (`12-mouth-worship`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 10:33 UTC
+
+**1. What hooked me:**  
+The opening scenes are lush and immersive, with vivid physical descriptions that ground the reader in Tessa’s sensory experience. The slow, deliberate pacing of the encounter (e.g., “Slowly, deliberately, Tessa began to unbutton his shirt”) creates a palpable tension that mirrors the eroticism of the scene. The dialogue (“You are beautiful”) feels intimate and genuine, and the power dynamics (Tessa’s teasing control) are compelling. The repetition of Tessa’s physical interactions (e.g., the two instances of her taking him into her mouth) could be trimmed for tighter pacing, but the emotional core of the scene is strong.  
+
+**2. Where tension dipped or felt artificial:**  
+- **Repetition of scenes:** The second half of the chapter (starting with “Tessa’s fingers continued their slow exploration...”) is nearly a carbon-copy of the first half, with identical dialogue and actions. This creates a sense of AI-generated repetition, reducing tension and reader engagement.  
+- **Overly smooth dialogue:** The male character’s lines (“I want you,” “I want to be inside you”) feel overly formulaic and lack the subtle, region-specific cadence expected for a West Midlands UK voice. His responses are reactive rather than distinct, making him feel like a generic “alpha male” archetype.  
+- **Unresolved pacing:** The climax (Tessa’s orgasm) is described with emotional weight, but the aftermath (“For a long moment, neither of them spoke”) feels abrupt. A slower fade-out (e.g., lingering on physical sensations or environmental details) would sustain the emotional resonance.  
+
+**3. Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistently authentic as a 28-year-old Londoner, with modern, observant phrasing (“I want to take my time,” “I wouldn’t have it any other way”).  
+- **Male character’s voice:** Lacks regional specificity. A West Midlands accent would benefit from phrases like “bloody hell” or “mate,” and his dialogue should feel less polished (e.g., “I want you” could be “I want *you*, Tessa” or “Aye, I want it”). His reactions also feel overly performative; adding moments of vulnerability or hesitation would deepen believability.  
+
+**4. Specific line/scene suggestions:**  
+- **Trim repetition:** Remove the second half of the chapter (from “Tessa’s fingers continued their slow exploration...” onward) to avoid redundancy. The first half already establishes the rhythm and emotional arc.  
+- **Revise male character’s dialogue:** Replace generic lines with regionally flavored phrasing. Example:  
+  Original: *“I want you,” he gasped, his hands fisting the sheets beside him.*  
+  Revised: *“I want *you*, Tessa,” he groaned, his voice rough with need, “don’t make me beg.”*  
+- **Enhance aftermath:** Add sensory details to the post-orgasm scene. Example:  
+  Original: *“For a long moment, neither of them spoke.”*  
+  Revised: *“The room hummed with the afterglow, the scent of sweat and lavender lingering in the air. His fingers traced idle patterns on her back, the silence between them thick with something unspoken.”*  
+
+**Score: 7.5/10**  
+The chapter has strong sensual writing and emotional stakes, but repetition, generic dialogue, and missed regional authenticity drag it down. With tighter pacing and more distinct character voices, it could easily rise to 9/10.
+<!-- /CHAPTER:12-mouth-worship -->
