@@ -20,6 +20,7 @@ chapter_scores:
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.5
   11-first-touch-warm-up: 7.2
+  12-mouth-worship: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -32,13 +33,14 @@ chapters_reviewed:
 - 09-negotiation-consent
 - 10-undressing-slowly
 - 11-first-touch-warm-up
-updated_at: '2026-12-20T16:32:25.673386+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
+- 12-mouth-worship
+updated_at: '2026-12-20T16:35:25.888337+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (11 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (12 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -321,3 +323,30 @@ The visceral, sensory-rich descriptions of touch and physical intimacy (e.g., "t
 
 **Score: 7.2/10**
 <!-- /CHAPTER:11-first-touch-warm-up -->
+
+<!-- CHAPTER:12-mouth-worship -->
+### Mouth & Worship (`12-mouth-worship`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:35 UTC
+
+**What hooked me:**  
+The chapter opens with a slow, sensual build-up of physical intimacy that feels immersive and deliberate. The tactile descriptions ("firm muscles beneath his shirt," "smooth and inviting") and Tessa’s confident, teasing control over the scene immediately draw the reader into the moment. The emotional payoff at the end—Tessa’s reflection on the man and their future—adds a layer of emotional depth that elevates the scene beyond pure erotica.  
+
+**Where tension dipped or felt artificial:**  
+1. **Repetition of actions**: The scene’s middle section (e.g., Tessa’s oral attention and the subsequent "not yet" tease) is repeated verbatim in two blocks of text. This redundancy feels artificial and disrupts the flow, making the reader question whether the author is testing pacing or simply missed an edit.  
+2. **Passive male character**: The male partner’s dialogue and agency are minimal. He responds to Tessa’s cues but lacks individuality or voice, making their dynamic feel one-sided rather than reciprocal. This weakens the emotional stakes of the scene.  
+3. **Overly smooth transitions**: The shift from physical climax to emotional reflection feels abrupt. The transition lacks a bridge (e.g., a pause, a shared glance, or a moment of vulnerability) that would make the emotional resolution feel earned.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Tessa’s voice** remains consistent with her established persona: self-aware, confident, and observant. However, her dialogue lacks regional flavor that could ground her in the West Midlands. Phrases like "I want to take my time" or "Tell me what you want" feel generic rather than rooted in dialect or idiom.  
+- **The male character’s voice** is even more muted. His only lines ("I want you," "I want to be inside you") are generic and could be adapted to reflect a West Midlands cadence (e.g., dropping the "g" in "want" or using contractions like "I’m").  
+
+**Specific line/scene suggestions:**  
+1. **Avoid repetition**: Merge the two identical blocks of Tessa’s oral attention into a single, tighter passage. Use varied verbs (e.g., "swirled," "sucked," "tongued") to maintain reader engagement.  
+2. **Give the male character a voice**: Add a line or two that reflects his personality or regional speech. For example:  
+   - *"Aye, lass, don’t make me beg."*  
+   - *"Yer drivin’ me mad, Tessa."*  
+   This would add authenticity and depth.  
+3. **Bridge the emotional shift**: After the climax, insert a moment of shared stillness (e.g., Tessa pausing to catch her breath, the man’s hand resting on her back) before transitioning to her reflection on their connection.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:12-mouth-worship -->
