@@ -20,6 +20,7 @@ chapter_scores:
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.8
   11-first-touch-warm-up: 7.8
+  12-mouth-worship: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -32,13 +33,14 @@ chapters_reviewed:
 - 09-negotiation-consent
 - 10-undressing-slowly
 - 11-first-touch-warm-up
-updated_at: '2026-12-20T16:33:12.109628+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
+- 12-mouth-worship
+updated_at: '2026-12-20T16:36:01.190695+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (11 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (12 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -328,3 +330,36 @@ The chapter opens with a slow, sensual build-up of physical intimacy that feels 
 
 **Score: 7.8/10**
 <!-- /CHAPTER:11-first-touch-warm-up -->
+
+<!-- CHAPTER:12-mouth-worship -->
+### Mouth & Worship (`12-mouth-worship`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:36 UTC
+
+**What hooked me:**  
+The sensual, slow-burn pacing and detailed physical descriptions immediately drew me in. The scene’s focus on tactile intimacy (e.g., “her fingers splaying wide, feeling the firm muscles beneath his shirt”) creates a visceral, immersive atmosphere. The emotional undercurrent of mutual desire (“Let me worship you”) adds depth to the physicality.  
+
+**Where tension dipped or felt artificial:**  
+- **Repetition of scenes:** The mouth/worship sequence is repeated verbatim in the latter half of the chapter, creating a jarring loop that feels like a copy-paste error. This breaks immersion and dilutes the tension.  
+- **Dialogue flatness:** The male character’s lines (“I want you,” “Come for me”) are generic and lack the West Midlands’ colloquial spice. His voice feels like a placeholder, not a lived-in regional dialect.  
+- **Over-reliance on physicality:** While sensual, the absence of emotional stakes or conflict (e.g., fear, hesitation, or power dynamics beyond control) makes the scene feel less urgent.  
+
+**Character & UK voice authenticity (West Midlands):**  
+- **Tessa’s voice:** Consistent with her established self-authored, modern London English. Her dialogue (“Not yet,” “I want to take my time”) feels natural.  
+- **Male character’s voice:** Needs regional grounding. Example: Replace “I want you” with “Aye, I need you, love” or “Don’t you dare hold back, luv.” West Midlands dialect often uses “love” as a term of endearment and contractions (“don’t” vs. “do not”).  
+- **Body language:** The male character’s reactions (e.g., “his hands fisting the sheets”) are plausible but could be sharpened with regional quirks (e.g., a West Midlands man might use more physicality in his gestures, like a rougher grip or a deeper vocal tone).  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:**  
+   - Original: *“I want you.”*  
+   - Suggestion: *“Aye, I need you, luv. Don’t you dare make me wait no longer.”*  
+   - Rationale: Adds West Midlands warmth and urgency.  
+
+2. **Avoid repetition:**  
+   - Remove the duplicate mouth/worship sequence (lines 500–600). Replace with a new action, e.g., Tessa tracing his scars or a moment of vulnerability (“You’re not like the others, are you?”).  
+
+3. **Emotional stakes:**  
+   - Add a line like *“I’ve waited years for someone who’d take their time with me, not just take.”* to inject emotional history and raise the stakes beyond physical desire.  
+
+**Score: 7.5/10**  
+The chapter excels in sensual pacing and physical detail but loses momentum through repetition and underdeveloped regional voice. Tightening the dialogue and adding emotional texture would elevate it.
+<!-- /CHAPTER:12-mouth-worship -->
