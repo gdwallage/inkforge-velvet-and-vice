@@ -19,6 +19,7 @@ chapter_scores:
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.8
+  11-first-touch-warm-up: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -30,13 +31,14 @@ chapters_reviewed:
 - 08-behind-locked-doors
 - 09-negotiation-consent
 - 10-undressing-slowly
-updated_at: '2026-12-20T16:30:02.695296+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
+- 11-first-touch-warm-up
+updated_at: '2026-12-20T16:33:12.109628+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (10 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (11 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -292,3 +294,37 @@ The vivid, slow-motion undressing scenes are a strong hook, with rich sensory de
 
 **Score: 7.8/10**
 <!-- /CHAPTER:10-undressing-slowly -->
+
+<!-- CHAPTER:11-first-touch-warm-up -->
+### First Touch & Warm-Up (`11-first-touch-warm-up`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:33 UTC
+
+**What hooked you:**  
+The chapter opens with a slow, sensual build-up of physical intimacy that feels immersive and deliberate. Tessa’s internal monologue ("flutter in her stomach, like the first time she'd stepped onto a catwalk") effectively mirrors the reader’s curiosity about her emotional stakes. The tactile descriptions (e.g., "the faint scent of soap and something uniquely him") ground the scene in sensory realism, making the reader feel like a participant in the moment. The dialogue between Tessa and the man is tender and charged, with moments like "Tell me what you want" creating a sense of mutual vulnerability that adds emotional depth beyond mere physical desire.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Overly polished dialogue:** The exchanges between Tessa and the man feel slightly rehearsed, lacking the stammering, hesitation, or imperfections that make real human interactions feel authentic. For example, when the man says, "You," after Tessa asks him what he wants, it feels abrupt and unemotional, like a placeholder rather than a genuine response.  
+- **Pacing lulls in the second scene:** The extended focus on Tessa’s physical exploration (e.g., "tracing the lines of his abs with her fingers, marveling at how they quivered") risks slowing the momentum. While this detail is visually rich, it occasionally feels like a detour from the central tension of their connection.  
+- **AI-like overdescription:** Phrases like "the way his body responded to her touch" or "the heat of it even through their clothes" are generic and could be replaced with more visceral, specific language (e.g., "the way his breath hitched when she grazed his collarbone" or "the pressure of his erection against her hip, a slow, deliberate push").
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Dialogue:** The characters speak in a polished, RP-influenced tone that lacks the colloquial cadence or regional quirks of a West Midlands reader. For example, Tessa’s line "I want to touch you" could be rephrased to sound more natural: "I fancy a bit of touch, don’t you?" or "I’ve got a mind to feel you up, love."  
+- **Setting:** While the scenes are set in a bedroom, the absence of specific West Midlands references (e.g., dialect, local landmarks, or cultural context) makes the setting feel generic. Adding subtle details (e.g., a mention of a local pub or a reference to a West Midlands idiom) could anchor the scene more firmly in the region.  
+- **Character believability:** Tessa’s internal monologue is rich and believable, but the man’s responses are occasionally passive or underdeveloped. For instance, when he says, "You," after Tessa asks him what he wants, it lacks the emotional weight or specificity that would make his character feel fully realized.
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity (West Midlands):**  
+   - Replace "I want to touch you" with "I fancy a bit of touch, don’t you?" to add regional flavor.  
+   - Use contractions and informal phrasing: "Tell me what you want" → "Tell me what you fancy, love."  
+
+2. **Pacing adjustments:**  
+   - Trim overly detailed physical descriptions in the second scene (e.g., "the way his body responded to her touch") to maintain momentum. Instead, focus on emotional beats: "His breath caught when she kissed his collarbone, like he’d been waiting for this all along."  
+
+3. **Character depth:**  
+   - Add a moment of vulnerability from the man, such as: "You’re… not like the others," he murmured, his voice rough. "I’ve never let anyone get this close." This would deepen his character and heighten tension.  
+
+4. **Sensory specificity:**  
+   - Replace generic phrases like "the faint scent of soap" with something more vivid: "the smell of his shampoo—lavender and something sharp, like rain on concrete."  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:11-first-touch-warm-up -->
