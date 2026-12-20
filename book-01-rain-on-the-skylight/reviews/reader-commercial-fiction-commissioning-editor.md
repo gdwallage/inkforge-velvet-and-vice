@@ -24,6 +24,7 @@ chapter_scores:
   13-shifting-the-dynamic: 7.5
   14-the-core-set-piece-part-i: 7.2
   15-raising-the-edge: 7.8
+  16-the-core-set-piece-part-ii: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -40,13 +41,14 @@ chapters_reviewed:
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
 - 15-raising-the-edge
-updated_at: '2026-12-20T16:45:07.037010+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
+- 16-the-core-set-piece-part-ii
+updated_at: '2026-12-20T16:48:06.800317+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/16-the-core-set-piece-part-ii.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (15 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (16 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -457,3 +459,29 @@ The opening scene (Scene 1) is a strong hook with immediate physical intimacy an
 **Score: 7.8/10**  
 The chapter excels in romantic atmosphere and emotional payoff but falters in regional authenticity, continuity, and pacing during the Oliver reveal. Tightening the dialogue to reflect West Midlands speech and adding subtle foreshadowing would elevate the tension and immersion.
 <!-- /CHAPTER:15-raising-the-edge -->
+
+<!-- CHAPTER:16-the-core-set-piece-part-ii -->
+### The Core Set-Piece (Part II) (`16-the-core-set-piece-part-ii`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:48 UTC
+
+**What hooked you:**  
+The opening scene’s visceral physicality and primal tension immediately drew me in. The rain-soaked setting, Ben’s rough hands, and the charged dynamic between Tessa and Ben (a West Midlands copper) felt authentic and urgent. The dialogue in the first scene—Ben’s growling, possessive lines—landed with the right grit, grounding the scene in a believable working-class masculinity. The pacing was tight, with a clear escalation from chase to consummation.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2’s dialogue with Julian** lacks the layered menace and control expected from a high-protocol Dom like Julian Cross. His text messages are overly direct and sterile (“I want you to come to my club tonight. 10pm. Be ready to follow instructions.”), missing the psychological weight or sly manipulation that defines his character.  
+- The transition from Ben’s tender post-coital moment to Julian’s abrupt message feels jarring. There’s no organic buildup to Julian’s involvement, leaving the reader disoriented.  
+- The line “no touching yourself. That’s my job” feels clichéd and overly explicit, lacking the subtlety of a true Dom’s command.  
+
+**Character & UK voice authenticity:**  
+- **Ben**’s voice is spot-on: rough, working-class cadence, physicality, and a raw, unpolished edge that aligns with a West Midlands copper. His dialogue (“You’re mine now,” “That was…something else”) feels lived-in and credible.  
+- **Julian**’s voice is flat and underdeveloped. As a high-protocol Dom, his dialogue should carry a cooler, more calculated tone (e.g., “You’ll find me at the club, Tessa. No need to be punctual—just…present.”). His text messages lack the layered menace or sexual authority that define his character.  
+
+**Specific line/scene suggestions:**  
+- **Scene 2:** Replace Julian’s blunt text with something more evocative:  
+  *Unknown: You’ll find me at the club, Tessa. No need to be punctual—just…present. I’ve missed the sound of your breath under my touch.*  
+- **Scene 1’s closing line** (“another threat stirred”) feels like a forced plot hook. Instead, let the threat simmer implicitly—e.g., end with Tessa and Ben’s post-coital intimacy, leaving the threat as a shadowed implication rather than a direct statement.  
+- **Tessa’s response to Julian** (“I’ll be there. What should I wear?”) is too eager. Add hesitation or a flicker of doubt to hint at her internal conflict:  
+  *Tessa: I’ll be there. But Julian…what if I’m not ready to follow your rules again?*  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:16-the-core-set-piece-part-ii -->
