@@ -7,7 +7,7 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.4
+score: 7.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -16,6 +16,7 @@ chapter_scores:
   05-arrival-first-look: 7.5
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.2
+  08-behind-locked-doors: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -24,13 +25,14 @@ chapters_reviewed:
 - 05-arrival-first-look
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
-updated_at: '2026-12-20T16:21:44.086063+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
+- 08-behind-locked-doors
+updated_at: '2026-12-20T16:24:40.222908+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -215,3 +217,27 @@ The chapter opens with a strong visual and sensory hook — Tessa’s deliberate
 
 **Score: 7.2/10**
 <!-- /CHAPTER:07-leaving-the-crowd -->
+
+<!-- CHAPTER:08-behind-locked-doors -->
+### Behind Locked Doors (`08-behind-locked-doors`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:24 UTC
+
+**What hooked you:**  
+The immediate physical and emotional tension between Tessa and Julian is compelling. The locked-door setting creates a confined, intimate atmosphere, and the dialogue ("God, you're beautiful," "Patience, darling") establishes Julian’s dominant, confident demeanor while highlighting Tessa’s vulnerability and desire. The sensory details (single malt, Italian wool, La Perla lace) ground the scene in realism and elevate the eroticism.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The second scene (starting with "Julian led her into the bedroom...") feels slightly repetitive in its pacing, with a heavy reliance on phrases like "patience, darling" and "I could spend all night just looking at you," which lean into clichéd kink tropes.  
+- The dialogue occasionally lacks the sharp, visceral edge of authentic UK banter; for example, "I could spend all night just looking at you" feels overly romanticized rather than raw or charged.  
+- The transition from the first to the second scene is abrupt, with no clear narrative bridge (e.g., no time jump or shift in location).  
+
+**Character & UK voice authenticity:**  
+- Tessa’s voice is consistent with the series’ first-person POV, but her internal monologue could lean more into West Midlands dialectal quirks (e.g., contractions like "I’m" instead of "I am," or phrases like "bloody hell" for emphasis).  
+- Julian’s dialogue ("God, you’re beautiful," "Patience, darling") is smooth but lacks the grittier, more regionally specific cadence of a West Midlands accent. His lines could benefit from sharper, more colloquial phrasing (e.g., "You’re *fucking* beautiful" instead of "you’re beautiful").  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue tweak:** Replace "I could spend all night just looking at you" with something like, "I could stare at you for hours, love—but I’d rather be inside you." This adds urgency and regional flavor.  
+2. **Pacing adjustment:** In the second scene, shorten the description of Julian’s physique (e.g., "broad chest, toned abs" → "broad chest, defined abs") to avoid over-explaining and maintain tension.  
+3. **Transition fix:** Add a brief sensory detail to bridge the two scenes, such as, "The lamp’s glow flickered as Julian’s hands moved from her collarbone to her waist, his grip tightening like a promise."  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:08-behind-locked-doors -->
