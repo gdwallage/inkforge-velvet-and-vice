@@ -21,6 +21,7 @@ chapter_scores:
   10-undressing-slowly: 8.2
   11-first-touch-warm-up: 7.5
   12-mouth-worship: 7.2
+  13-shifting-the-dynamic: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -34,13 +35,14 @@ chapters_reviewed:
 - 10-undressing-slowly
 - 11-first-touch-warm-up
 - 12-mouth-worship
-updated_at: '2026-12-20T16:36:32.474805+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
+- 13-shifting-the-dynamic
+updated_at: '2026-12-20T16:39:21.410395+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (12 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (13 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -368,3 +370,36 @@ The chapter opens with vivid physical intimacy and a slow, deliberate build-up o
 
 **Score: 7.2/10**
 <!-- /CHAPTER:12-mouth-worship -->
+
+<!-- CHAPTER:13-shifting-the-dynamic -->
+### Shifting the Dynamic (`13-shifting-the-dynamic`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:39 UTC
+
+**What hooked you:**  
+The chapter opens with rich sensory details (sunset, wine, leather harness) that immediately immerse the reader in Tessa’s world. The tension between her curiosity and Ben’s supportive yet cautious approach creates a compelling dynamic. The blindfold scene is a strong hook, as it introduces a new layer of intimacy and power exchange that feels both daring and emotionally resonant. The transition from Tessa’s solo exploration to shared vulnerability with Ben feels natural and intriguing.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags** during the wine-and-conversation segment. The dialogue between Tessa and Ben feels overly polished and rehearsed, lacking the natural ebb and flow of real conversation (e.g., “I thought I’d pop round with this — it’s a gorgeous vintage from a little vineyard just outside Ludlow” feels stilted, like a character from a script).  
+- **The blindfold scene** is abrupt and underdeveloped. The shift from dialogue to action (“Ben took another sip of wine, considering her question”) lacks the visceral tension of a first-time power exchange. The reader is left wondering *why* Ben chooses the blindfold and how Tessa reacts to losing her sight.  
+- **The morning resolution** feels rushed. The emotional weight of their dynamic shift is underexplored; the reader is left with a vague sense of “this is new, but it’s okay” rather than a deeper emotional payoff.  
+
+**Character & UK voice authenticity:**  
+- **Ben’s West Midlands burr** is well-captured in phrases like “Evening” and “I had a feeling you might have something up your sleeve,” which feel organic and grounded.  
+- **Tessa’s voice** remains consistent with her established persona: curious, self-aware, and slightly mischievous. However, her dialogue occasionally veers into overly literary phrasing (“liquid gold,” “echoes of last night’s passion”) that feels less like natural thought and more like a prose exercise.  
+- **Ben’s character** is believable as a trusted flatmate, but his sudden openness to kink exploration feels undermotivated. His transition from “casual friend” to “dominant partner” lacks the gradual build-up that would make it feel earned.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue refinement:**  
+   - Replace “I thought I’d pop round with this — it’s a gorgeous vintage from a little vineyard just outside Ludlow” with something more conversational: “Thought I’d pop round with this — a little vintage from Ludlow, near where I grew up. Bit of a cheek, but I figured you’d appreciate it.”  
+   - In the blindfold scene, add a moment of hesitation: “Tessa’s breath caught. ‘You’re sure?’ she asked, her voice unsteady. Ben’s smile was all confidence. ‘Only if you are.’”  
+
+2. **Scene expansion:**  
+   - **Blindfold scene:** Slow down the action. Describe Tessa’s physical reactions (heart rate, trembling hands) as Ben ties the blindfold. Add sensory details (the texture of the silk, the sound of Ben’s breathing).  
+   - **Morning resolution:** Instead of a vague “I want you to feel like that all the time,” have Ben acknowledge the shift in their dynamic: “This isn’t just about tonight, Tessa. It’s about *us* now.”  
+
+3. **Continuity friction:**  
+   - Clarify Ben’s motivation for engaging in this dynamic. Is he exploring his own kinks, or is this a response to Tessa’s curiosity?  
+   - The harness and blindfold are introduced as new elements, but their significance to Tessa’s character arc (e.g., her “black-ribbon notebook” journey) is not explicitly tied to this scene.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:13-shifting-the-dynamic -->
