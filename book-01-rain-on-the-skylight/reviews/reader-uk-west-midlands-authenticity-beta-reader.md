@@ -7,24 +7,26 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.3
+score: 7.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
+  05-arrival-first-look: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
-updated_at: '2026-12-20T16:12:31.761668+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+- 05-arrival-first-look
+updated_at: '2026-12-20T16:15:29.854212+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.3 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -127,3 +129,28 @@ The opening scene on the train is compelling, with vivid sensory details (the "f
 
 **Score: 7.2/10**
 <!-- /CHAPTER:04-across-town -->
+
+<!-- CHAPTER:05-arrival-first-look -->
+### Arrival & First Look (`05-arrival-first-look`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:15 UTC
+
+**1. What Hooked You:**  
+- The **initial meeting scene** is strong, with vivid sensory details (e.g., "the clink of glasses," "velvet curtain") and immediate chemistry between Tessa and Oliver. The **slow-burn tension** in their first interaction ("his eyes hold mine with an intensity that makes my breath catch") is compelling, and the dialogue feels natural in its flirtatious cadence.  
+- The **morning-after scene** effectively uses **environmental details** (rain, the skylight, the quiet flat) to mirror Tessa’s emotional state, creating a poignant contrast between the lingering passion and the mundane routine.  
+
+**2. Where Tension Dipped or Felt Artificial:**  
+- **Pacing in the morning scene** lags slightly: the detailed description of Tessa’s morning routine (showering, coffee, etc.) risks diluting the emotional weight of the previous night. The transition from the charged encounter to the "quiet" morning feels abrupt, lacking a bridge to maintain the reader’s investment.  
+- **Dialogue in the bar scene** occasionally feels overly polished or "scripted" (e.g., Oliver’s line, "I don’t want this night to end," is effective but slightly telegraphic; it could benefit from more subtext or hesitation to feel more organic).  
+- The **ending of the scene** ("the promise of what’s to come") feels slightly **AI-written** in its generic "tease for future chapters" tone, lacking the visceral punch of a true cliffhanger.  
+
+**3. Character & UK Voice Authenticity:**  
+- **Tessa’s voice** is consistent with a West Midlands-educated woman (e.g., "my heart pounding in my chest like a metronome counting out the seconds until midnight" uses colloquial phrasing effectively). However, **Oliver’s dialogue** leans too heavily on RP/posh accents ("private schools and family money") without grounding his speech in regional dialects, which feels slightly out of place for a West Midlands-centric series.  
+- **Tessa’s internal monologue** in the morning scene ("this is my life now—quiet mornings, strong coffee") feels slightly **overly introspective** for a character who’s typically described as action-oriented and self-assured.  
+
+**4. Specific Line/Scene Suggestions:**  
+- **Bar scene:** Replace Oliver’s line *"I don’t want this night to end"* with something more subtext-heavy, e.g., *"I could stay here forever, but I’d rather be inside with you."* This adds ambiguity and emotional depth.  
+- **Morning scene:** Trim the detailed description of the flat and focus on **emotional residue** (e.g., *"The rain outside felt like a mirror to the mess of my thoughts—half-remembered kisses, half-expected regrets."*).  
+- **Dialogue authenticity:** Give Oliver a subtle West Midlands inflection (e.g., *"I’ve had an amazing evening with you, Tess"* instead of "Tessa") to align with the series’ regional focus.  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:05-arrival-first-look -->
