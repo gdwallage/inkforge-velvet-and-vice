@@ -7,7 +7,7 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.8
+score: 7.7
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
@@ -24,6 +24,7 @@ chapter_scores:
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 8.2
   15-raising-the-edge: 7.8
+  16-the-core-set-piece-part-ii: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -40,13 +41,14 @@ chapters_reviewed:
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
 - 15-raising-the-edge
-updated_at: '2026-12-20T16:43:55.135938+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
+- 16-the-core-set-piece-part-ii
+updated_at: '2026-12-20T16:46:58.220980+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/16-the-core-set-piece-part-ii.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (15 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (16 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -442,3 +444,28 @@ The chapter excels in emotional and physical tension, with strong sensory detail
 **Score: 7.8/10**  
 The chapter has strong emotional beats and sensual writing, but Scene 2’s underdeveloped tension and Scene 3’s lack of urgency weaken the overall impact. Tightening the Oliver subplot and sharpening dialogue with West Midlands authenticity would elevate the score.
 <!-- /CHAPTER:15-raising-the-edge -->
+
+<!-- CHAPTER:16-the-core-set-piece-part-ii -->
+### The Core Set-Piece (Part II) (`16-the-core-set-piece-part-ii`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:46 UTC
+
+**What hooked you:**  
+The visceral, primal energy of the first scene between Tessa and Ben is immediately gripping. The physicality of their interaction—Ben’s rough hands, the slow build of tension, the raw urgency in his voice—creates a compelling, almost feral atmosphere. The rain-soaked setting and the contrast between Ben’s hardened exterior and Tessa’s vulnerability (e.g., “her heart still pounding from the chase through the darkened house”) ground the scene in sensory realism. The dialogue feels urgent and unfiltered, especially Ben’s line, “You’re mine now,” which leans into the power dynamic effectively.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2’s dialogue with Julian** lacks the same visceral punch. The exchange feels overly transactional and formulaic (“I want you to come to my club tonight. 10pm. Be ready to follow instructions.”)—a common AI trope of blunt, unnuanced Dom commands. The lack of subtext or layered powerplay (e.g., Julian’s tone, body language, or history with Tessa) makes the threat feel hollow.  
+- The transition from the passionate aftermath of Ben’s scene to the sterile, text-based interaction with Julian feels abrupt. The reader is left adrift between two distinct emotional beats without a bridge.  
+- The final line about “another threat stirring in the dark” is vague and unearned. It introduces a plot thread without establishing stakes or context, risking reader disengagement.  
+
+**Character & UK voice authenticity:**  
+- **Ben’s voice** aligns well with his West Midlands copper background in the first scene: rough, pragmatic, and grounded (“his hands, rough from years of manual labour,” “his eyes wild, his jaw clenched with barely contained desire”). However, in the morning scene, his dialogue softens into overly sentimental lines (“I have to say, it was pretty amazing for me too”) that clash with his established persona. A West Midlands copper would likely use more clipped, earthy phrasing (e.g., “Aye, lass, that was somethin’ special”).  
+- **Julian’s voice** is flat and lacks regional specificity. His commands feel generic (“no touching yourself. That’s my job”) rather than reflecting a nuanced Dom’s style. A West Midlands or London-based Dom might use more idiomatic phrasing or layered threats.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace “His hands, rough from years of manual labour, gripped her wrists” with “His hands, calloused from years of gripping a steering wheel and a baton, pinned her wrists.” This adds specificity to Ben’s profession (police officer) and avoids clichéd “manual labour” phrasing.  
+2. **Scene 2:** Add subtext to Julian’s message. Instead of “I want you to come to my club tonight,” try “I want you to come to my club tonight. Or I’ll make sure you *remember* what happens when you ignore me.” This introduces menace and personal stakes.  
+3. **Morning scene with Ben:** Replace “I have to say, it was pretty amazing for me too” with “Aye, lass. That was somethin’ special.” This aligns with his West Midlands dialect and avoids sentimentality.  
+
+**Score: 7.2/10**  
+The chapter has strong moments of physical tension and atmospheric detail, but the dialogue in Scene 2 lacks depth and authenticity. The transition between scenes is jarring, and the threat at the end feels unearned. With tighter character voices and more layered power dynamics, the chapter could elevate its impact.
+<!-- /CHAPTER:16-the-core-set-piece-part-ii -->
