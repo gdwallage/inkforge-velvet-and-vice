@@ -7,26 +7,28 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.7
+score: 7.8
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
   05-arrival-first-look: 8.2
+  06-drinks-double-meanings: 8.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
 - 05-arrival-first-look
-updated_at: '2026-12-20T16:14:50.845281+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
+- 06-drinks-double-meanings
+updated_at: '2026-12-20T16:17:34.834397+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -150,3 +152,27 @@ The opening scene’s atmospheric immersion—velvet curtains, polished floors, 
 **Score: 8.2/10**  
 The chapter excels in atmospheric tension and character chemistry, with rich sensory details and a slow-burn romance. However, regional authenticity for Tessa and the emotional payoff in the morning scene need refinement to fully immerse the reader in the West Midlands context and sustain the emotional arc.
 <!-- /CHAPTER:05-arrival-first-look -->
+
+<!-- CHAPTER:06-drinks-double-meanings -->
+### Drinks & Double Meanings (`06-drinks-double-meanings`)
+*Score:* **8.5/10** · *Updated:* 2026-12-20 16:17 UTC
+
+**What hooked me:**  
+The chapter opens with a compelling, atmospheric setup in a Soho bar, immediately establishing Julian’s West Midlands accent and Tessa’s guarded yet curious demeanor. The dialogue feels natural, with subtle power dynamics (e.g., Julian’s confident handshake, Tessa’s “rules” warning) that hint at future tension. The pacing is tight in the early exchanges, with a palpable chemistry that keeps the reader engaged. The repeated use of “dim lighting” and “warm glow” creates a sensory mood that anchors the scene.  
+
+**Where tension dipped or felt artificial:**  
+- **Redundancy in descriptions:** The phrase “dim lighting” is repeated verbatim in both the opening and closing paragraphs, which feels repetitive and slightly artificial.  
+- **Dialogue pacing:** The conversation about their backgrounds (e.g., Julian’s finance job, Tessa’s event-planning work) is overly expository. It slows the momentum, especially when they could be leaning into physical cues (e.g., Julian’s lingering touch, Tessa’s flushed cheeks) to maintain tension.  
+- **AI-like phrasing:** Phrases like “a shiver ran down my spine” and “electricity at his touch” feel clichéd and less visceral than the grounded anatomical/sensory language the series mandates.  
+
+**Character & UK voice authenticity:**  
+- **Julian’s West Midlands accent:** His dialogue (“Grew up in the Jewellery Quarter,” “Guilty as charged”) is authentic, with rounded vowels and a relaxed cadence. However, his accent could be more consistently threaded into his speech (e.g., contractions like “I’m” instead of “I am” for a more regional feel).  
+- **Tessa’s voice:** Her London English is sharp and modern, with self-awareness (“I’m not the kind of woman who just goes home with any man”) that aligns with her character. However, her internal monologue could lean more into physical reactions (e.g., “His grip made my pulse race” instead of “a jolt of electricity”).  
+
+**Specific line/scene suggestions:**  
+1. **Trim redundant descriptions:** Replace the second “dim lighting” paragraph with a tighter, more visceral sentence (e.g., *“The bar’s low lighting felt like a challenge, daring me to lean closer to Julian.”*).  
+2. **Replace clichéd phrasing:** Replace “electricity at his touch” with something like *“His grip was a silent promise—firm, unyielding, and suddenly I wanted to trust it.”*  
+3. **Add subtext to dialogue:** When Julian says, *“I think we both know exactly what we want,”* add a physical cue (e.g., *“His thumb brushed my wrist, slow and deliberate, as if testing my resolve.”*).  
+
+**Score: 8.5/10**
+<!-- /CHAPTER:06-drinks-double-meanings -->
