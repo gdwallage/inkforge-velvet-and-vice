@@ -23,7 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.2
   13-shifting-the-dynamic: 7.5
   14-the-core-set-piece-part-i: 7.5
-  15-raising-the-edge: 7.5
+  15-raising-the-edge: 8.2
   16-the-core-set-piece-part-ii: 7.5
   17-climax-release: 7.2
   18-aftercare-quiet-truth: 7.2
@@ -50,8 +50,8 @@ chapters_reviewed:
 - 18-aftercare-quiet-truth
 - 19-the-cab-home-or-morning-after
 - 20-black-ribbon-notebook-bookend
-updated_at: '2026-12-20T16:39:53.575408+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+updated_at: '2026-12-20T16:42:42.681527+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
@@ -410,26 +410,24 @@ The chapter has strong emotional and sensory hooks, with believable character dy
 
 <!-- CHAPTER:15-raising-the-edge -->
 ### Raising the Edge (`15-raising-the-edge`)
-*Score:* **7.5/10** · *Updated:* 2026-12-20 10:35 UTC
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:42 UTC
 
 **What hooked me:**  
-The sensual, slow-burn intimacy in Scene 1 is a strong hook. The tactile details ("heat of his skin through the thin silk," "stubble rough against her skin") and the emotional warmth between Tessa and Ben create a compelling, immersive atmosphere. The dialogue feels natural and affectionate, with a playful dynamic that hints at deeper connection. The physicality of their interaction (e.g., "their bodies moving in perfect sync") grounds the scene in visceral realism, avoiding clichéd romantic language.
+The chapter opens with a beautifully written, sensual scene that immerses the reader in Tessa and Ben’s physical and emotional intimacy. The slow-burn pacing, rich sensory details (e.g., “clean sweat, warm skin, and the faintest hint of his aftershave”), and the tender dialogue (“I think we might need to make this a regular thing”) create a satisfying, emotionally resonant moment. The contrast between the romantic present and the looming tension of Oliver in the second scene is effective, raising stakes without overexplaining.
 
 **Where tension dipped or felt artificial:**  
-- **Scene 2** loses momentum when Tessa avoids confronting Ben about Oliver. The emotional stakes feel underdeveloped—Oliver’s presence is introduced as a vague, unresolved "something" without prior context or urgency. The dialogue here leans too heavily on introspection ("her stomach twisted with nerves") rather than external conflict, making the tension feel passive.  
-- **Scene 3** repeats the "morning after" intimacy from Scene 1, creating redundancy. The dialogue ("how about we make this a regular thing") feels repetitive and lacks new stakes or progression.  
+- **Scene 2** (the morning after) feels slightly rushed in its transition from post-coital intimacy to the impending conflict with Oliver. The dialogue between Tessa and Ben is emotionally charged but lacks the subtle, layered hesitation that would make their avoidance of the topic feel more natural. For example, Ben’s response to Tessa’s confession (“Okay, I’m listening”) is abrupt and lacks the nuanced reaction (e.g., a pause, a question) that would make the moment feel more authentic.  
+- **Scene 3** (the morning after) has a slightly clichéd “make it a regular thing” line that feels overly scripted rather than spontaneous. The dialogue between Tessa and Ben could benefit from more organic interruptions, pauses, or even minor stumbles in speech to reflect real-life dynamics.  
 
-**Character & UK voice authenticity:**  
-- **Tessa’s voice** is consistent in Scene 1, with modern London English ("I don’t know if I’d survive that," "I think we might need to make this a regular thing"). However, in Scene 2, her internal monologue ("I looked tired, stressed – not like myself at all") feels overly self-aware and less grounded in West Midlands dialect.  
-- **Ben’s dialogue** is warm and affectionate but lacks regional specificity. A West Midlands accent might use phrases like "I’m knackered" or "chuffed" instead of "I could get used to waking up like this every day."  
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Ben’s voice** is consistent with a West Midlands accent in terms of rhythm and phrasing (e.g., “I’ll make it up to you tonight” has a relaxed, colloquial tone). However, his dialogue could lean more into regional slang or idioms (e.g., “I’ll be there in thirty” could be “I’ll be there in a tick” for a more authentic West Midlands flavor).  
+- **Tessa’s voice** is well-written, with a modern, observant London English cadence. Her internal monologue (“I looked tired, stressed – not like myself at all”) feels genuine, though her hesitation about Oliver could be more visceral (e.g., a physical reaction like a knot in her stomach or a flicker of guilt).  
 
 **Specific line/scene suggestions:**  
-- **Scene 2:** Replace the vague "something I need to tell you" with a more visceral trigger. Example: *“Ben, I need to tell you about yesterday. About how he looked at me—like I was still his, even after everything.”* This adds urgency and emotional weight.  
-- **Scene 3:** Avoid repeating the "morning after" intimacy. Instead, introduce a new tension—e.g., a phone call from Camille hinting at a conflict ("Camille’s texts are cryptic, but she’s not the type to message twice unless it’s urgent").  
-- **Dialogue authenticity:** Use West Midlands idioms. Example: *“I’m not hung up on him, Ben. I just… don’t want you to think I’m still playing games.”* ("Playing games" is a common West Midlands expression for manipulative behavior.)  
+- **Scene 2:** When Tessa says, “There’s something I need to tell you,” consider adding a physical cue (e.g., “Her voice wavered, her fingers tightening around the bedsheet”) to heighten the emotional weight. Ben’s response could also be more layered: instead of “Okay, I’m listening,” he might say, “Alright… but I hope it’s not something I can’t fix.”  
+- **Scene 3:** Replace “I could get used to waking up like this every day” with something more West Midlands-influenced, like “I could get used to waking up like this every day, love—though I’ll need a proper cuppa first.” The line about making it a regular thing could be rephrased to feel more spontaneous: “How about we… see where this goes? Properly?”  
 
-**Score: 7.5/10**  
-The chapter excels in sensual detail and emotional warmth but falters in pacing and tension buildup. The unresolved Oliver subplot and repetitive scenes weaken the impact, while regional dialect authenticity could be sharpened to deepen immersion.
+**Score: 8.2/10**
 <!-- /CHAPTER:15-raising-the-edge -->
 
 <!-- CHAPTER:16-the-core-set-piece-part-ii -->
