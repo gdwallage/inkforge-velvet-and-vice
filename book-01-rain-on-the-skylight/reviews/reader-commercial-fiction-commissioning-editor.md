@@ -7,7 +7,7 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.4
+score: 7.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -18,6 +18,7 @@ chapter_scores:
   07-leaving-the-crowd: 7.2
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
+  10-undressing-slowly: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -28,13 +29,14 @@ chapters_reviewed:
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
 - 09-negotiation-consent
-updated_at: '2026-12-20T16:27:37.379401+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
+- 10-undressing-slowly
+updated_at: '2026-12-20T16:30:38.270014+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (9 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (10 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -267,3 +269,29 @@ The atmospheric opening — rain-soaked London, the sensory details (scent of ra
 
 **Score: 7.2/10**
 <!-- /CHAPTER:09-negotiation-consent -->
+
+<!-- CHAPTER:10-undressing-slowly -->
+### Undressing Slowly (`10-undressing-slowly`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:30 UTC
+
+**What hooked you:**  
+The opening scene is a masterclass in sensual pacing, using vivid, tactile descriptions ("cool air of the room against her skin," "plush carpet beneath her feet") to create a slow-burn eroticism. The metaphor of "treasure map hidden beneath her own floorboards" is a clever, emotionally resonant hook that ties the physical intimacy to Tessa’s self-discovery arc. The rain’s rhythm as a "soothing accompaniment" adds atmospheric texture, grounding the scene in the Marylebone flat’s setting.  
+
+**Where tension dipped or felt artificial:**  
+- **Scene 2’s dialogue** ("Would you like some breakfast?") feels abrupt and tonally jarring after the intense physicality of the preceding scene. The shift from "unhurried pleasure" to a casual breakfast suggestion lacks the simmering tension that defines the rest of the chapter.  
+- **Repetition of phrases** like "slow dance of her undressing" and "treasure map" risks overused metaphors, slightly diluting the originality of the prose.  
+- **Character agency** in Scene 2: The man’s passivity ("Not yet," "You have too many clothes on") feels slightly disempowering, risking a "male gaze" trope unless his internal monologue or subtle cues (e.g., clenched jaw, shallow breaths) are added to balance the power dynamic.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent with her "modern London English" persona: sharp, observant, and self-aware ("a silent plea for more," "treasure map she’d spent years hunting down").  
+- **West Midlands dialect** is underrepresented in dialogue. When the man speaks ("Not yet," "Is that so?"), his phrasing is too RP/neutral. To ground him in the West Midlands, consider contractions ("Ain’t you gonna touch me?") or regional idioms ("You’re all dressed up like a Sunday best").  
+- **Setting details** (Birmingham warehouse reclaimed oak floorboards, "Birmingham bonfire night") are effective for worldbuilding but could be tightened to avoid over-explaining.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1, paragraph 4:** Replace "the rhythm a soothing accompaniment" with "the rhythm a heartbeat syncopated with her own" to deepen the emotional resonance.  
+2. **Scene 2, dialogue:** Add subtle physical cues to the man’s lines. Example: *He didn’t move, letting her explore at her leisure. His jaw tightened, a muscle twitching in his neck as if holding back a growl.*  
+3. **Ending line:** Replace "Would you like some breakfast?" with a more visceral, West Midlands-inflected line: *"Ain’t you gonna finish what you started, love?"* to maintain tension and regional authenticity.  
+
+**Score: 8.2/10**  
+The chapter excels in atmospheric detail and slow-burn eroticism, with strong hooks and Tessa’s voice. Minor tweaks to dialogue authenticity and tension pacing would elevate it further.
+<!-- /CHAPTER:10-undressing-slowly -->
