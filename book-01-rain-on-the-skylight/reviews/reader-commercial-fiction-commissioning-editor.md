@@ -14,19 +14,21 @@ chapter_scores:
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
   05-arrival-first-look: 7.5
+  06-drinks-double-meanings: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
 - 05-arrival-first-look
-updated_at: '2026-12-20T16:16:02.013305+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
+- 06-drinks-double-meanings
+updated_at: '2026-12-20T16:18:44.025403+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -162,3 +164,28 @@ The opening scene effectively builds tension through sensory immersion (e.g., "t
 **Score: 7.5/10**  
 The chapter has strong hooks and atmospheric tension but falters in maintaining continuity and regional authenticity. The morning scene’s abrupt resolution and Oliver’s lack of West Midlands voice detract from the immersion, though Tessa’s character and the initial setup are compelling.
 <!-- /CHAPTER:05-arrival-first-look -->
+
+<!-- CHAPTER:06-drinks-double-meanings -->
+### Drinks & Double Meanings (`06-drinks-double-meanings`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:18 UTC
+
+**What hooked you:**  
+The chapter opens with strong atmospheric tension in the bar scene—dim lighting, Julian’s West Midlands accent, and the slow-burn dialogue between Tessa and Julian. The dynamic feels authentic, with Tessa’s guarded curiosity and Julian’s confident charm creating immediate intrigue. The “rules” conversation (Tessa’s emphasis on connection) is a compelling hook that sets up their power balance and mutual respect.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Repetition of setup:** The same bar introduction and dialogue (e.g., “The dim lighting…”, “I moved to Marylebone…”) appear twice in the chapter. This feels like a continuity error or editing oversight, breaking immersion.  
+- **Overused phrases:** Phrases like “jolt of electricity,” “shiver down my spine,” and “anything could happen” are clichéd and risk falling into AI-generated tropes.  
+- **Too-quick resolution of tension:** The shift from Tessa’s cautious “rules” to Julian’s immediate compliance (“Fair enough”) feels abrupt. It lacks the subtle push-and-pull that would make their dynamic feel earned.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent with her established persona—observant, witty, and grounded in modern London English. Her dialogue feels natural, with a mix of dry humor and vulnerability.  
+- **Julian’s West Midlands accent:** The rounded vowels and soft cadence are well-captured (e.g., “Jewellery Quarter,” “Guilty as charged”). However, phrases like “I’m from Birmingham” could be more regionally specific (e.g., “I’m a Brummie” or “Grew up in the Bull Ring”).  
+
+**Specific line/scene suggestions:**  
+1. **Trim repetition:** Merge the two bar-introduction scenes into one. For example, the second instance of “The dim lighting…” could be reworked into a flashback or internal monologue to avoid redundancy.  
+2. **Avoid clichés:** Replace “jolt of electricity” with visceral, specific language (e.g., “His grip was firm, like a handshake that remembered your name”).  
+3. **Deepen tension:** Add friction to Julian’s compliance with Tessa’s rules. For example, he could hesitate slightly or test her boundaries (“Fair enough… but what if I’m not the kind of man who *wants* to take things slow?”).  
+4. **Regional specificity:** Flesh out Julian’s West Midlands speech patterns with idioms or phrases (e.g., “It’s a proper tosser, that Canary Wharf lot”).  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:06-drinks-double-meanings -->
