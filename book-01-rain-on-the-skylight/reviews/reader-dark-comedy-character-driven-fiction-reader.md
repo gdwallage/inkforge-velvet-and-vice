@@ -18,6 +18,7 @@ chapter_scores:
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
+  10-undressing-slowly: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -28,13 +29,14 @@ chapters_reviewed:
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
 - 09-negotiation-consent
-updated_at: '2026-12-20T16:25:48.572501+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
+- 10-undressing-slowly
+updated_at: '2026-12-20T16:28:49.738983+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (9 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (10 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -273,3 +275,29 @@ The chapter opens with a strong sensory hook (rain, Louboutins on cobbles) and a
 **End with an explicit numeric rating:**  
 **Score: 7.2/10**
 <!-- /CHAPTER:09-negotiation-consent -->
+
+<!-- CHAPTER:10-undressing-slowly -->
+### Undressing Slowly (`10-undressing-slowly`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:28 UTC
+
+**What hooked you:**  
+The vivid, tactile descriptions of Tessa’s undressing—like the "puddle of liquid ivory" camisole and the "emerald-green Agent Provocateur briefs"—create a sensual, slow-burn atmosphere that feels immersive. The metaphor of the "treasure map hidden beneath her floorboards" is clever, tying the scene’s intimacy to Tessa’s self-authored journey. The rain on the skylight and the "soothing accompaniment" to her undressing adds a tactile, atmospheric hook that grounds the scene in a specific, moody London setting.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Overly polished dialogue:** The characters speak in a hyper-refined, almost RP cadence ("a furnace on a chilly West Midlands morning," "Birmingham bonfire night") that feels anachronistic for a West Midlands setting. Regional dialects (e.g., "aye," "innit," or contractions like "don’t" instead of "do not") would make the dialogue feel more authentic.  
+- **Unnecessary metaphor overload:** Phrases like "the first tentative steps of a dance only they knew the rhythm to" and "a treasure map she’d spent years hunting down" feel overly literary and detract from the raw, visceral intimacy of the scene.  
+- **Passive male character:** The man’s dialogue ("Not yet") and actions (passively letting Tessa take the lead) make him feel like a prop rather than a fully realized participant. His lack of agency risks making the scene feel one-sided, which could undermine the mutual tension.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her self-aware, observant narration ("her heart fluttering like a trapped butterfly," "the rhythm a soothing accompaniment") aligns with her character as a self-authored, introspective protagonist. However, her internal monologue occasionally veers into overly poetic territory ("each one a story in itself, rescued from some forgotten Birmingham warehouse").  
+- **West Midlands dialect:** The dialogue lacks the colloquial, regional cadence expected of a West Midlands setting. For example, "a furnace on a chilly West Midlands morning" could be rephrased to "a furnace on a nippy West Midlands morn" for a more grounded tone.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace "You’re not going to touch me, are you?" with a more West Midlands-inflected line like, "Aye, you’re not touchin’ me, are you?" or "You’re not goin’ to touch me, are you?" to add regional flavor.  
+2. **Trim metaphor-heavy descriptions:** Replace "a treasure map she’d spent years hunting down" with something more visceral, like "a map she’d drawn herself, every line etched into her skin."  
+3. **Give the male character agency:** Add a line where he breaks the passive dynamic, e.g., "You’re taking too long, Tessa," or "Let me touch you," to create reciprocal tension.  
+4. **Setting consistency:** If the story is set in London, replace "Birmingham" with "West London" or "Mayfair" to avoid anachronism.  
+
+**Score: 7.5/10**  
+The scenes are rich in atmosphere and sensual detail, but the dialogue’s lack of regional authenticity and the passive male character risk undermining the tension. Tightening the prose and grounding the dialogue in West Midlands dialect would elevate the scene.
+<!-- /CHAPTER:10-undressing-slowly -->
