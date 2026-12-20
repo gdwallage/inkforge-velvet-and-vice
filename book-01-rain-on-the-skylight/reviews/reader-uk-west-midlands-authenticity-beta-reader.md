@@ -17,6 +17,7 @@ chapter_scores:
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.2
+  09-negotiation-consent: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -26,13 +27,14 @@ chapters_reviewed:
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
-updated_at: '2026-12-20T16:24:07.210282+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
+- 09-negotiation-consent
+updated_at: '2026-12-20T16:27:00.927025+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (8 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (9 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -232,3 +234,28 @@ The immediate physical intimacy and the charged dialogue ("God, you're beautiful
 
 **Score: 8.2/10**
 <!-- /CHAPTER:08-behind-locked-doors -->
+
+<!-- CHAPTER:09-negotiation-consent -->
+### Negotiation & Consent (`09-negotiation-consent`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:27 UTC
+
+**What hooked me:**  
+- The **rain-soaked London setting** and the **staccato rhythm of Tessa’s heels** on cobblestones immediately grounded the scene in sensory realism. The contrast between the city’s grit and Tessa’s polished professionalism creates intrigue.  
+- The **cliffhanger ending** (the neighbor’s key turning in the lock) introduces immediate tension, hinting at a potential conflict that could disrupt the romantic momentum.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags** in the middle of the chapter during the wine bar conversation. The dialogue between Tessa and Mr. Thompson is smooth but lacks **subtextual friction**—their mutual attraction feels too easy, with no hint of power imbalance or risk.  
+- The **sudden shift from professional to romantic** (Mr. Thompson’s proposal to go to his suite) feels abrupt. There’s no build-up of physical or emotional tension to justify the rapid escalation.  
+- The **neighbor’s interruption** at the end is a missed opportunity for **plot continuity**. The previous chapter’s ending (Ch 09: First Taste of Risk) ends with a key turning in the lock, but this chapter’s neighbor is unconnected to that scene, creating a disjointed transition.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Tessa’s voice** is polished and professional, fitting her role as an event promoter, but it lacks the **colloquial edge** of a West Midlands speaker. Phrases like “I trust you slept well?” feel overly RP. A West Midlands accent might use contractions (“I’m” vs. “I am”) and informal phrasing (“d’you” instead of “do you”).  
+- **Mr. Thompson’s dialogue** is overly smooth and arch, leaning into a **London-toffee stereotype** rather than a West Midlands cadence. A more authentic voice might include regional slang (e.g., “mate” instead of “Mr. Thompson”) or a more relaxed rhythm.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace Mr. Thompson’s line *“I find myself quite taken with you, Ms. Wren”* with something like *“You’ve got a way about you, Tessa. I’m not usually one for this, but I reckon I’ve got a soft spot for you.”* This adds West Midlands warmth and avoids RP stiffness.  
+2. **Tension building:** Insert a moment of hesitation or conflict during their wine bar conversation. For example, Tessa could subtly challenge Mr. Thompson’s assumptions about her (“You think I’m just another client to you?”) to create friction.  
+3. **Continuity fix:** Link the neighbor’s interruption to the previous chapter. Perhaps the neighbor from Ch 09 is Mr. Thompson’s housekeeper, creating a **shared world thread** (e.g., *“That’s Mrs. Patel, the housekeeper. She’s been watching us since we arrived”*).  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:09-negotiation-consent -->
