@@ -7,7 +7,7 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.8
+score: 7.7
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
@@ -19,6 +19,7 @@ chapter_scores:
   08-behind-locked-doors: 8.5
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.5
+  11-first-touch-warm-up: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -30,13 +31,14 @@ chapters_reviewed:
 - 08-behind-locked-doors
 - 09-negotiation-consent
 - 10-undressing-slowly
-updated_at: '2026-12-20T16:29:27.937916+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
+- 11-first-touch-warm-up
+updated_at: '2026-12-20T16:32:25.673386+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (10 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (11 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -295,3 +297,27 @@ The slow, deliberate pacing of Tessa’s undressing is compelling, with vivid se
 **Score: 7.5/10**  
 The chapter excels in atmospheric buildup and character consistency but falters in regional dialogue authenticity and overreliance on clichéd metaphors. Tightening the West Midlands dialect and trimming verbose imagery would elevate the scene’s impact.
 <!-- /CHAPTER:10-undressing-slowly -->
+
+<!-- CHAPTER:11-first-touch-warm-up -->
+### First Touch & Warm-Up (`11-first-touch-warm-up`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:32 UTC
+
+**What hooked you:**  
+The visceral, sensory-rich descriptions of touch and physical intimacy (e.g., "the faint scent of soap and something uniquely him," "the hardness of him pressing against her stomach") create an immediate, immersive atmosphere. The emotional resonance of Tessa’s internal monologue ("not just the physical pleasure, but the connection, the intimacy") adds depth, making the scene feel like a turning point rather than a generic encounter.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags in Scene 1** during the overly detailed physical description of Tessa’s hands tracing his abs ("Her hands moved lower, cupping him through his pants"). The repetition of "his body" and "his" feels redundant, slowing the momentum.  
+- **Dialogue feels flat** in Scene 2 ("Tell me what you want" / "You"). The exchange lacks the raw, unscripted urgency of real desire. The male character’s responses are passive, reducing his agency and making the dynamic feel one-sided.  
+- **Artificiality in Scene 3** when Tessa’s hands are described as "steady as a heart surgeon’s" — the metaphor feels forced and detracts from the intimacy.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent with the series’ grounded, modern London English, but the male character’s dialogue lacks regional specificity (West Midlands dialect). His lines ("You," "I want to give it to you") are generic and could benefit from colloquial phrasing (e.g., "Aye, luv" or "That’s the stuff").  
+- **Tessa’s internal monologue** occasionally veers into cliché ("anything was possible," "testament to the power of love"), which undermines the series’ mandate to avoid AI tropes.  
+
+**Specific line/scene suggestions:**  
+- **Scene 1:** Trim repetitive physical descriptions. Replace "His hands roamed over her body, cupping her breasts, gripping her hips..." with tighter, more visceral language: "His hands found her hips, pulling her flush against him, his breath hot against her neck."  
+- **Scene 2:** Add subtext to the male character’s dialogue. Instead of "You," try "You’re the one I’ve been waiting for, Tessa." This adds emotional weight and avoids passive phrasing.  
+- **Scene 3:** Replace the "heart surgeon" metaphor with a more organic simile: "Her hands moved like a painter’s, tracing the ridges of his abdomen with deliberate care."  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:11-first-touch-warm-up -->
