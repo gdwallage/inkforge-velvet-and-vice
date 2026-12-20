@@ -7,22 +7,24 @@ persona: Dark Comedy & Character-Driven Fiction Reader
 title: Dark Comedy & Character-Driven Fiction Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.4
+score: 7.2
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.8
   03-getting-ready-in-marylebone: 6.8
+  04-across-town: 6.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
-updated_at: '2026-12-20T16:08:10.955049+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+- 04-across-town
+updated_at: '2026-12-20T16:11:17.984419+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -117,3 +119,27 @@ Tessa’s first-person voice is consistent with her established persona: observa
 **Score: 6.8/10**  
 The chapter has strong sensory hooks and a compelling setup, but the inclusion of a misplaced scene, AI clichés, and lack of regional dialect in dialogue undermine its impact. Tightening continuity and grounding the language in Tessa’s West London voice would elevate the chapter significantly.
 <!-- /CHAPTER:03-getting-ready-in-marylebone -->
+
+<!-- CHAPTER:04-across-town -->
+### Across Town (`04-across-town`)
+*Score:* **6.5/10** · *Updated:* 2026-12-20 16:11 UTC
+
+**What hooked you:**  
+The opening train journey and Tessa’s reflective thoughts about Oliver create a warm, atmospheric hook. The sensory details (cityscape, fried food smells, street lights) ground the scene in a relatable, immersive UK setting. The initial dialogue between Tessa and Oliver feels tender and authentic, with a soft West Midlands cadence in his voice ("Evening," "fashionably late is still late").  
+
+**Where tension dipped or felt artificial/AI-written:**  
+1. **Disjointed scenes:** The chapter abruptly shifts between two separate scenes (a wine bar with Oliver and a restaurant with an unnamed date) without clear transitions or context. This creates confusion—does Tessa have two dates in one night, or is this a continuity error?  
+2. **Overly smooth dialogue:** The interactions between Tessa and both men feel overly polished and lack the raw, imperfect cadence of real conversation. For example, Oliver’s line, “Tell me about your day,” feels like a script rather than a natural exchange.  
+3. **Unearned tension:** The restaurant scene with the unnamed date is introduced without setup, making the emotional stakes feel artificial. The transition from the wine bar to the restaurant lacks urgency or conflict.  
+
+**Character & UK voice authenticity:**  
+- **Oliver’s voice:** His West Midlands accent is hinted at (“warm and inviting, a hint of West Midlands accent lingering”), but his dialogue remains too formal and RP-like. A more grounded line might be: “Evenin’, love. You’re right on time—just like always.”  
+- **Unnamed date:** The character feels underdeveloped, with no distinct voice or personality. The dialogue lacks regional flavor, which weakens the setting’s authenticity.  
+
+**Specific line/scene suggestions:**  
+1. **Clarify scene transitions:** Use a time marker or physical action to distinguish between the wine bar and restaurant scenes. Example: *“The wine bar’s door closed behind us, but the weight of the evening felt heavier now—like the city itself was holding its breath.”*  
+2. **Revise dialogue for regional authenticity:** Replace Oliver’s “Tell me about your day” with something like, “Aye, tell me what’s been keeping you busy, love?” to better reflect West Midlands speech patterns.  
+3. **Build tension in the restaurant scene:** Add subtle friction—e.g., Tessa’s internal doubt (“What if I’m not what he’s expecting?”) or a moment of awkward silence—to make the emotional stakes feel earned.  
+
+**Score: 6.5/10**
+<!-- /CHAPTER:04-across-town -->
