@@ -22,6 +22,7 @@ chapter_scores:
   11-first-touch-warm-up: 7.5
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.5
+  14-the-core-set-piece-part-i: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -36,13 +37,14 @@ chapters_reviewed:
 - 11-first-touch-warm-up
 - 12-mouth-worship
 - 13-shifting-the-dynamic
-updated_at: '2026-12-20T16:37:37.645312+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
+- 14-the-core-set-piece-part-i
+updated_at: '2026-12-20T16:40:23.123351+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (13 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (14 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -384,3 +386,28 @@ The chapter opens with rich sensory details (warm shadows, Jo Malone scent, the 
 
 **Score: 8.5/10**
 <!-- /CHAPTER:13-shifting-the-dynamic -->
+
+<!-- CHAPTER:14-the-core-set-piece-part-i -->
+### The Core Set-Piece (Part I) (`14-the-core-set-piece-part-i`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:40 UTC
+
+**What hooked me:**  
+The opening scene’s sensory immersion (beeswax candles, aged leather, the tactile description of Ben’s touch) creates an immediate, intimate atmosphere. The slow-burn physical tension between Tessa and Ben feels organic, with their mutual desire conveyed through visceral language (“electric,” “trails of fire”). The emotional stakes in the kitchen scene—Tessa’s vulnerability about Oliver—add narrative weight, though the dialogue occasionally feels overly performative.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags** in the loft scene’s middle section (e.g., “His hands continued their exploration… coiling tighter with each passing second”). The repetition of “mapping every curve” and “trails of fire” feels formulaic, as if the prose is over-explaining what the reader can already feel.  
+- The kitchen scene’s dialogue (“I know you have history”) lacks subtextual friction. Ben’s advice about Oliver feels generic, missing the sharp edge of a West Midlands dialect or the rawness of a man grappling with jealousy.  
+- The transition back to the loft (“Ben’s grip on her hip tightened”) feels abrupt, with no clear emotional or physical bridge from the kitchen to the bedroom.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Ben’s dialogue** leans too heavily on RP/posh cadences (“bloody beautiful,” “you’re incredible”) rather than the clipped, working-class pragmatism of West Midlands speech. A more authentic line might be: *“You’re a right sight, Tessa. Don’t you ever stop being that?”*  
+- **Tessa’s voice** is consistent in her self-awareness and wit, but her reactions to Ben’s touch (“melting under his gaze”) feel slightly passive for a character who’s previously shown agency in her sexual choices.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue tweak (kitchen scene):** Replace Ben’s line *“People like that rarely do”* with *“You think he’s changed? I’ve seen that look before—like a snake shedding skin. It’s still the same rot under the surface.”* This adds West Midlands grit and emotional stakes.  
+2. **Pacing fix (loft scene):** Trim the repetitive physical description (“trails of fire,” “coiling tighter”) and replace with a single, visceral image: *“His fingers dragged a line down her spine, and she felt her bones melt like wax.”*  
+3. **Continuity bridge (kitchen → loft):** Instead of *“As Ben’s hand slid lower…”*, use *“The silence between them was a live wire. She didn’t need words—his hand on her back said everything.”* to maintain emotional momentum.  
+
+**Score: 7.2/10**  
+The chapter has strong sensory and emotional hooks but struggles with pacing repetition and regional dialect authenticity. Tightening the dialogue to reflect West Midlands cadences and trimming redundant physical descriptions would elevate the tension and character believability.
+<!-- /CHAPTER:14-the-core-set-piece-part-i -->
