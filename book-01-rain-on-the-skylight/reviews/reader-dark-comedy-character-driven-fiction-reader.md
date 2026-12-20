@@ -13,18 +13,20 @@ chapter_scores:
   02-soho-desk-first-spark: 7.8
   03-getting-ready-in-marylebone: 6.8
   04-across-town: 6.5
+  05-arrival-first-look: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
-updated_at: '2026-12-20T16:11:17.984419+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+- 05-arrival-first-look
+updated_at: '2026-12-20T16:14:15.547842+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.2 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -143,3 +145,29 @@ The opening train journey and Tessa’s reflective thoughts about Oliver create 
 
 **Score: 6.5/10**
 <!-- /CHAPTER:04-across-town -->
+
+<!-- CHAPTER:05-arrival-first-look -->
+### Arrival & First Look (`05-arrival-first-look`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:14 UTC
+
+**1. What hooked you:**  
+The chapter opens with vivid sensory details (velvet curtain, polished floor, clinking glasses) that immediately immerse the reader in the bar’s atmosphere. The first encounter between Tessa and Oliver is charged with physical and emotional tension—his confident, calculated movements, the slow-burn dialogue, and the lingering question of mutual desire. The scene’s intimacy feels organic, with Tessa’s internal monologue (“my heart beating a little quicker,” “butterflies in my stomach”) grounding the reader in her perspective. The transition to the flat and their physical intimacy is smooth, with the “hand in hand” moment and Oliver’s whispered question (“May I walk you up?”) creating a palpable sense of anticipation.  
+
+**2. Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags in the bar scene:** The first paragraph’s 150+ words of descriptive setup (e.g., “the clink of glasses and occasional bursts of laughter that echo off the polished wooden floor”) risks slowing momentum. The reader is left waiting for Tessa and Oliver’s interaction for too long.  
+- **Dialogue feels overly smooth:** Oliver’s lines (“I’m Oliver,” “And you must be Tessa”) are polished to the point of cliché. His voice lacks the West Midlands roughness or conversational quirks that might make him feel more authentic. The “private schools and family money” line feels like a trope rather than a lived detail.  
+- **The flat scene’s abrupt intimacy:** The transition from their initial meeting to the flat’s physical intimacy is too rapid. The reader is left with no emotional or physical buildup to their kiss—Oliver’s hand on Tessa’s back and the “searing kiss” feel unearned, lacking the friction or hesitation that could make the moment more visceral.  
+
+**3. Character & UK voice authenticity:**  
+- **Tessa’s voice is consistent:** Her internal monologue (“I find myself mirroring his tone,” “my knees weaken”) aligns with her established persona as a self-aware, curious protagonist.  
+- **Oliver’s dialogue lacks regional texture:** His speech is overly refined (“unexpected in the best possible way,” “I don’t want this night to end”) and doesn’t reflect the West Midlands’ colloquial cadence. A line like “I’ve had an amazing evening with you” feels generic; adding a regionalism (e.g., “I’ve had a right good time, luv”) would ground him more.  
+- **The morning scene’s tone shift:** Tessa’s reflection on the rain and her espresso is lovely, but the casual, almost mundane tone (“This was my life now—quiet mornings, strong coffee”) feels disconnected from the previous chapter’s intensity. It risks undercutting the emotional stakes of the night before.  
+
+**4. Specific line/scene suggestions:**  
+- **Trim the bar setup:** Cut the first paragraph’s 150+ words of description to 50–70 words. Focus on Tessa’s emotional response to Oliver’s entrance rather than the bar’s ambiance. Example: *The moment I push aside the curtain, the bar’s hum of conversation fades. He’s there—back to me, posture relaxed but deliberate. When he turns, our eyes lock. Time slows. His voice, smooth and low, cuts through the noise: “Tessa.”*  
+- **Add West Midlands texture to Oliver’s dialogue:** Replace “unexpected in the best possible way” with something like “a right proper surprise, but a good one.” Use contractions (“I’ve had a good time, luv”) to mirror regional speech patterns.  
+- **Build the flat scene’s tension:** Add a moment of hesitation or awkwardness before their kiss. For example, Tessa’s fingers fumbling with the door handle, or Oliver pausing to ask, “You sure about this?” to create emotional friction.  
+- **Link the morning scene to the night before:** Instead of Tessa’s reflection being detached, tie it to lingering physical sensations. Example: *The rain’s rhythm echoes the way Oliver’s fingers traced my jaw last night. I still feel him, even now.*  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:05-arrival-first-look -->
