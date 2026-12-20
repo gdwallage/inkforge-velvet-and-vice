@@ -7,22 +7,24 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.6
+score: 7.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
   03-getting-ready-in-marylebone: 7.2
+  04-across-town: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
-updated_at: '2026-12-20T16:08:47.783768+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+- 04-across-town
+updated_at: '2026-12-20T16:11:49.776445+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -101,3 +103,24 @@ The email hook is sharp and effective—mysterious, tantalizing, and immediately
 
 **Score: 7.2/10**
 <!-- /CHAPTER:03-getting-ready-in-marylebone -->
+
+<!-- CHAPTER:04-across-town -->
+### Across Town (`04-across-town`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:11 UTC
+
+**What hooked me:**  
+The opening train journey and Tessa’s reflective mood create a strong emotional anchor. The sensory details (cityscape, fried food smells, West Midlands-accented dialogue) immediately ground the reader in a specific, relatable UK setting. The first encounter with Oliver feels tender and authentic, with dialogue that mirrors the warmth of a new relationship.  
+
+**Where tension dipped or felt artificial:**  
+The abrupt shift to a second, unexplained date scene breaks continuity. The first part ends with Tessa and Oliver at the wine bar, but the second scene abruptly cuts to a different location (Wardour Street) with a new, unnamed date. This feels like a misplaced or unedited section, disrupting the narrative flow. The second date’s dialogue lacks the same emotional weight, and the lack of clarity (e.g., no name, no connection to Oliver) makes it feel like a separate, unrelated story.  
+
+**Character & UK voice authenticity:**  
+Tessa’s internal monologue is consistent and believable, with natural first-person introspection. Oliver’s West Midlands accent (“Evening,” “fashionably late is still late”) is well-executed, adding regional authenticity. However, the second date’s dialogue is generic and lacks the same specificity, making the character feel less grounded.  
+
+**Specific line/scene suggestions:**  
+1. **Clarify the dual scenes:** The chapter should be split into two distinct parts (e.g., “Across Town – Part 1: Oliver” and “Across Town – Part 2: The Wardour Street Date”) to avoid confusion.  
+2. **Name the second date:** Introduce the second character’s name and backstory to tie the scene to the broader narrative (e.g., “He’s Daniel, the art dealer I met at the gallery last week”).  
+3. **Smooth the transition:** Replace the abrupt cut with a clear time jump or narrative bridge (e.g., “The next weekend, I found myself at Wardour Street…”).  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:04-across-town -->
