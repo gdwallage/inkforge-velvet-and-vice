@@ -14,19 +14,21 @@ chapter_scores:
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
   05-arrival-first-look: 8.2
+  06-drinks-double-meanings: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
 - 05-arrival-first-look
-updated_at: '2026-12-20T16:15:29.854212+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
+- 06-drinks-double-meanings
+updated_at: '2026-12-20T16:18:11.212226+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -154,3 +156,26 @@ The opening scene on the train is compelling, with vivid sensory details (the "f
 
 **Score: 8.2/10**
 <!-- /CHAPTER:05-arrival-first-look -->
+
+<!-- CHAPTER:06-drinks-double-meanings -->
+### Drinks & Double Meanings (`06-drinks-double-meanings`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:18 UTC
+
+**What hooked you:**  
+The chapter opens with a compelling meet-cute in a Soho bar, using the warm, dim lighting and Julian’s West Midlands accent to establish immediate chemistry. The dialogue feels natural and engaging, with Tessa’s cautious yet curious tone contrasting Julian’s confident, attentive demeanor. The repeated dialogue snippets (e.g., the “what kind of man do you go home with?” exchange) initially feel like a deliberate pacing choice to emphasize their mutual tension and connection.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Redundancy in dialogue:** The same conversation snippets reappear verbatim in the second half of the chapter, creating a sense of repetition that dilutes the build-up. This feels artificial, as if the scene is being “replayed” rather than escalating.  
+- **Abrupt transition to his place:** The shift from the bar to Julian’s flat feels rushed. There’s no clear escalation of physical or emotional cues (e.g., prolonged eye contact, lingering touches) to justify their decision to leave so quickly.  
+
+**Character & UK voice authenticity:**  
+- **Julian’s West Midlands accent:** His speech patterns (“Guilty as charged,” “Jewellery Quarter”) align with the region’s cadence, and his rounded vowels (“interesting” pronounced with a soft “a”) feel authentic. However, his dialogue occasionally veers into overly polished phrasing (e.g., “I’ve been there myself”) that might feel less natural in a casual bar setting.  
+- **Tessa’s voice:** Her cautious, self-aware tone (“I’m not the kind of woman who just goes home with any man”) fits her backstory of a “bad breakup” and aligns with the series’ focus on consent and connection.  
+
+**Specific line/scene suggestions:**  
+1. **Avoid repetition:** Trim the duplicated dialogue (e.g., the “what kind of man do you go home with?” exchange) to maintain momentum. Instead, use subtle variations (e.g., Julian’s teasing smirk or Tessa’s hesitant smile) to show progression.  
+2. **Smooth the transition:** Add a moment of physical tension before they decide to leave—e.g., Julian’s hand brushing hers as he says, “My place is just around the corner,” or Tessa’s lingering gaze as she considers his offer.  
+3. **Local flavor:** Julian’s mention of the “Jewellery Quarter” is strong, but expand on it with a detail like, “I used to sneak into the old factories as a kid—still got the scars from the metalwork,” to deepen his character.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:06-drinks-double-meanings -->

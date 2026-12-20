@@ -9,7 +9,7 @@
 | [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 20 | **7.3/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 6 | **7.2/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 6 | **7.8/10** |
-| [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 5 | **7.5/10** |
+| [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 6 | **7.5/10** |
 | [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | open | 5 | **7.4/10** |
 
 ## Editor Reports & Action Items
