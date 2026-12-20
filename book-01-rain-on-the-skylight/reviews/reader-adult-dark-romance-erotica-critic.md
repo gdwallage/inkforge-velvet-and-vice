@@ -21,6 +21,7 @@ chapter_scores:
   10-undressing-slowly: 7.5
   11-first-touch-warm-up: 7.2
   12-mouth-worship: 7.5
+  13-shifting-the-dynamic: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -34,13 +35,14 @@ chapters_reviewed:
 - 10-undressing-slowly
 - 11-first-touch-warm-up
 - 12-mouth-worship
-updated_at: '2026-12-20T16:35:25.888337+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
+- 13-shifting-the-dynamic
+updated_at: '2026-12-20T16:38:07.150294+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (12 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (13 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -350,3 +352,26 @@ The chapter opens with a slow, sensual build-up of physical intimacy that feels 
 
 **Score: 7.5/10**
 <!-- /CHAPTER:12-mouth-worship -->
+
+<!-- CHAPTER:13-shifting-the-dynamic -->
+### Shifting the Dynamic (`13-shifting-the-dynamic`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:38 UTC
+
+**What hooked me:**  
+The chapter opens with vivid sensory details (warm shadows, Jo Malone scent, the tactile description of the leather harness) that immediately immerse the reader in Tessa’s sanctuary. The introduction of the harness as a symbol of her self-exploration is a strong hook, and the dynamic between Tessa and Ben feels authentic, grounded in mutual trust. The blindfold scene is a compelling tension-builder, leveraging the reader’s curiosity about power dynamics.  
+
+**Where tension dipped or felt artificial:**  
+- The transition from the blindfold scene to the morning aftermath feels abrupt. The abrupt shift from intense intimacy to a serene morning lacks a bridge (e.g., lingering sensations, physical aftermath, or emotional reflection).  
+- Ben’s dialogue occasionally veers into overly earnest or “romantic” phrasing (e.g., “I want you to feel like that all the time. With me.”) that feels slightly dissonant with his earlier grounded, West Midlands cadence.  
+
+**Character & UK voice authenticity:**  
+- **Ben’s West Midlands accent** is well-handled: phrases like “pop round,” “warm West Midlands burr,” and “sheepish smile” feel authentic without caricature. His dialogue retains a casual, earthy rhythm that aligns with the region.  
+- **Tessa’s voice** remains consistent with her established persona: observant, curious, and self-aware. Her internal monologue (e.g., “I’ve always been curious, but I never knew how to express it until now”) feels genuine.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue tweak:** Replace “I had a feeling you might have something up your sleeve” with something more regionally specific, e.g., “I had a feeling you’d be up to your old tricks” (playful nod to West Midlands colloquialisms).  
+2. **Sensory bridge:** Add a moment of physical aftermath in the blindfold scene (e.g., Tessa’s breath quickening, the weight of Ben’s hands, the lingering tightness of the blindfold) to ease into the morning scene.  
+3. **Avoid cliché:** Ben’s line “I want you to feel like that all the time. With me” could be rephrased to something more visceral (e.g., “I want you to feel that again—every time we’re together”).  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:13-shifting-the-dynamic -->
