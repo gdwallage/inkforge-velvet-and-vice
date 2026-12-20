@@ -7,7 +7,7 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.7
+score: 7.8
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
@@ -22,6 +22,7 @@ chapter_scores:
   11-first-touch-warm-up: 7.2
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
+  14-the-core-set-piece-part-i: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -36,13 +37,14 @@ chapters_reviewed:
 - 11-first-touch-warm-up
 - 12-mouth-worship
 - 13-shifting-the-dynamic
-updated_at: '2026-12-20T16:38:07.150294+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
+- 14-the-core-set-piece-part-i
+updated_at: '2026-12-20T16:40:58.724196+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (13 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (14 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -375,3 +377,42 @@ The chapter opens with vivid sensory details (warm shadows, Jo Malone scent, the
 
 **Score: 8.2/10**
 <!-- /CHAPTER:13-shifting-the-dynamic -->
+
+<!-- CHAPTER:14-the-core-set-piece-part-i -->
+### The Core Set-Piece (Part I) (`14-the-core-set-piece-part-i`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:40 UTC
+
+**What hooked you:**  
+The first scene’s sensory immersion (beeswax candles, aged leather, the tactile intimacy of Ben’s touch) and the slow-burn physical tension between Tessa and Ben immediately drew me in. The dialogue in Scene 3 (“Let’s make this count”) feels charged with raw desire, and the physical descriptions (e.g., “the hard length of him press against her stomach”) are vivid and visceral. The emotional stakes in Scene 2 (Tessa’s hesitation about Oliver) add depth, making the reader care about her internal conflict.
+
+---
+
+**Where tension dipped or felt artificial/AI-written:**  
+1. **Dialogue Authenticity (West Midlands UK):** Ben’s lines like “you’re so bloody beautiful” feel slightly over-polished for a West Midlands accent. Regional dialects often use more contractions (“y’r” instead of “you’re”) and informal phrasing. For example, “bloody” is common, but the overall tone could lean into more colloquialisms (e.g., “you’re *proper* beautiful”).  
+2. **Abrupt Scene Transitions:** The shift from the romantic loft scene to the kitchen conversation about Oliver feels jarring. The reader is left hanging mid-romantic tension (the last line cuts off mid-sentence), which risks losing momentum.  
+3. **Clichéd Phrasing:** Lines like “let’s make this count” or “feverish need” lean into overused romance tropes. Grounding the dialogue in more specific, unfiltered language (e.g., “I’m not waiting any longer, Tessa”) could enhance authenticity.  
+
+---
+
+**Character & UK Voice Authenticity:**  
+- **Tessa:** Her voice feels genuine—observant, modern, and introspective. Her hesitation about Oliver (“I don’t know…now I’m not so sure”) mirrors real emotional conflict.  
+- **Ben:** His dialogue is warm but occasionally stiff. A West Midlands accent might use more informal contractions (“’s” instead of “is”) and regional phrases (e.g., “I’m not trying to tell you what to do” could become “I’m not here to tell you what to do, luv”).  
+- **Continuity:** The loft’s description (Chesterfield sofa, beeswax candles) aligns with the West Village loft’s understated sophistication, but the kitchen scene’s abrupt shift lacks a clear emotional or physical transition (e.g., a lingering touch or a pause in the romantic moment to pivot to the conversation).  
+
+---
+
+**Specific Line/Scene Suggestions:**  
+1. **Dialogue Refinement:**  
+   - Replace “you’re so bloody beautiful” with “you’re *proper* beautiful, Tessa” to lean into West Midlands informality.  
+   - In Scene 2, Ben’s line “people like that rarely do” could be softened to “people like *’im* rarely change, luv” for regional authenticity.  
+2. **Scene Flow:**  
+   - Smooth the transition between the loft and kitchen scenes by adding a physical cue (e.g., “Ben’s hands still lingered on her back as he murmured, ‘We need to talk about this, Tessa’—his voice suddenly serious”).  
+   - Avoid ending mid-sentence in Scene 3; instead, close with a lingering touch or a quiet moment (“His lips brushed her temple, a silent promise before he pulled away”).  
+3. **Tension Building:**  
+   - In Scene 3, replace “feverish need” with more visceral language (“his hands trembled as they traced the curve of her spine”).  
+
+---
+
+**Score: 8.2/10**  
+The chapter excels in emotional and physical tension, with strong sensory details and character chemistry. However, refining regional dialect authenticity and smoothing transitions would elevate the reader experience. The abrupt ending and occasional clichés slightly undercut the otherwise immersive prose.
+<!-- /CHAPTER:14-the-core-set-piece-part-i -->
