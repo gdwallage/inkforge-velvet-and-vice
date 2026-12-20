@@ -17,6 +17,7 @@ chapter_scores:
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.2
+  09-negotiation-consent: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -26,13 +27,14 @@ chapters_reviewed:
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
-updated_at: '2026-12-20T16:23:00.099212+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
+- 09-negotiation-consent
+updated_at: '2026-12-20T16:25:48.572501+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (8 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (9 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -246,3 +248,28 @@ Julian’s voice leans heavily into a posh, RP cadence (“patience, darling,”
 **Score: 8.2/10**  
 The chapter excels in physical tension and sensory immersion but misses the West Midlands dialect nuance and slightly falters in the bedroom scene’s emotional depth. With tweaks to dialogue and pacing, it could feel even more authentic and gripping.
 <!-- /CHAPTER:08-behind-locked-doors -->
+
+<!-- CHAPTER:09-negotiation-consent -->
+### Negotiation & Consent (`09-negotiation-consent`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:25 UTC
+
+**What hooked you:**  
+The chapter opens with a strong sensory hook (rain, Louboutins on cobbles) and a clear goal (meeting a client). The professional stakes are well-established, and the shift to romantic tension feels plausible given Tessa’s character as a risk-taker. The rain as a metaphor for emotional vulnerability is clever, and the pacing is brisk enough to maintain momentum.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The transition from professional meeting to romantic proposal feels abrupt. Mr. Thompson’s sudden shift from “business” to “personal” lacks buildup; his character is underdeveloped as a romantic interest, making his proposal feel like a cliché pickup line.  
+- The resolution (Tessa agreeing to go to his suite) is too quick and lacks internal conflict. Her decision feels more like a plot device than a believable choice.  
+- The dialogue between Tessa and Mr. Thompson is overly smooth and lacks the natural hesitations or subtext that make real conversations compelling.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- Tessa’s voice is consistent with a London-based professional, but the West Midlands dialect is not clearly integrated. Mr. Thompson’s speech is polished and RP, which feels out of place if he’s meant to be from the West Midlands.  
+- Subtle regional slang or cadence (e.g., “’ere,” “innit,” or contractions like “’tis”) could ground Mr. Thompson’s dialogue more authentically if he’s from the West Midlands.  
+
+**Specific line/scene suggestions:**  
+1. **Mr. Thompson’s proposal:** Replace the line *“I find myself quite taken with you… outside of work”* with something more layered, e.g., *“I’ve been watching you, Ms. Wren. Not just for your work—your fire, your way of making a room feel like home. I’d like to know what’s behind that.”* This adds mystery and depth.  
+2. **Tessa’s hesitation:** When Mr. Thompson suggests his suite, add a beat of internal conflict. Example: *“Her pulse throbbed in her throat. She should say no. But the way he looked at her—like she was the only thing in the room—made her forget all the reasons she’d come here.”*  
+3. **Dialogue authenticity:** For Mr. Thompson, use contractions and casual phrasing if West Midlands: *“I’ve had a few drinks, luv. Not enough to be reckless, but just enough to know I want you in my bed.”*  
+
+**End with an explicit numeric rating:**  
+**Score: 7.2/10**
+<!-- /CHAPTER:09-negotiation-consent -->
