@@ -7,20 +7,22 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 6.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
+  03-getting-ready-in-marylebone: 4.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
-updated_at: '2026-12-20T10:28:02.166863+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
+- 03-getting-ready-in-marylebone
+updated_at: '2026-12-20T10:28:32.007511+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **6.5 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -73,3 +75,27 @@ The email exchange ("Sunday Night Plans?") is a compelling hook, creating immedi
 **5. Score: 7.5/10**  
 The chapter has strong hooks and tension, but the dialogue needs regional authenticity, and the plot’s vagueness risks feeling underdeveloped. With tighter voice work and clearer stakes, it could elevate the reader’s immersion in Soho’s gritty allure.
 <!-- /CHAPTER:02-soho-desk-first-spark -->
+
+<!-- CHAPTER:03-getting-ready-in-marylebone -->
+### Getting Ready in Marylebone (`03-getting-ready-in-marylebone`)
+*Score:* **4.5/10** · *Updated:* 2026-12-20 10:28 UTC
+
+**What hooked me:**  
+- The vivid, sensory-rich descriptions of Tessa’s Marylebone flat (sunlight through drapes, textures of fabrics, the curated wardrobe) create a strong atmospheric hook, grounding the reader in a specific, luxurious setting. The slow build of anticipation (the "shiver down my spine" as she prepares) feels intimate and immersive, even if the genre is mismatched.  
+
+**Where tension dipped or felt artificial:**  
+- **Genre mismatch:** As a Crime Thriller/Suburban Noir fan, the chapter’s focus on romantic anticipation and eroticism lacks the suspense, moral ambiguity, or external conflict that drives my preferred genre. The tension here is internal (desire, curiosity) rather than external (mystery, danger).  
+- **Dialogue authenticity:** The dialogue between Tessa and Oliver Ashford feels overly polished and lacking the gritty, conversational edge typical of UK West Midlands dialects. Lines like “Areast thou ready?” (a misused archaic phrase) and “A chance to make history” feel contrived, as if written by someone imitating “old money” tropes rather than authentic regional speech.  
+- **Character believability:** Tessa’s internal monologue is overly self-aware and performative (“Tonight is about more than just desire—it’s about claiming my power”), which feels more like a self-help mantra than a natural thought process. Oliver’s dialogue (“A chance to make history”) lacks the layered subtext or hidden motives that would intrigue a noir reader.  
+
+**Character & UK voice authenticity:**  
+- Tessa’s voice is consistent in its first-person introspection, but the UK West Midlands dialect is absent. The chapter’s setting (Marylebone, London) is geographically distinct from the West Midlands, so the dialect expectation is misplaced. However, the dialogue still feels overly stylized rather than grounded in regional vernacular.  
+
+**Specific line/scene suggestions:**  
+- **Dialogue:** Replace Oliver’s line “A chance to make history” with something more ambiguous or layered, e.g., “You’re the only one who could make this work. Or ruin it.” This adds noir-esque moral ambiguity.  
+- **Setting:** Lean into the suburban noir vibe by contrasting Tessa’s opulent flat with the grittier reality of Marylebone’s streets. For example: “The flat’s velvet chaise was a lie—the real Marylebone was outside, where the moped’s hum hid the growl of a junkie’s needle.”  
+- **Tension:** Introduce a subtle threat or mystery in the scene. Perhaps Tessa notices a suspicious figure following her as she exits the flat, or Oliver’s proposal hints at a dangerous client (e.g., “This client doesn’t just require discretion—they require silence”).  
+
+**Score: 4.5/10**  
+The chapter is visually rich and immersive, but its romantic eroticism and lack of external conflict fail to engage a Crime Thriller/Suburban Noir reader. The dialogue and character motivations feel artificial, and the genre mismatch makes the tension feel misplaced.
+<!-- /CHAPTER:03-getting-ready-in-marylebone -->
