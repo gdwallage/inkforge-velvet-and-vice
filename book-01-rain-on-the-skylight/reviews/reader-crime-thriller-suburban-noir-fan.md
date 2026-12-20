@@ -19,6 +19,7 @@ chapter_scores:
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
   10-undressing-slowly: 3.5
+  11-first-touch-warm-up: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -30,13 +31,14 @@ chapters_reviewed:
 - 08-behind-locked-doors
 - 09-negotiation-consent
 - 10-undressing-slowly
-updated_at: '2026-12-20T10:32:28.382020+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
+- 11-first-touch-warm-up
+updated_at: '2026-12-20T10:33:02.777649+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **6.9 / 10** (10 chapter(s) reviewed)
+**Overall Book Score:** **6.9 / 10** (11 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -309,3 +311,33 @@ The sensual, slow-burn atmosphere and vivid descriptions of Tessa’s undressing
 **Score: 3.5/10**  
 The chapter excels as a romance but fails to meet the expectations of a crime thriller/noir reader. The lack of tension, moral ambiguity, and authentic regional voice makes it feel misplaced in the genre.
 <!-- /CHAPTER:10-undressing-slowly -->
+
+<!-- CHAPTER:11-first-touch-warm-up -->
+### First Touch & Warm-Up (`11-first-touch-warm-up`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 10:33 UTC
+
+**1. What hooked you:**  
+The slow-burn physical intimacy and emotional vulnerability in Scene 1 are compelling. The visceral descriptions of Tessa’s exploration (“the faint scent of soap and something uniquely him”) and the mutual tension (“he was already hard, his erection pressing against her palm”) create a palpable sense of desire. The emotional payoff in the final lines (“I’ve never been more sure of anything in my life”) adds depth beyond mere physicality, hinting at a connection that feels earned.  
+
+**2. Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2’s oral sex passage** risks feeling formulaic. Phrases like “silky soft skin stretched taut over steel” and “final, desperate cry” lean into overused erotic tropes. The dialogue (“Tell me what you want”) feels staged rather than spontaneous, lacking the raw, unscripted energy of real intimacy.  
+- **Scene 3’s physical descriptions** occasionally veer into clinical detail (“mapping out every inch, her fingers lingering on the slight indentation”) that feels detached from the emotional stakes. The male lead’s passivity (“he remained silent, watching her with an intensity”) makes him feel like a receptacle for Tessa’s desires rather than a fully realized character.  
+
+**3. Character & UK voice authenticity (West Midlands focus):**  
+- **Tessa’s voice** is consistent: modern, observant, and warm, with London-centric idioms (“ragged gasps,” “scooped her up into his arms”). However, the **male lead’s dialogue** lacks regional flavor. A West Midlands character might use phrases like “bollocks” or “cheeky” in moments of vulnerability, but his lines are generic (“You,” he said simply).  
+- **Body language** could be more grounded. For example, a West Midlands man might express tension with more physicality (e.g., fidgeting with a shirt button) rather than passive stillness.  
+
+**4. Specific line/scene suggestions:**  
+- **Scene 1:** Replace “I want to touch you” with a more West Midlands-inflected line like, “I’ve been thinkin’ ‘bout this since I saw you at the pub.” This adds regional authenticity and backstory.  
+- **Scene 2:** Trim the overly detailed oral sex passage. Replace “tongue swirling around his head” with a more visceral, less clichéd image: “her breath hot against his skin, her fingers tracing the ridges of his spine.”  
+- **Scene 3:** Give the male lead a moment of active participation. For example, when Tessa laces their hands, he could say, “You’re makin’ me feel like I’m dancin’ on a tightrope,” adding depth and regional cadence.  
+
+**5. End with an explicit numeric rating:**  
+**Score: 7.5/10**  
+
+---  
+**Additional Notes:**  
+- The chapter’s emotional core is strong, but the male lead’s passivity and lack of regional dialect weaken the authenticity.  
+- The pacing is effective in Scene 1 but falters in later scenes with over-description.  
+- Consider weaving West Midlands idioms into the male lead’s dialogue to ground the setting and deepen his character.
+<!-- /CHAPTER:11-first-touch-warm-up -->
