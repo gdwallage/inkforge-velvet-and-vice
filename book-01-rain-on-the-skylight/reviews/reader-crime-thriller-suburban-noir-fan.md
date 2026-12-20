@@ -7,22 +7,24 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 6.5
+score: 6.7
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 4.5
+  04-across-town: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
-updated_at: '2026-12-20T10:28:32.007511+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+- 04-across-town
+updated_at: '2026-12-20T10:29:09.635245+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **6.5 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **6.7 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -99,3 +101,27 @@ The chapter has strong hooks and tension, but the dialogue needs regional authen
 **Score: 4.5/10**  
 The chapter is visually rich and immersive, but its romantic eroticism and lack of external conflict fail to engage a Crime Thriller/Suburban Noir reader. The dialogue and character motivations feel artificial, and the genre mismatch makes the tension feel misplaced.
 <!-- /CHAPTER:03-getting-ready-in-marylebone -->
+
+<!-- CHAPTER:04-across-town -->
+### Across Town (`04-across-town`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 10:29 UTC
+
+**What hooked me:**  
+The opening train journey and Tessa’s introspective thoughts about Oliver create a warm, anticipatory mood. The sensory details (cityscape, train rhythm, fried food smells) ground the scene in a relatable West London setting. The first encounter with Oliver feels emotionally authentic, with subtle physical cues (hand-holding, thumb tracing) that build intimacy without over-explaining.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags** in the wine bar scene: The dialogue between Tessa and Oliver is emotionally rich, but the transition to the restaurant scene (with an unnamed date) feels abrupt and unexplained. The second date lacks the same emotional stakes or specificity, making it feel like a disjointed subplot.  
+- **Dialogue authenticity** in the restaurant scene is flat. The date’s lines (“You look stunning,” “I’ve been looking forward to this all week”) are generic and lack the West Midlands dialect flavor promised. The emotional connection between Tessa and the date feels unearned.  
+- **Continuity friction** between scenes: The chapter jumps between two separate encounters (Oliver and the unnamed date) without clear context, leaving the reader confused about which relationship is central.  
+
+**Character & UK voice authenticity:**  
+- Tessa’s voice is consistent and relatable, with West London cadence in her thoughts (“fashionably late is still late”).  
+- Oliver’s dialogue (“Evening,” “You’re right on time”) subtly hints at a West Midlands accent, but the unnamed date’s voice lacks regional specificity. The date’s lines feel too polished for a West Midlands context, which could be a missed opportunity.  
+
+**Specific line/scene suggestions:**  
+1. **Clarify the restaurant scene’s purpose:** If this is a separate story (e.g., a standalone date with the unnamed date), explicitly name the character or provide context for why this encounter matters. If it’s part of Oliver’s storyline, tie it to the wine bar scene (e.g., “As we left the wine bar, Oliver mentioned a surprise…”) to avoid confusion.  
+2. **Deepen the restaurant date’s dialogue:** Add West Midlands-specific phrasing (e.g., “Aye, you look smashing,” “I’ve been chuffed to bits waitin’ for you”) and give the date a distinct personality or background (e.g., a local musician, a friend of a friend).  
+3. **Tighten transitions:** Use time markers (e.g., “Later that evening,” “By the time we reached the restaurant”) to clarify the timeline and avoid jarring shifts between scenes.  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:04-across-town -->
