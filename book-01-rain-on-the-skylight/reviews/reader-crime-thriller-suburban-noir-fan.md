@@ -15,6 +15,7 @@ chapter_scores:
   04-across-town: 7.2
   05-arrival-first-look: 8.2
   06-drinks-double-meanings: 7.8
+  07-leaving-the-crowd: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-across-town
 - 05-arrival-first-look
 - 06-drinks-double-meanings
-updated_at: '2026-12-20T10:30:16.125624+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
+- 07-leaving-the-crowd
+updated_at: '2026-12-20T10:30:51.567431+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.1 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.1 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -193,3 +195,32 @@ The chapter opens with a strong hook: a tense, flirtatious exchange in a Soho ba
 
 **Score: 7.8/10**
 <!-- /CHAPTER:06-drinks-double-meanings -->
+
+<!-- CHAPTER:07-leaving-the-crowd -->
+### Leaving the Crowd (`07-leaving-the-crowd`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 10:30 UTC
+
+**What Hooked Me:**  
+The opening scene’s slow-burn tension between Tessa and Julian is compelling. The private room setup with its velvet bed and dim lighting creates an immediate sense of intimacy and control. Julian’s firm yet gentle commands (“Remember our rules”) and Tessa’s anticipation of his pacing align well with the series’ high-protocol kink themes. The physical descriptions (e.g., “cool air in the room making goosebumps rise”) are vivid and immersive, grounding the reader in the scene’s sensory details.
+
+**Where Tension Dipped or Felt Artificial:**  
+- **Scene 2 Transition:** The abrupt shift from the club’s private room to the alley and car feels jarring. The first scene ends with Julian commanding Tessa to undress him, but Scene 2 begins with them already outside the club, creating a disjointed timeline. This breaks immersion and dilutes the sexual tension built in the first scene.  
+- **Dialogue Repetition:** Julian’s repeated line “Remember our rules” lacks nuance. It feels like a placeholder for a more complex dynamic, especially given their established power exchange.  
+- **Pacing Lag:** The first scene’s extended physical description (e.g., detailed movements of Tessa’s dress, Julian’s touch) slows the momentum. The second scene’s dialogue (“Drink,” “If you’ll have me”) is overly formal and lacks the West Midlands’ colloquial cadence, making interactions feel stilted.
+
+**Character & UK Voice Authenticity (West Midlands Focus):**  
+- **Julian’s Voice:** His dialogue is overly RP (“softly,” “firmly”) and lacks the West Midlands’ tendency for clipped, pragmatic speech. A line like “Come with me” could be more authentic as “Aye, come on” or “Let’s go, then.”  
+- **Tessa’s Internal Voice:** Her internal monologue is absent, which weakens the reader’s connection to her emotional state. Adding her thoughts (e.g., “His rules—always his rules”) would deepen her believability.  
+- **Setting Details:** The alley and car scene lacks West Midlands-specific sensory cues (e.g., the smell of fried onions, the sound of a nearby pub). This makes the setting feel generic rather than rooted in the region.
+
+**Specific Line/Scene Suggestions:**  
+1. **Merge Scenes:** Integrate the alley and car into the private room’s climax. For example, Julian could command Tessa to leave the club, avoiding the abrupt transition.  
+2. **Dialogue Authenticity:** Replace Julian’s formal lines with West Midlands phrasing:  
+   - “Remember our rules” → “Aye, don’t forget what we’ve got.”  
+   - “If you’ll have me” → “You’ll take me, won’t you?”  
+3. **Tension Boost:** In Scene 2, add a moment of resistance from Tessa (e.g., “You’re sure about this?”) to heighten the power dynamic.  
+4. **Sensory Detail:** Describe the alley’s atmosphere more vividly (e.g., “The rain smelled like petrol and damp brick”) to anchor the West Midlands setting.  
+
+**Score: 7.2/10**  
+The chapter has strong foundational elements but suffers from disjointed pacing, underdeveloped dialogue, and missed opportunities to ground the West Midlands setting. Tightening the scene transitions and infusing regional authenticity would elevate the tension and immersion.
+<!-- /CHAPTER:07-leaving-the-crowd -->
