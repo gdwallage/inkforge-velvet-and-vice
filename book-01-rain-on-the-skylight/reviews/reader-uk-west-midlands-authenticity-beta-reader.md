@@ -7,7 +7,7 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 7.6
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -16,6 +16,7 @@ chapter_scores:
   05-arrival-first-look: 8.2
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.5
+  08-behind-locked-doors: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -24,13 +25,14 @@ chapters_reviewed:
 - 05-arrival-first-look
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
-updated_at: '2026-12-20T16:21:14.724821+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
+- 08-behind-locked-doors
+updated_at: '2026-12-20T16:24:07.210282+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -205,3 +207,28 @@ The opening scene is visually immersive, with vivid descriptions of the club’s
 
 **Score: 7.5/10**
 <!-- /CHAPTER:07-leaving-the-crowd -->
+
+<!-- CHAPTER:08-behind-locked-doors -->
+### Behind Locked Doors (`08-behind-locked-doors`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:24 UTC
+
+**What hooked you:**  
+The immediate physical intimacy and the charged dialogue ("God, you're beautiful," "Patience, darling") create a strong hook. The descriptions of Julian’s touch and Tessa’s reactions are vivid and sensual, drawing the reader into the scene quickly. The pacing is tight and immersive, with a clear focus on building tension through physicality and dialogue.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The line *"her mind still buzzed with the noise of the bar"* briefly disrupts the intensity of the moment, feeling slightly forced as a transition from external to internal focus.  
+- The repetition of "Patience, darling" feels formulaic and risks falling into clichéd dialogue patterns.  
+- The condom moment ("I don't have a condom") is handled too smoothly, lacking the subtle hesitation or negotiation that might make the scene feel more authentic.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent with modern London English, using phrases like "I'm clean, and I trust you" that feel natural.  
+- **Julian’s dialogue** leans too heavily on polished, RP baritone phrasing ("You're even more exquisite than I imagined") that feels less West Midlands and more posh. A more grounded, slightly rougher cadence (e.g., "You’re *bloody* stunning") might better align with a West Midlands authenticity.  
+- The dynamic between Tessa and Julian is believable as a confident, dominant/submissive pairing, but their dialogue could use more regional flavor to avoid sounding overly stylized.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue tweak:** Replace "Patience, darling" with a more visceral, West Midlands-inflected line like *"Hold on, love—this’ll take its time."*  
+2. **Condom scene:** Add a moment of tension, e.g., Julian’s hesitation ("I should’ve brought one...") before Tessa reassures him, making the resolution feel earned.  
+3. **Transition to bedroom:** Smooth the shift from the chaise to the bedroom with a sensory detail (e.g., *"The room smelled of cedar and old money, the air thick with the promise of what came next."*) to maintain momentum.  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:08-behind-locked-doors -->
