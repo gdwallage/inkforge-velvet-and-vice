@@ -7,22 +7,24 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.4
+score: 7.3
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 7.2
+  04-across-town: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
-updated_at: '2026-12-20T16:09:26.743557+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+- 04-across-town
+updated_at: '2026-12-20T16:12:31.761668+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.3 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -98,3 +100,30 @@ The vivid sensory details of Marylebone (e.g., "honeyed ribbons of light," "orga
 
 **Score: 7.2/10**
 <!-- /CHAPTER:03-getting-ready-in-marylebone -->
+
+<!-- CHAPTER:04-across-town -->
+### Across Town (`04-across-town`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:12 UTC
+
+**What hooked you:**  
+The opening scene on the train is compelling, with vivid sensory details (the "familiar rhythm of the wheels on the track," the "thick smell of fried food") that ground the reader in Tessa’s world. The emotional resonance of the breakfast-with-Oliver flashback—highlighting intimacy through mundane gestures like hand-holding—creates a strong emotional hook. The first-person voice feels warm and immediate, and the anticipation for the date is palpable.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Plot/continuity friction:** The chapter abruptly shifts between two distinct scenes: one with Oliver at a wine bar, and another with a different date at a restaurant. This creates confusion—does this chapter follow Tessa’s date with Oliver, or a separate encounter? The lack of clear transition or explanation between the two scenes breaks immersion.  
+- **Dialogue artificiality:** The restaurant date’s dialogue feels overly smooth and generic (e.g., "I’ve been looking forward to this all week"). The West Midlands accent is only hinted at in Oliver’s lines, but the second date’s dialogue lacks regional authenticity, sounding more like a generic "rom-com" script.  
+- **Tension dip:** The wine bar scene with Oliver builds intimacy through subtle physical cues (Oliver’s hand on Tessa’s, the "warm smile"), but the restaurant scene lacks similar tension. The second date’s dialogue is overly polite and lacks the rawness or emotional stakes of the first encounter.  
+
+**Character & UK voice authenticity:**  
+- **Oliver’s West Midlands voice:** His lines ("Evening," "you're right on time") have a subtle regional cadence that feels authentic, though it could be more pronounced (e.g., "fashionably late is still late" might become "fashionably late’s still late" for a stronger West Midlands flavor).  
+- **Tessa’s voice:** Consistent, observant, and grounded in modern London English. Her internal monologue ("I can’t help but feel a twinge of apprehension") feels genuine.  
+- **Second date’s voice:** Lacks regional specificity. A West Midlands character might use phrases like "mate," "you’re a right looker," or "what’s the plan?" to mirror local speech patterns.  
+
+**Specific line/scene suggestions:**  
+1. **Clarify the narrative structure:** If the chapter is meant to follow two separate dates, add a clear transition (e.g., "A week later" or "That wasn’t the only date I had"). If it’s a single date, merge the scenes to avoid confusion.  
+2. **Enhance regional authenticity in the restaurant scene:** Adjust the second date’s dialogue to reflect West Midlands speech. For example:  
+   - Original: *"You look stunning," he says, his voice low and intimate as he leans in to kiss me on the cheek.*  
+   - Suggestion: *"You look stunning," he says, his voice rough with a West Midlands lilt as he leans in to kiss me on the cheek. "You’re a right looker, Tessa."*  
+3. **Deepen tension in the restaurant scene:** Add physical or emotional stakes (e.g., Tessa’s nerves about the date, a lingering glance from a passerby, or a miscommunication that creates anticipation).  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:04-across-town -->
