@@ -7,26 +7,28 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.0
+score: 7.1
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 4.5
   04-across-town: 7.2
   05-arrival-first-look: 8.2
+  06-drinks-double-meanings: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
 - 05-arrival-first-look
-updated_at: '2026-12-20T10:29:40.638066+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
+- 06-drinks-double-meanings
+updated_at: '2026-12-20T10:30:16.125624+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.0 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.1 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -158,3 +160,36 @@ The chapter opens with a strong, atmospheric hook—Tessa’s first encounter wi
 
 **Score: 8.2/10**
 <!-- /CHAPTER:05-arrival-first-look -->
+
+<!-- CHAPTER:06-drinks-double-meanings -->
+### Drinks & Double Meanings (`06-drinks-double-meanings`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 10:30 UTC
+
+**What hooked you:**  
+The chapter opens with a strong hook: a tense, flirtatious exchange in a Soho bar that immediately establishes chemistry between Tessa and Julian. The dialogue feels natural and charged, with subtle power dynamics (Tessa setting boundaries, Julian respecting them). The West Midlands accent is hinted at through Julian’s rounded vowels and phrasing (“interesting how?”), which adds regional texture. The pacing is deliberate, building tension through their back-and-forth, and the reader is drawn into their mutual curiosity.
+
+---
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Repetition of dialogue beats:** The conversation about “what kind of man do you go home with” is repeated verbatim in two sections, which feels like a structural flaw. This undermines the momentum and risks making the prose feel formulaic.  
+- **Overly smooth dialogue:** Some lines (e.g., Julian’s “I think we both know exactly what we want”) are too direct and lack the subtle hesitations or awkwardness that make real conversations feel authentic.  
+- **Predictable progression:** The transition from the bar to Julian’s place feels slightly telegraphed, with Tessa’s “rules” and Julian’s compliance resolving too neatly, lacking the friction that could heighten tension.
+
+---
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent with her established character (observant, witty, self-aware). Her dialogue feels grounded in modern London English, with natural contractions and idioms (“I’m not the kind of woman who just goes home with any man”).  
+- **Julian’s West Midlands accent:** The rounded vowels and phrasing (e.g., “interesting how?”) are a good start, but his speech occasionally veers into overly polished or RP-like cadences (e.g., “I work in finance down in Canary Wharf”). A West Midlands accent might use more contractions (“I’m from Brum” instead of “Birmingham”) and colloquialisms (“proper interesting” or “right proper”).  
+
+---
+
+**Specific line/scene suggestions:**  
+1. **Avoid repetition:** Cut the duplicate “what kind of man do you go home with” exchange to maintain pacing.  
+2. **Add regional flavor to Julian’s dialogue:** Replace “I work in finance down in Canary Wharf” with something like “I’m in the City, but I escape to Soho whenever I can—it’s proper interesting here.”  
+3. **Introduce subtle friction:** When Julian says, “I think we both know exactly what we want,” add a pause or a self-deprecating quip (“Though I might be reading too much into it”) to humanize him.  
+4. **Enhance tension:** When Tessa warns Julian about her rules, let him hesitate or challenge her slightly (“Rules, huh? I like a woman with principles—but what if I’m not the one you’re looking for?”) to create a mini-conflict before resolution.  
+
+---
+
+**Score: 7.8/10**
+<!-- /CHAPTER:06-drinks-double-meanings -->
