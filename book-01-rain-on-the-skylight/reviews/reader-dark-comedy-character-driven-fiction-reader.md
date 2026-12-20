@@ -7,7 +7,7 @@ persona: Dark Comedy & Character-Driven Fiction Reader
 title: Dark Comedy & Character-Driven Fiction Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.3
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.8
@@ -16,6 +16,7 @@ chapter_scores:
   05-arrival-first-look: 7.2
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.5
+  08-behind-locked-doors: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -24,13 +25,14 @@ chapters_reviewed:
 - 05-arrival-first-look
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
-updated_at: '2026-12-20T16:20:02.319667+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
+- 08-behind-locked-doors
+updated_at: '2026-12-20T16:23:00.099212+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.3 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -222,3 +224,25 @@ The chapter opens with a strong, charged dynamic between Tessa and Julian in the
 
 **Score: 7.5/10**
 <!-- /CHAPTER:07-leaving-the-crowd -->
+
+<!-- CHAPTER:08-behind-locked-doors -->
+### Behind Locked Doors (`08-behind-locked-doors`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:23 UTC
+
+**What hooked you:**  
+The opening scene is a masterclass in immediate tension. The locked door and Julian’s possessive, urgent physicality (e.g., “pulling her flush against him,” “tasting of single malt and something deeper, darker”) create a visceral, cinematic hook. The pacing is tight, with sensory details (“Italian wool at their feet,” “heat of his skin even through the fabric”) that immerse the reader in the moment. The dialogue between Julian and Tessa is charged with power dynamics, and Tessa’s internal monologue (“my mind still buzzed with the noise of the bar”) adds psychological depth.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+The second half of the chapter (bedroom scene) slightly loses steam. The transition from the chaise to the bed feels abrupt, and the physical descriptions become repetitive (e.g., “his hands roamed over her body as they kissed” appears twice). The dialogue between Julian and Tessa in the bedroom (“I could get used to this”) feels overly sentimental and less urgent than the earlier scenes. The condom line (“I don’t have a condom”) is effective but underdeveloped—it could explore Tessa’s internal conflict or Julian’s vulnerability, which would deepen the stakes.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+Julian’s voice leans heavily into a posh, RP cadence (“patience, darling,” “you’re even more exquisite than I imagined”), which feels out of place for a West Midlands accent. Tessa’s dialogue is more grounded, but her internal monologue (“my heart pounding in my chest like I’d run up five flights of stairs at the British Library”) uses London-centric references (British Library) that might not resonate with West Midlands readers. The regional dialect is absent; even Tessa’s “I’m clean, and I trust you” feels overly formal, lacking the colloquial warmth of a West Midlands speaker.  
+
+**Specific line/scene suggestions:**  
+- **Dialogue:** Replace Julian’s “patience, darling” with a more West Midlands-inflected phrase, e.g., “hold on, love” or “wait a mo’.” Tessa’s “I’m clean, and I trust you” could be softened to “I’m clean, and I trust you, really I do” to add regional cadence.  
+- **Pacing:** Trim the bedroom scene’s repetitive physical descriptions (e.g., “his hands roamed over her body” → “his hands found her again”). Add a moment of hesitation or emotional vulnerability when Julian admits he doesn’t have a condom—e.g., Tessa noticing his jaw tighten or his voice crack slightly.  
+- **Continuity:** Clarify the transition from the chaise to the bed. Maybe Julian pauses to adjust the lighting or Tessa’s breath catches as she notices the bed’s texture, creating a smoother flow.  
+
+**Score: 8.2/10**  
+The chapter excels in physical tension and sensory immersion but misses the West Midlands dialect nuance and slightly falters in the bedroom scene’s emotional depth. With tweaks to dialogue and pacing, it could feel even more authentic and gripping.
+<!-- /CHAPTER:08-behind-locked-doors -->
