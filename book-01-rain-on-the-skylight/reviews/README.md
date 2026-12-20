@@ -1,6 +1,6 @@
 # Reviews & Editorial Scorecard — Rain on the Skylight
 
-- **Average Reader Score:** **7.3 / 10**
+- **Average Reader Score:** **7.4 / 10**
 - **Total Open Editor Actions:** **0**
 
 ## Reader Reviews & Scores
@@ -8,7 +8,7 @@
 | :--- | :--- | :---: | :---: |
 | [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 20 | **7.2/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 1 | **7.5/10** |
-| [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | pending | 0 | _Pending_ |
+| [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 1 | **7.5/10** |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | pending | 0 | _Pending_ |
 | [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | pending | 0 | _Pending_ |
 
