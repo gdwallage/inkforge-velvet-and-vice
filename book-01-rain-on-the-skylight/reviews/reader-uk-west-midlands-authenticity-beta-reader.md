@@ -7,20 +7,22 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
+  03-getting-ready-in-marylebone: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
-updated_at: '2026-12-20T16:06:28.601931+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
+- 03-getting-ready-in-marylebone
+updated_at: '2026-12-20T16:09:26.743557+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -70,3 +72,29 @@ The chapter opens with a strong, immersive sense of place—Soho’s office envi
 
 **Score: 7.5/10**
 <!-- /CHAPTER:02-soho-desk-first-spark -->
+
+<!-- CHAPTER:03-getting-ready-in-marylebone -->
+### Getting Ready in Marylebone (`03-getting-ready-in-marylebone`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:09 UTC
+
+**1. What hooked you**  
+The vivid sensory details of Marylebone (e.g., "honeyed ribbons of light," "organized chaos of my professional life") create a rich, immersive atmosphere. The anticipation of the night ("Tonight is about more than just desire") and the symbolic talisman (gold pendant) add emotional weight. The closing lines ("he's everything I need, everything I crave") effectively build romantic tension.  
+
+**2. Where tension dipped or felt artificial/AI-written**  
+- **Pacing**: The first scene lingers too long on Tessa’s preparation (wardrobe descriptions, makeup routine) without progressing toward the central conflict. This risks losing momentum.  
+- **Dialogue**: The exchange with Oliver ("A chance to make history... groundbreaking") feels overly polished and corporate, lacking the West Midlands’ casual, colloquial edge. Phrases like "glowy today" and "just another day in paradise" sound more East London than West Midlands.  
+- **AI Clichés**: Overused phrases like "shiver down my spine" and "air is sucked out of my lungs" (in the closing lines) feel formulaic and detract from authenticity.  
+
+**3. Character & UK voice authenticity**  
+- **Tessa’s Voice**: Her introspective, self-aware narration ("Tonight is about more than just desire") aligns with a West Midlands-educated professional, but her dialogue with Emma ("glowy today") and Oliver is too formal. The West Midlands dialect often uses contractions and informal phrasing (e.g., "I’ve got a proposition for you" instead of "A chance to make history").  
+- **Oliver’s Voice**: His dialogue lacks regional flavor. A West Midlands character might say, "I’ve got a job for you, Tessa—something unconventional," with a more direct, no-nonsense tone.  
+
+**4. Specific line/scene suggestions**  
+- **Scene 1**: Trim the wardrobe/makeup ritual to focus on Tessa’s internal monologue about anticipation. Replace "a shiver down my spine" with visceral, grounded imagery (e.g., "my pulse throbbed in my ears").  
+- **Scene 2**: Revise Oliver’s dialogue to mirror West Midlands cadence:  
+  *Original*: "A chance to make history, Tessa. To shake up the status quo..."  
+  *Suggested*: "I’ve got a job for you, Tessa. Something unconventional—requires discretion."  
+- **Transition**: Smooth the jump from Marylebone to Soho by adding a brief, visceral detail (e.g., "The tube ride from Marylebone to Tottenham Court Road was a blur of anticipation, my fingers twitching with the need to see him").  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:03-getting-ready-in-marylebone -->
