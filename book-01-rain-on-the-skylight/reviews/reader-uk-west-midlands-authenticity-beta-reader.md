@@ -18,6 +18,7 @@ chapter_scores:
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
+  10-undressing-slowly: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -28,13 +29,14 @@ chapters_reviewed:
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
 - 09-negotiation-consent
-updated_at: '2026-12-20T16:27:00.927025+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
+- 10-undressing-slowly
+updated_at: '2026-12-20T16:30:02.695296+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (9 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (10 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -259,3 +261,34 @@ The immediate physical intimacy and the charged dialogue ("God, you're beautiful
 
 **Score: 7.2/10**
 <!-- /CHAPTER:09-negotiation-consent -->
+
+<!-- CHAPTER:10-undressing-slowly -->
+### Undressing Slowly (`10-undressing-slowly`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:30 UTC
+
+**What hooked you:**  
+The vivid, slow-motion undressing scenes are a strong hook, with rich sensory details that immerse the reader in Tessa’s deliberate, sensual exploration. The imagery of her movements (e.g., “silk camisole followed, a whisper of fabric...”) and the atmospheric setting (rain on the skylight, reclaimed oak floorboards) create a lush, intimate mood that aligns well with the series’ tone. The metaphor of the “treasure map hidden beneath her floorboards” is a clever, emotionally resonant callback to the series’ core theme of self-discovery through desire.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags in the middle of Scene 1** when descriptions of Tessa’s undressing become repetitive (e.g., “dark hair that begged to be tousled,” “thighs that hinted at power”). The overuse of adjectives risks feeling like a checklist of physical traits rather than a natural, flowing narrative.  
+- **Dialogue in Scene 2 feels stilted** (“You’re not going to touch me, are you?” / “Not yet.”) and lacks the West Midlands cadence. The exchange reads as generic, with no regional flavor or colloquialism to ground it in the UK.  
+- **The “Birmingham bonfire night” metaphor** is jarring and out of place—it feels forced and disconnected from the scene’s intimate, slow-burn atmosphere.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice is consistent** with her established persona: confident, observant, and self-aware. Her internal monologue (“a promise of Sunday mornings spent tangled in silk sheets”) reflects her pragmatic yet romantic nature.  
+- **The male lead’s dialogue lacks regional authenticity.** His lines (“Not yet.”) are flat and could be rephrased to reflect a West Midlands accent (e.g., “Not just yet, love,” or “Ain’t touchin’ you yet, luv”).  
+- **The setting** (Marylebone flat, “reclaimed oak floorboards”) aligns with the series’ UK-centric worldbuilding, but the dialogue needs more regional texture to avoid feeling like a generic romance.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace the exchange in Scene 2 with something like:  
+   - *Tessa:* “Ain’t you gonna touch me, then?” (slightly arching a brow, her fingers still tracing his waistband)  
+   - *Him:* “Not just yet, love. Let’s see how long you can keep me waitin’.”  
+   (This adds a West Midlands lilt and sharpens the dynamic.)  
+
+2. **Trim repetitive descriptions** in Scene 1. For example, consolidate the physical descriptions of the man into one or two vivid sentences (“He was a study in contrasts—tailored charcoal Joseph over a body built for late nights at the gym, not football on the telly”) instead of listing each feature.  
+
+3. **Replace the “Birmingham bonfire night” metaphor** with something more organic, like:  
+   - “The heat between them was slow-burning, like a fire lit in a Marylebone hearth—steady, deliberate, impossible to ignore.”  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:10-undressing-slowly -->
