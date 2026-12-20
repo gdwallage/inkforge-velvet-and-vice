@@ -7,22 +7,24 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.4
+score: 7.3
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 7.2
+  04-across-town: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
-updated_at: '2026-12-20T16:10:07.962048+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+- 04-across-town
+updated_at: '2026-12-20T16:13:06.624928+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.3 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -109,3 +111,28 @@ The rich sensory details of Tessa’s Marylebone flat—sunlight on velvet, the 
 
 **Score: 7.2/10**
 <!-- /CHAPTER:03-getting-ready-in-marylebone -->
+
+<!-- CHAPTER:04-across-town -->
+### Across Town (`04-across-town`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:13 UTC
+
+**What hooked me:**  
+The opening scene on the train is visually vivid and emotionally grounded. The sensory details (the "familiar rhythm of the wheels," the "thick smell of fried food") create an immediate sense of place. The reflection on Oliver’s hand on hers during breakfast introduces a tender, relatable emotional core, making the reader curious about their relationship dynamics. The transition from mundane routine to anticipation for a rendezvous sets up a subtle romantic arc.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags in the middle:** The second half of the chapter (the restaurant scene) feels repetitive and overly sentimental. The dialogue between Tessa and her date lacks urgency or conflict, reducing the emotional stakes. The "twinge of apprehension" about not meeting expectations feels contrived rather than earned.  
+- **Dialogue authenticity:** The West Midlands accent is mentioned but not consistently reflected in speech patterns. Phrases like "fashionably late is still late" and "I had a wonderful time" sound overly polished, missing the colloquial cadence expected of the region.  
+- **Tension flatlines:** The cab ride and final kiss are sweet but uneventful. The absence of conflict or unresolved tension (e.g., a hint of miscommunication, a power imbalance, or a hidden motive) makes the scene feel like a generic "romantic interlude" rather than a pivotal moment.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her internal monologue is warm and observant, aligning with the "modern London English" mandate. However, her reflection on Oliver’s "confident exterior" feels slightly idealized, lacking the self-awareness or complexity that would make her more relatable.  
+- **Oliver’s voice:** His dialogue is smooth but lacks regional texture. A West Midlands accent could be subtly hinted at through contractions (e.g., "’e’s" instead of "he’s") or idioms (e.g., "proper" instead of "perfect"). His assertiveness in ordering wine without consulting Tessa feels slightly out of character for a man described as "dreaming of traveling the world together."  
+
+**Specific line/scene suggestions:**  
+1. **Train scene:** Trim the first paragraph to focus on the tactile detail of Oliver’s hand (e.g., "His hand lingered on mine, warm and steady, as if anchoring me to the present"). This sharpens the emotional hook.  
+2. **Restaurant dialogue:** Replace the generic "I’ve been looking forward to this all week" with a line that hints at vulnerability, e.g., "I’ve been dreading this, actually. Fear of disappointing you, or worse—realizing I’m not enough."  
+3. **West Midlands accent:** Add a regional flavor to Oliver’s lines. For example, when he says, "Evening," rephrase to "Evenin’," and later, "I’ve been lookin’ forward to this all week."  
+4. **Ending:** Replace the cab ride’s "contentment" with a moment of ambiguity, e.g., "As he stepped away, I caught the flicker of a name on his phone screen—*Oliver & Co.*—and wondered if this was just another chapter in his story, not mine."  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:04-across-town -->
