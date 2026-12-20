@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.1
+score: 7.0
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -22,6 +22,7 @@ chapter_scores:
   11-first-touch-warm-up: 7.5
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
+  14-the-core-set-piece-part-i: 6.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -36,13 +37,14 @@ chapters_reviewed:
 - 11-first-touch-warm-up
 - 12-mouth-worship
 - 13-shifting-the-dynamic
-updated_at: '2026-12-20T10:34:10.981536+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
+- 14-the-core-set-piece-part-i
+updated_at: '2026-12-20T10:34:45.688215+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.1 / 10** (13 chapter(s) reviewed)
+**Overall Book Score:** **7.0 / 10** (14 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -406,3 +408,27 @@ The chapter opens with vivid sensory details (warm shadows, Jo Malone scent, the
 
 **Score: 8.2/10**
 <!-- /CHAPTER:13-shifting-the-dynamic -->
+
+<!-- CHAPTER:14-the-core-set-piece-part-i -->
+### The Core Set-Piece (Part I) (`14-the-core-set-piece-part-i`)
+*Score:* **6.5/10** · *Updated:* 2026-12-20 10:34 UTC
+
+**What hooked you:**  
+The initial scene’s sensory details (beeswax candles, aged leather, vintage brass lamp) and the charged physicality between Tessa and Ben immediately grounded the reader in a specific, intimate atmosphere. The slow-burn tension in their interactions—Ben’s reverent touch, Tessa’s vulnerability—felt emotionally resonant, even if the stakes were low. The dialogue in Scene 3 (“Oliver has been calling me”) introduced a potential conflict that hinted at deeper layers (past trauma, relationship ambiguity), which could be leveraged for future intrigue.  
+
+**Where tension dipped or felt artificial:**  
+- **Scene 1:** The prose feels overly verbose in describing the loft and their physical connection. The “electric” sensations and “coiling tension” are clichéd and lack visceral specificity (e.g., “trails of fire” is vague; better to name a particular nerve or muscle reaction).  
+- **Scene 3:** The dialogue between Tessa and Ben about Oliver is emotionally sincere but lacks urgency. The conversation reads like a “soft” romantic conflict rather than a high-stakes dilemma that would drive noir/crime intrigue. The resolution (“I promise I won’t do anything foolish”) feels perfunctory, missing the grit of a character grappling with moral ambiguity or danger.  
+
+**Character & UK voice authenticity:**  
+- **Ben’s voice:** His dialogue (“You’re so bloody beautiful,” “people like that rarely do”) leans on West Midlands slang (“bloody”) but lacks regional specificity. A true West Midlands accent might use more contractions (“’re” instead of “are”) or colloquialisms (“innit” instead of “isn’t”).  
+- **Tessa’s voice:** Her internal monologue is consistent and modern, but her reactions to Ben’s touch (“melting under his gaze”) feel overly poetic for a noir protagonist, who might instead focus on pragmatism or survival instincts.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace “The sensation was electric, sending shivers down her spine” with something like “His fingertips brushed the small of my back, and I flinched—partly from the shock of his touch, partly from the memory of Oliver’s hands.” This ties the physical moment to a deeper emotional conflict.  
+2. **Scene 3:** When Ben says, “people like that rarely do,” rephrase to “folks like him don’t change, Tessa. They just get better at hiding what they are.” This adds a sharper, more noir-appropriate edge to his warning.  
+3. **Continuity friction:** The shift from the romantic scene to the Oliver conversation is abrupt. Consider weaving Oliver’s presence into the earlier scene (e.g., Tessa’s phone vibrating in her pocket, ignored, to foreshadow the conflict).  
+
+**Score: 6.5/10**  
+The chapter has strong sensory immersion and emotional beats, but it lacks the sharp tension, regional authenticity, and plot momentum expected from a crime thriller/noir lens. The romance is well-written but undercuts the genre’s grit; tightening the dialogue, sharpening the stakes, and grounding Ben’s voice in West Midlands dialect would elevate it.
+<!-- /CHAPTER:14-the-core-set-piece-part-i -->
