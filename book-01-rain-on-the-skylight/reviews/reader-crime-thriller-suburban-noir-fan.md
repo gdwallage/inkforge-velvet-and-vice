@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.3
+score: 6.9
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -18,6 +18,7 @@ chapter_scores:
   07-leaving-the-crowd: 7.2
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
+  10-undressing-slowly: 3.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -28,13 +29,14 @@ chapters_reviewed:
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
 - 09-negotiation-consent
-updated_at: '2026-12-20T10:31:59.720180+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
+- 10-undressing-slowly
+updated_at: '2026-12-20T10:32:28.382020+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.3 / 10** (9 chapter(s) reviewed)
+**Overall Book Score:** **6.9 / 10** (10 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -279,3 +281,31 @@ The chapter opens with immediate physical tension and a slow-burn sensuality tha
 
 **Score: 7.2/10**
 <!-- /CHAPTER:09-negotiation-consent -->
+
+<!-- CHAPTER:10-undressing-slowly -->
+### Undressing Slowly (`10-undressing-slowly`)
+*Score:* **3.5/10** · *Updated:* 2026-12-20 10:32 UTC
+
+**What hooked you:**  
+The sensual, slow-burn atmosphere and vivid descriptions of Tessa’s undressing (e.g., “emerald-green Agent Provocateur briefs,” “rain patter against the skylight”) create a lush, immersive mood. The tactile details (“cool air of the room against her skin,” “plush carpet beneath her feet”) ground the scene in physicality, which works well for a romance but feels at odds with the noir/crime thriller genre.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing:** The scene is overly languid for a crime thriller/noir context. The focus on romantic ritual (“Sunday mornings spent tangled in silk sheets,” “shared cups of coffee”) lacks the gritty, urgent stakes or moral ambiguity typical of noir.  
+- **Dialogue authenticity:** The dialogue is overly polished and lacks the rough edges or subtext of a West Midlands dialect. Phrases like “a promise of Sunday mornings” feel contrived, not organic.  
+- **Tension:** There’s no conflict, mystery, or moral conflict to drive tension. The scene reads like a romance novella, not a noir thriller.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her internal monologue is consistent and vivid, but her actions (e.g., “slowly, deliberately, Tessa began to undress”) feel performative rather than reactive.  
+- **West Midlands dialect:** The setting references (“West Midlands morning”) are superficial. Dialogue lacks regional slang or cadence, making the West Midlands context feel tacked on.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue:** Replace overly romantic lines with subtextual tension. Example:  
+   - Original: “A promise of Sunday mornings spent tangled in silk sheets…”  
+   - Suggestion: “A promise of secrets we’ll bury under the sheets—yours, mine, and the one that’s already digging its claws into me.”  
+2. **Setting:** Introduce a noir element (e.g., a hidden camera, a suspicious neighbor, or a crime reference). Example:  
+   - Add: “The rain had washed away the graffiti on the skylight—*‘This flat’s cursed’*—but Tessa knew better. Curses were for people who didn’t know how to undress slowly.”  
+3. **Character motivation:** Give the male lead a hidden agenda (e.g., “He didn’t move, letting her explore at her leisure. His gaze was fixed on her, but his fingers twitched toward his pocket—a ring, a gun, or a lie”).  
+
+**Score: 3.5/10**  
+The chapter excels as a romance but fails to meet the expectations of a crime thriller/noir reader. The lack of tension, moral ambiguity, and authentic regional voice makes it feel misplaced in the genre.
+<!-- /CHAPTER:10-undressing-slowly -->
