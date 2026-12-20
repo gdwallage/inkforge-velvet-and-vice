@@ -7,24 +7,26 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.3
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
+  05-arrival-first-look: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
-updated_at: '2026-12-20T16:13:06.624928+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+- 05-arrival-first-look
+updated_at: '2026-12-20T16:16:02.013305+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.3 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -136,3 +138,27 @@ The opening scene on the train is visually vivid and emotionally grounded. The s
 
 **Score: 7.2/10**
 <!-- /CHAPTER:04-across-town -->
+
+<!-- CHAPTER:05-arrival-first-look -->
+### Arrival & First Look (`05-arrival-first-look`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:16 UTC
+
+**What hooked you:**  
+The opening scene effectively builds tension through sensory immersion (e.g., "the clink of glasses," "polished wooden floor") and the slow-burn introduction of Oliver. The dialogue between Tessa and Oliver feels natural and charged, with a palpable chemistry that hooks the reader from their first eye contact. The pacing is deliberate, allowing the reader to absorb the atmosphere and the magnetic pull between characters.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2 (Morning After):** The abrupt shift to Tessa’s morning routine feels disconnected from the preceding night’s intensity. The dialogue and actions here lack the same urgency or emotional weight, creating a jarring tonal shift. The line *"This was her life now - quiet mornings, strong coffee, and the promise of something more with Oliver"* feels overly sentimental and clichéd, undermining the earlier tension.  
+- **Dialogue Authenticity:** The West Midlands UK dialect is absent; Oliver’s speech leans toward a posh, RP cadence ("velvet caress," "conspiratorial") rather than the regional authenticity requested. This mismatch weakens the setting’s immersion.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent and believable as a modern, observant Londoner. Her internal monologue ("butterflies in my stomach," "liquid silk") aligns with the grounded, visceral language guidelines.  
+- **Oliver’s voice:** Over-polished and lacks regional specificity. A West Midlands character would likely use more colloquial phrasing (e.g., "bloody hell," "mate") or a distinct cadence, which is missing here.  
+
+**Specific line/scene suggestions:**  
+1. **Morning Scene Transition:** Replace the abrupt shift to Tessa’s morning routine with a lingering moment of unresolved tension (e.g., Tessa lying awake, replaying the night’s events, or a lingering question about Oliver’s intentions). This would maintain the emotional stakes.  
+2. **Dialogue Authenticity:** Adjust Oliver’s dialogue to reflect West Midlands speech patterns. For example, replace "velvet caress" with a phrase like "smooth as a Sunday roast" or "proper cheeky."  
+3. **Tension Maintenance:** In Scene 2, add a subtle physical or emotional hesitation (e.g., Tessa pausing before agreeing to let Oliver inside, or a lingering doubt in her voice) to mirror the earlier build-up.  
+
+**Score: 7.5/10**  
+The chapter has strong hooks and atmospheric tension but falters in maintaining continuity and regional authenticity. The morning scene’s abrupt resolution and Oliver’s lack of West Midlands voice detract from the immersion, though Tessa’s character and the initial setup are compelling.
+<!-- /CHAPTER:05-arrival-first-look -->
