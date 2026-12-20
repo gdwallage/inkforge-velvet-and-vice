@@ -24,6 +24,7 @@ chapter_scores:
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 8.2
   15-raising-the-edge: 7.8
+  16-the-core-set-piece-part-ii: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -40,13 +41,14 @@ chapters_reviewed:
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
 - 15-raising-the-edge
-updated_at: '2026-12-20T16:44:29.624688+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
+- 16-the-core-set-piece-part-ii
+updated_at: '2026-12-20T16:47:35.085004+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/16-the-core-set-piece-part-ii.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (15 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (16 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -438,3 +440,35 @@ The opening scene is a strong hook with vivid, sensory-rich descriptions of Tess
 
 **Score: 7.8/10**
 <!-- /CHAPTER:15-raising-the-edge -->
+
+<!-- CHAPTER:16-the-core-set-piece-part-ii -->
+### The Core Set-Piece (Part II) (`16-the-core-set-piece-part-ii`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:47 UTC
+
+**What hooked you:**  
+The visceral, primal energy of the first scene between Tessa and Ben is immediately engaging. The physicality of their interaction—Ben’s rough hands, the “primal urgency” in his voice, the slow build of tension—creates a charged atmosphere that feels raw and authentic. The setting (rain-soaked bedroom, chase through the house) adds to the sense of danger and intimacy, making the reader lean in. The dialogue between Tessa and Ben is grounded, with Ben’s working-class cadence (e.g., “You’re mine now”) feeling true to a West Midlands copper.  
+
+**Where tension dipped or felt artificial:**  
+- **Scene 2’s transition:** The abrupt shift from Ben’s tender post-coital moment to Julian’s text message feels jarring. The reader is left hanging between two intense relationships without a clear emotional bridge.  
+- **Tessa’s eagerness with Julian:** Her immediate compliance with Julian’s demands (“Understood. I’ll see you tonight”) lacks the hesitation or internal conflict that would make her submission feel earned. It risks coming off as overly eager rather than submissive.  
+- **Pacing in the first scene:** The middle section (Ben’s slow, deliberate touch, Tessa’s “whimper” as she arches into him) drags slightly. Tightening this to maintain momentum would help.  
+
+**Character & UK voice authenticity:**  
+- **Ben’s voice:** His dialogue (“You’re mine now,” “That was…something else”) aligns well with a West Midlands copper—gruff, direct, and physically present. His use of “baby” and “darling” (if he used them) could lean more into regional slang (e.g., “lass” or “love”).  
+- **Tessa’s voice:** Her dialogue is consistent in the first scene but feels less grounded in West Midlands dialect in the second. A line like “Aye, Julian” or “Cor, I remember” would add authenticity.  
+- **Julian’s voice:** His text messages are effective as a Dom, but his lack of regional flavor feels out of place. A subtle West Midlands edge (e.g., “I’ve been thinkin’ ‘bout you”) could deepen his character.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1, post-coital moment:**  
+   - *Original:* “Ben chuckled, brushing a damp strand of hair off her forehead. His eyes were warm with affection, but there was a hardness behind them that spoke of the man he truly was—the West Midlands copper who’d seen too much…”  
+   - **Suggestion:** Replace “warm with affection” with “warm with a gruff, West Midlands pride” to reinforce Ben’s character. Add a line like, “He’s the kind of bloke who’d tackle a riot with one hand and hold you close with the other,” to ground his duality.  
+
+2. **Scene 2, Tessa’s response to Julian:**  
+   - *Original:* “Tessa: Understood. I’ll see you tonight.”  
+   - **Suggestion:** Add a hint of internal conflict: “Tessa: Aye, Julian. I’ll be there. Just don’t expect me to be the same woman I was last night.” This adds depth to her submission.  
+
+3. **Transition between scenes:**  
+   - **Suggestion:** Insert a brief moment where Tessa glances at Ben’s sleeping form, then at the phone, her chest tightening. “She hesitated, the memory of Ben’s hands still burning her skin, before typing her reply.” This bridges the emotional stakes.  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:16-the-core-set-piece-part-ii -->
