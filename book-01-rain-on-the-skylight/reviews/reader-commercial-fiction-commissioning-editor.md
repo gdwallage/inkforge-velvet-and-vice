@@ -7,7 +7,7 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -17,6 +17,7 @@ chapter_scores:
   06-drinks-double-meanings: 7.5
   07-leaving-the-crowd: 7.2
   08-behind-locked-doors: 8.2
+  09-negotiation-consent: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -26,13 +27,14 @@ chapters_reviewed:
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
-updated_at: '2026-12-20T16:24:40.222908+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
+- 09-negotiation-consent
+updated_at: '2026-12-20T16:27:37.379401+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (8 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (9 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -241,3 +243,27 @@ The immediate physical and emotional tension between Tessa and Julian is compell
 
 **Score: 8.2/10**
 <!-- /CHAPTER:08-behind-locked-doors -->
+
+<!-- CHAPTER:09-negotiation-consent -->
+### Negotiation & Consent (`09-negotiation-consent`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:27 UTC
+
+**What hooked you:**  
+The atmospheric opening — rain-soaked London, the sensory details (scent of rain, Louboutins on cobbles) — immediately immersed me in Tessa’s world. The tension between professional ambition and personal desire is compelling, and the transition from a business meeting to a romantic encounter feels natural in a genre that thrives on "what if" scenarios. The closing lines about "a whole new chapter" hint at potential future arcs, which is satisfying for a series.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags** in the taxi ride and Covent Garden scenes. The detailed description of Tessa’s reflections on London feels like filler, slowing the momentum. The negotiation itself is underdeveloped; the title promises a focus on consent and negotiation, but the chapter leans into physical intimacy rather than structured dialogue about boundaries or terms.  
+- **Dialogue feels overly smooth and generic**. Mr. Thompson’s lines (“I find myself quite taken with you”) are polished but lack the grit or regional flavor expected for a West Midlands accent. Tessa’s internal monologue is sparse, leaving her motivations (why she agrees to go to his suite) unexplored.  
+- **Consent is implied but not negotiated**. The scene skips over the "negotiation" aspect entirely, which weakens the thematic core of the chapter. The abrupt shift from professional to intimate feels rushed, lacking the psychological nuance that would make the consent feel earned.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent with her established persona: sharp, observant, and self-aware. However, her internal monologue could benefit from more West Midlands cadence (e.g., contractions like “I’ve” instead of “I have,” or phrases like “cheerio” or “mate” to ground her in the region).  
+- **Mr. Thompson’s dialogue** is overly RP or London-centric. A West Midlands businessman might use phrases like “I’m bloody well impressed” or “chuffed to bits” to convey admiration, adding regional flavor. His proposal to Tessa feels transactional rather than emotionally layered, which weakens the character dynamic.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace Mr. Thompson’s line “I find myself quite taken with you” with something like, “You’ve got a spark about you, Ms. Wren. A bit like the rain on the cobblestones — sharp and proper, but there’s a storm under that surface.” This adds West Midlands metaphor and avoids cliché.  
+2. **Negotiation scene:** Insert a brief exchange where Tessa and Mr. Thompson discuss boundaries (e.g., “I’d like to be clear — this is just for tonight, right?” / “Only if you’re sure, love. No pressure.”). This would align with the title and deepen the consent theme.  
+3. **Pacing cut:** Trim the taxi ride description. Replace it with a tighter sentence: “The taxi jolted through Soho’s rain-slicked streets, Tessa’s mind racing between the client’s proposal and the unspoken pull between them.”  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:09-negotiation-consent -->
