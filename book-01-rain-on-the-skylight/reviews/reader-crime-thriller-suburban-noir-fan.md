@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.0
+score: 7.1
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -23,6 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 6.5
+  15-raising-the-edge: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -38,13 +39,14 @@ chapters_reviewed:
 - 12-mouth-worship
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
-updated_at: '2026-12-20T10:34:45.688215+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+- 15-raising-the-edge
+updated_at: '2026-12-20T10:35:18.096184+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.0 / 10** (14 chapter(s) reviewed)
+**Overall Book Score:** **7.1 / 10** (15 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -432,3 +434,27 @@ The initial scene’s sensory details (beeswax candles, aged leather, vintage br
 **Score: 6.5/10**  
 The chapter has strong sensory immersion and emotional beats, but it lacks the sharp tension, regional authenticity, and plot momentum expected from a crime thriller/noir lens. The romance is well-written but undercuts the genre’s grit; tightening the dialogue, sharpening the stakes, and grounding Ben’s voice in West Midlands dialect would elevate it.
 <!-- /CHAPTER:14-the-core-set-piece-part-i -->
+
+<!-- CHAPTER:15-raising-the-edge -->
+### Raising the Edge (`15-raising-the-edge`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 10:35 UTC
+
+**What hooked me:**  
+The sensual, slow-burn intimacy in Scene 1 is a strong hook. The tactile details ("heat of his skin through the thin silk," "stubble rough against her skin") and the emotional warmth between Tessa and Ben create a compelling, immersive atmosphere. The dialogue feels natural and affectionate, with a playful dynamic that hints at deeper connection. The physicality of their interaction (e.g., "their bodies moving in perfect sync") grounds the scene in visceral realism, avoiding clichéd romantic language.
+
+**Where tension dipped or felt artificial:**  
+- **Scene 2** loses momentum when Tessa avoids confronting Ben about Oliver. The emotional stakes feel underdeveloped—Oliver’s presence is introduced as a vague, unresolved "something" without prior context or urgency. The dialogue here leans too heavily on introspection ("her stomach twisted with nerves") rather than external conflict, making the tension feel passive.  
+- **Scene 3** repeats the "morning after" intimacy from Scene 1, creating redundancy. The dialogue ("how about we make this a regular thing") feels repetitive and lacks new stakes or progression.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent in Scene 1, with modern London English ("I don’t know if I’d survive that," "I think we might need to make this a regular thing"). However, in Scene 2, her internal monologue ("I looked tired, stressed – not like myself at all") feels overly self-aware and less grounded in West Midlands dialect.  
+- **Ben’s dialogue** is warm and affectionate but lacks regional specificity. A West Midlands accent might use phrases like "I’m knackered" or "chuffed" instead of "I could get used to waking up like this every day."  
+
+**Specific line/scene suggestions:**  
+- **Scene 2:** Replace the vague "something I need to tell you" with a more visceral trigger. Example: *“Ben, I need to tell you about yesterday. About how he looked at me—like I was still his, even after everything.”* This adds urgency and emotional weight.  
+- **Scene 3:** Avoid repeating the "morning after" intimacy. Instead, introduce a new tension—e.g., a phone call from Camille hinting at a conflict ("Camille’s texts are cryptic, but she’s not the type to message twice unless it’s urgent").  
+- **Dialogue authenticity:** Use West Midlands idioms. Example: *“I’m not hung up on him, Ben. I just… don’t want you to think I’m still playing games.”* ("Playing games" is a common West Midlands expression for manipulative behavior.)  
+
+**Score: 7.5/10**  
+The chapter excels in sensual detail and emotional warmth but falters in pacing and tension buildup. The unresolved Oliver subplot and repetitive scenes weaken the impact, while regional dialect authenticity could be sharpened to deepen immersion.
+<!-- /CHAPTER:15-raising-the-edge -->
