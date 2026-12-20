@@ -7,9 +7,23 @@ target_words: 38000
 status: draft
 published: true
 adult_content: true
-blurb: 'Book 1 of Velvet and Vice (Phase I: Morning Coffee & Silk Sheets): Rain on
-  the Skylight. Set in Tessa''s Marylebone Flat, Tessa Wren dives into lazy spooning
-  sex & unhurried grinding (Sunday morning, no rush; Vanilla Romance, Heat 3/5).'
+blurb: 'Outside, the London rain paints a grey veil over the Marylebone skyline, but
+  inside, the world narrows to the scent of espresso and the heavy weight of silk.
+  Tessa Wren has spent her life navigating the sharp edges of the city’s corporate
+  pulse, yet on this Sunday, the only deadline is the slow, deliberate curve of a
+  body against hers. It is a morning of unhurried movement—a sanctuary where the frantic
+  pace of the week dissolves into the steady, grounding heat of proximity and the
+  quiet luxury of being known.
+
+
+  This is the beginning of a journey recorded in ink and skin. In the soft light of
+  her bedroom, Tessa explores the geography of touch, trading the noise of the city
+  for the visceral language of unhurried grinding and the deep, lazy comfort of spooning.
+  It is a study in sensory surrender, a deliberate exploration of what happens when
+  the world stops moving and the only thing left to do is feel.'
+jacket_tease: In the hushed sanctuary of a Marylebone flat, the only clock that matters
+  is the steady rhythm of a shared breath. Some mornings are for secrets; others are
+  for the slow-burning heat of a body against yours.
 ---
 
 # Book 01: Rain on the Skylight — 20-Chapter Novella Outline (38,000w)
