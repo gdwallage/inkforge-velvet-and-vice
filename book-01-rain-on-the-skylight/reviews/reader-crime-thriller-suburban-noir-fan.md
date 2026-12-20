@@ -10,15 +10,17 @@ status: open
 score: 7.5
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
+  02-soho-desk-first-spark: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
-updated_at: '2026-12-20T10:27:25.359720+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/01-morning-on-chiltern-street.md
+- 02-soho-desk-first-spark
+updated_at: '2026-12-20T10:28:02.166863+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (1 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -46,3 +48,28 @@ The atmospheric opening—rain-streaked Marylebone, the tactile details of Bramb
 
 **Score: 7.5/10**
 <!-- /CHAPTER:01-morning-on-chiltern-street -->
+
+<!-- CHAPTER:02-soho-desk-first-spark -->
+### Soho Desk & First Spark (`02-soho-desk-first-spark`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 10:28 UTC
+
+**1. What Hooked Me:**  
+The email exchange ("Sunday Night Plans?") is a compelling hook, creating immediate intrigue with its mysterious tone and the promise of a "mystery rendezvous." The setup of a clandestine meeting in Soho’s dimly lit bar effectively builds anticipation, and the transition to the private room beneath the bar introduces a tantalizing sense of risk. The physical and emotional tension between Tessa and the stranger is palpable, especially in their charged dialogue and the slow-burn build of their connection.  
+
+**2. Where Tension Dipped or Felt Artificial:**  
+- **Dialogue Over-Polish:** The stranger’s dialogue ("velvety," "mysterious is my middle name") leans too heavily into clichéd "bad boy" tropes, lacking the gritty authenticity of a West Midlands accent. The smoothness feels more Mayfair than Soho, which undermines the regional flavor the user emphasized.  
+- **Plot Vagueness:** The "experiment in exhibitionism" is introduced without context or stakes, feeling like a placeholder rather than a fully realized plot device. The abrupt shift to the private room lacks sensory buildup (e.g., the sound of the door locking, the texture of the sofa) that would make the transition feel earned.  
+- **Pacing Lull:** The initial office scene (describing the espresso scent, emails) is slightly slow, though it grounds the reader in Tessa’s routine. However, the transition to the bar and the stranger’s entrance could be tighter, with fewer beats on the physical description of the bar (e.g., the "amber-hued whisky glass" feels overly detailed for a hook).  
+
+**3. Character & UK Voice Authenticity:**  
+- **Tessa’s Voice:** Her first-person narration is sharp and modern, with a London cadence that feels authentic ("I’m usually elbows-deep in VIP hospitality by seven"). Her internal monologue reflects a career-driven woman in her late 20s, which is believable.  
+- **The Stranger’s Voice:** The dialogue feels too smoothed-over for a West Midlands setting. A more grounded accent (e.g., "Aye, luv" instead of "velvety") or regional slang ("I’ve got a bit of a plan for us, don’t I?") would align better with the user’s request. His confidence is well-established, but his voice lacks the rough edges that make him feel like a real Soho character rather than a trope.  
+
+**4. Specific Line/Scene Suggestions:**  
+- **Dialogue Adjustment:** Replace "mysterious is my middle name" with something like, *"Mysterious’s a state of mind, luv. Not a name."* This adds West Midlands flavor and subverts the cliché.  
+- **Sensory Details:** When transitioning to the private room, add visceral details (e.g., *"The key turned with a soft click, like a secret being unlocked."* or *"The air smelled of old wood and something sweet—like burnt sugar."*).  
+- **Clarify the "Experiment":** Instead of vague references to "exhibitionism," hint at the stakes (e.g., *"I’ve got a little game in mind. One that’ll make you forget where you are."* or *"It’s not about the art, luv. It’s about you."*).  
+
+**5. Score: 7.5/10**  
+The chapter has strong hooks and tension, but the dialogue needs regional authenticity, and the plot’s vagueness risks feeling underdeveloped. With tighter voice work and clearer stakes, it could elevate the reader’s immersion in Soho’s gritty allure.
+<!-- /CHAPTER:02-soho-desk-first-spark -->
