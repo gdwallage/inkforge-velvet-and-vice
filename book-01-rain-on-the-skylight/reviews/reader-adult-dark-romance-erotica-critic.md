@@ -23,6 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 8.2
+  15-raising-the-edge: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -38,13 +39,14 @@ chapters_reviewed:
 - 12-mouth-worship
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
-updated_at: '2026-12-20T16:40:58.724196+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+- 15-raising-the-edge
+updated_at: '2026-12-20T16:43:55.135938+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (14 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (15 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -416,3 +418,27 @@ The first scene’s sensory immersion (beeswax candles, aged leather, the tactil
 **Score: 8.2/10**  
 The chapter excels in emotional and physical tension, with strong sensory details and character chemistry. However, refining regional dialect authenticity and smoothing transitions would elevate the reader experience. The abrupt ending and occasional clichés slightly undercut the otherwise immersive prose.
 <!-- /CHAPTER:14-the-core-set-piece-part-i -->
+
+<!-- CHAPTER:15-raising-the-edge -->
+### Raising the Edge (`15-raising-the-edge`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:43 UTC
+
+**What hooked you:**  
+- The opening of Scene 1 is a strong hook, with vivid physical intimacy ("the heat of Ben's skin through the thin silk of her robe") and emotional resonance ("their need for each other palpable"). The dialogue feels natural, and the chemistry between Tessa and Ben is palpable. The scene’s slow build to climax is satisfying, with sensory details ("shivers dancing down her spine," "clean sweat, warm skin") that ground the romance in realism.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2** lags in tension. The transition from the passionate encounter to the morning-after introspection feels abrupt. Tessa’s hesitation to tell Ben about Oliver is introduced without sufficient emotional stakes or context. The dialogue here is overly expository ("I need to tell you about Oliver") rather than showing her internal conflict.  
+- **Scene 3** lacks urgency. The "morning after" is sweet but underdeveloped; the dialogue ("I could get used to waking up like this every day") feels generic and fails to escalate the emotional stakes of their relationship or the looming Oliver subplot.  
+
+**Character & UK voice authenticity:**  
+- **Tessa and Ben’s dialogue** in Scene 1 is authentic, with West Midlands-inflected casualness ("I don’t know if I’d survive that," "I think we might need to make this a regular thing"). However, in Scene 2, Tessa’s internal monologue ("how could I explain it without sounding like I was still hung up on my ex?") veers into overly analytical, almost *AI-sloppy* phrasing.  
+- **Ben’s voice** in Scene 1 ("I’ll make it up to you tonight") is warm and believable, but in Scene 3, his line ("I like the way you think") feels less distinct, blending into generic romantic tropes.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace "I don’t know if I’d survive that" with a more visceral, West Midlands-inflected line like, *"I’d probably end up a pile of bones, but I’d bloody well try."* This adds regional flavor and sharpens the playful dynamic.  
+2. **Scene 2:** Instead of Tessa’s internal monologue about Oliver, show her hesitation through physical cues (e.g., *"Her fingers tightened on the towel, the fabric bunching in her grip as if it were Oliver’s collar."*). This avoids exposition and deepens tension.  
+3. **Scene 3:** Replace the generic "I could get used to waking up like this every day" with something more specific, like, *"I could get used to waking up with your breath on my neck, your hand on my hip, like we’re already a pair of old shoes."* This grounds the sentiment in their shared intimacy.  
+
+**Score: 7.8/10**  
+The chapter has strong emotional beats and sensual writing, but Scene 2’s underdeveloped tension and Scene 3’s lack of urgency weaken the overall impact. Tightening the Oliver subplot and sharpening dialogue with West Midlands authenticity would elevate the score.
+<!-- /CHAPTER:15-raising-the-edge -->
