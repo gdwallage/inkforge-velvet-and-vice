@@ -7,24 +7,26 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 6.7
+score: 7.0
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 4.5
   04-across-town: 7.2
+  05-arrival-first-look: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
-updated_at: '2026-12-20T10:29:09.635245+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+- 05-arrival-first-look
+updated_at: '2026-12-20T10:29:40.638066+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **6.7 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.0 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -125,3 +127,34 @@ The opening train journey and Tessa’s introspective thoughts about Oliver crea
 
 **Score: 7.2/10**
 <!-- /CHAPTER:04-across-town -->
+
+<!-- CHAPTER:05-arrival-first-look -->
+### Arrival & First Look (`05-arrival-first-look`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 10:29 UTC
+
+**What hooked me:**  
+The chapter opens with a strong, atmospheric hook—Tessa’s first encounter with Oliver in a bar. The sensory details (velvet curtain, polished floor, clinking glasses) create an immersive, luxurious setting that immediately sets the tone. The slow-burn tension between Tessa and Oliver is palpable, with their dialogue and physical proximity building anticipation effectively. The scene’s pacing is deliberate, allowing the reader to feel the chemistry and unspoken history between them.  
+
+**Where tension dipped or felt artificial:**  
+- **Dialogue authenticity:** While the dialogue is smooth, it leans heavily into RP (Received Pronunciation) cadences. For a West Midlands setting, Oliver’s speech could feel more grounded—e.g., contractions like “I’m” instead of “I am,” or casual phrases like “mate” or “luv” to reflect regional speech patterns. Tessa’s dialogue also feels slightly over-polished; her internal monologue could include more visceral, unfiltered reactions (e.g., “My heart’s hammering—why does he look like someone I’ve dreamt about?”).  
+- **Plot/continuity friction:** The transition from the bar to the flat feels abrupt. The reader is left with no time to process the shift in setting; adding a brief moment of hesitation or internal conflict (e.g., Tessa’s nerves about inviting someone into her home) would enhance the tension.  
+
+**Character & UK voice authenticity:**  
+- **Tessa:** Her voice is consistent and relatable, with a modern London English cadence. However, her internal monologue occasionally veers into overly poetic phrasing (“liquid silk,” “the promise of passion and pleasure”) that feels slightly artificial.  
+- **Oliver:** His dialogue is too polished for a West Midlands context. A subtle adjustment (e.g., “I’m Oliver, luv” or “You’re Tessa, aren’t you?”) would ground him in the region’s speech patterns.  
+
+**Specific line/scene suggestions:**  
+- **Dialogue tweak (Oliver’s introduction):**  
+  Original: *“I’m Oliver,” he says, his voice low and smooth...*  
+  Suggestion: *“I’m Oliver,” he says, his voice low and smooth, the West Midlands lilt softening the edges of his words. “And you must be Tessa.”*  
+
+- **Sensory detail addition (transition to the flat):**  
+  Original: *As we climb the stairs to my flat...*  
+  Suggestion: *The stairs creaked beneath our feet, the old Victorian building sighing with every step. I could feel Oliver’s breath on my neck, his hand still resting lightly on my back—a quiet reassurance I didn’t know I needed.*  
+
+- **Internal monologue refinement (Tessa’s reaction to Oliver):**  
+  Original: *I find myself drawn into the conversation...*  
+  Suggestion: *His words are sharp, witty, and I’m caught in the current of them, my mind racing to keep up. There’s a confidence about him that’s disarming, like he’s already decided I’m worth the trouble.*  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:05-arrival-first-look -->
