@@ -17,6 +17,7 @@ chapter_scores:
   06-drinks-double-meanings: 8.5
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.5
+  09-negotiation-consent: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -26,13 +27,14 @@ chapters_reviewed:
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
-updated_at: '2026-12-20T16:23:38.043633+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
+- 09-negotiation-consent
+updated_at: '2026-12-20T16:26:25.677603+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (8 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (9 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -232,3 +234,34 @@ Julian’s voice aligns with his high-protocol Dom persona—measured, commandin
 
 **Score: 8.5/10**
 <!-- /CHAPTER:08-behind-locked-doors -->
+
+<!-- CHAPTER:09-negotiation-consent -->
+### Negotiation & Consent (`09-negotiation-consent`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:26 UTC
+
+**What hooked me:**  
+The opening scene’s atmospheric tension (rain-soaked London, Tessa’s professional drive) and the gradual shift from a business meeting to a romantic encounter create a compelling hook. The stakes feel real—Tessa’s career ambition vs. her vulnerability in a new relationship. The physicality of the rain and the city’s energy are vividly rendered, grounding the reader in Tessa’s perspective.  
+
+**Where tension dipped or felt artificial:**  
+- **Pacing lags** in the taxi ride and initial meeting setup. Descriptions of the city and Tessa’s internal monologue about her career feel overly expository, slowing the momentum.  
+- **Mr. Thompson’s proposal** to go to his suite feels rushed and unearned. His character lacks depth or prior context, making his sudden romantic interest in Tessa feel contrived.  
+- **The resolution** (Tessa leaving his place) is abrupt and emotionally flat. The ending lacks the lingering unease or anticipation that would make the reader care about their future interactions.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** is consistent and believable as a career-driven Londoner, with sharp, modern phrasing (“I had to bring my A-game”).  
+- **Mr. Thompson’s dialogue** is overly smooth and generic, lacking regional flavor or distinctiveness. A West Midlands accent or colloquialisms (e.g., “I’m bloody well impressed”) could add authenticity if he’s from that area.  
+- **Tessa’s internal conflict** is underdeveloped. Her decision to follow him feels too passive; adding hesitation (“Why does he think he can just… *ask* me?”) would deepen her character.  
+
+**Specific line/scene suggestions:**  
+1. **Tense the setup:** Trim the taxi ride description. Start with Tessa already at the wine bar, her pulse quickening as she spots Mr. Thompson.  
+   > *“The wine bar’s door chimed as Tessa slipped inside, her heels silent on the polished floor. She scanned the room, her stomach tightening—was he already here? The thought made her breath hitch. She hadn’t felt this nervous about a client in years.”*  
+
+2. **Deepen Mr. Thompson’s proposal:** Add friction. Instead of a smooth “lead the way,” make Tessa question his intentions.  
+   > *“His hand was warm in hers, but her mind raced. *Was this a game?* She met his gaze. ‘You’re sure about this?’ Her voice was steady, but her fingers trembled slightly.”*  
+
+3. **End with lingering tension:** Instead of Tessa leaving, hint at unresolved stakes.  
+   > *“The door closed behind her with a soft click. She paused, her back to him, heart pounding. *What if this was a mistake?* But the thought was already fading, drowned out by the sound of his voice, low and certain: ‘I’ll see you again, Tessa.’”*  
+
+**Score: 7.2/10**  
+The chapter has strong atmospheric hooks and a clear setup for future tension, but it lacks the emotional depth and pacing precision needed to fully engage the reader. Tightening the dialogue, adding character nuance, and sharpening the stakes would elevate it.
+<!-- /CHAPTER:09-negotiation-consent -->
