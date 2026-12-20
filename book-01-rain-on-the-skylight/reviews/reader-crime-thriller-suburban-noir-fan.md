@@ -13,7 +13,7 @@ chapter_scores:
   02-soho-desk-first-spark: 7.5
   03-getting-ready-in-marylebone: 7.5
   04-across-town: 7.2
-  05-arrival-first-look: 8.2
+  05-arrival-first-look: 7.5
   06-drinks-double-meanings: 7.8
   07-leaving-the-crowd: 7.2
   08-behind-locked-doors: 8.2
@@ -50,8 +50,8 @@ chapters_reviewed:
 - 18-aftercare-quiet-truth
 - 19-the-cab-home-or-morning-after
 - 20-black-ribbon-notebook-bookend
-updated_at: '2026-12-20T16:10:44.335573+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+updated_at: '2026-12-20T16:13:38.442396+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
@@ -156,33 +156,25 @@ The opening scene on the train is immersive, with vivid sensory details (the "fa
 
 <!-- CHAPTER:05-arrival-first-look -->
 ### Arrival & First Look (`05-arrival-first-look`)
-*Score:* **8.2/10** · *Updated:* 2026-12-20 10:29 UTC
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:13 UTC
 
 **What hooked me:**  
-The chapter opens with a strong, atmospheric hook—Tessa’s first encounter with Oliver in a bar. The sensory details (velvet curtain, polished floor, clinking glasses) create an immersive, luxurious setting that immediately sets the tone. The slow-burn tension between Tessa and Oliver is palpable, with their dialogue and physical proximity building anticipation effectively. The scene’s pacing is deliberate, allowing the reader to feel the chemistry and unspoken history between them.  
+The atmospheric setup of the bar ("thick with anticipation," "low hum of conversation") and the charged first encounter with Oliver are compelling. The physical and emotional intimacy in their initial interaction ("his eyes hold mine with intensity," "the heat of his body") creates immediate tension and curiosity about their dynamic. The transition to the flat and the slow-building physicality ("his hand resting lightly on my lower back") maintains momentum.  
 
 **Where tension dipped or felt artificial:**  
-- **Dialogue authenticity:** While the dialogue is smooth, it leans heavily into RP (Received Pronunciation) cadences. For a West Midlands setting, Oliver’s speech could feel more grounded—e.g., contractions like “I’m” instead of “I am,” or casual phrases like “mate” or “luv” to reflect regional speech patterns. Tessa’s dialogue also feels slightly over-polished; her internal monologue could include more visceral, unfiltered reactions (e.g., “My heart’s hammering—why does he look like someone I’ve dreamt about?”).  
-- **Plot/continuity friction:** The transition from the bar to the flat feels abrupt. The reader is left with no time to process the shift in setting; adding a brief moment of hesitation or internal conflict (e.g., Tessa’s nerves about inviting someone into her home) would enhance the tension.  
+- **Dialogue authenticity:** Oliver’s speech is overly polished and lacks regional West Midlands cadence. Phrases like "unexpected in the best possible way" or "I don’t want this night to end" feel more like scriptwriting than natural conversation. A West Midlands character might use contractions ("I’ve had an amazing evening") or colloquialisms ("I’m knackered, but I’d do it again").  
+- **Pacing lulls:** The second scene’s transition from the bar to the flat feels abrupt. The reader is left with a gap between the charged moment at the door and the morning aftermath. The morning scene ("the rain had started sometime during the night") feels disconnected from the preceding action, lacking a bridge to maintain continuity.  
 
 **Character & UK voice authenticity:**  
-- **Tessa:** Her voice is consistent and relatable, with a modern London English cadence. However, her internal monologue occasionally veers into overly poetic phrasing (“liquid silk,” “the promise of passion and pleasure”) that feels slightly artificial.  
-- **Oliver:** His dialogue is too polished for a West Midlands context. A subtle adjustment (e.g., “I’m Oliver, luv” or “You’re Tessa, aren’t you?”) would ground him in the region’s speech patterns.  
+- **Tessa’s voice:** Her internal monologue ("my heart pounding in my chest like a metronome") is emotionally resonant but occasionally overwrought. Her dialogue is believable but could lean into more West Midlands informality (e.g., "I’m proper knackered" instead of "I’m exhausted").  
+- **Oliver’s voice:** His dialogue is too smooth and RP-influenced for a West Midlands setting. A character from the region might use phrases like "I’m properly chuffed" or "that’s a proper treat" to sound more authentic.  
 
 **Specific line/scene suggestions:**  
-- **Dialogue tweak (Oliver’s introduction):**  
-  Original: *“I’m Oliver,” he says, his voice low and smooth...*  
-  Suggestion: *“I’m Oliver,” he says, his voice low and smooth, the West Midlands lilt softening the edges of his words. “And you must be Tessa.”*  
+- **Dialogue tweaks:** Replace Oliver’s "unexpected in the best possible way" with something like "unexpected, but in a good way" to mirror West Midlands speech patterns.  
+- **Transition smoothing:** Add a brief sensory detail to bridge the bar and flat scenes, e.g., "The air between us felt like a live wire, every step toward the door a slow burn."  
+- **Morning scene connection:** Link the morning’s calm to the previous night’s tension by adding a line like, "The rain outside mirrored the storm still simmering in my chest."  
 
-- **Sensory detail addition (transition to the flat):**  
-  Original: *As we climb the stairs to my flat...*  
-  Suggestion: *The stairs creaked beneath our feet, the old Victorian building sighing with every step. I could feel Oliver’s breath on my neck, his hand still resting lightly on my back—a quiet reassurance I didn’t know I needed.*  
-
-- **Internal monologue refinement (Tessa’s reaction to Oliver):**  
-  Original: *I find myself drawn into the conversation...*  
-  Suggestion: *His words are sharp, witty, and I’m caught in the current of them, my mind racing to keep up. There’s a confidence about him that’s disarming, like he’s already decided I’m worth the trouble.*  
-
-**Score: 8.2/10**
+**Score: 7.5/10**
 <!-- /CHAPTER:05-arrival-first-look -->
 
 <!-- CHAPTER:06-drinks-double-meanings -->
