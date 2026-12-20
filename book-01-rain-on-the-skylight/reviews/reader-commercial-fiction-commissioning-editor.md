@@ -15,6 +15,7 @@ chapter_scores:
   04-across-town: 7.2
   05-arrival-first-look: 7.5
   06-drinks-double-meanings: 7.5
+  07-leaving-the-crowd: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-across-town
 - 05-arrival-first-look
 - 06-drinks-double-meanings
-updated_at: '2026-12-20T16:18:44.025403+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
+- 07-leaving-the-crowd
+updated_at: '2026-12-20T16:21:44.086063+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -189,3 +191,27 @@ The chapter opens with strong atmospheric tension in the bar scene—dim lightin
 
 **Score: 7.5/10**
 <!-- /CHAPTER:06-drinks-double-meanings -->
+
+<!-- CHAPTER:07-leaving-the-crowd -->
+### Leaving the Crowd (`07-leaving-the-crowd`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:21 UTC
+
+**What hooked you:**  
+The chapter opens with a strong visual and sensory hook — Tessa’s deliberate movement toward Julian in the club, the tactile description of the room (“dark velvet,” “cool and still”), and the slow-building tension between their power dynamic. The intimacy of the private room scene, with Julian’s controlled commands and Tessa’s compliance, creates a compelling push-pull that aligns with the series’ kink-driven tone. The transition to the alley and car adds a layer of unpredictability, hinting at a shift from controlled submission to something more primal.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing lags in the room scene:** The extended description of Tessa undressing and Julian’s tactile interactions (“his fingers tracing along her collarbone”) becomes repetitive, losing momentum. The dialogue (“Remember our rules”) is repeated verbatim, which feels like a cliché trope rather than organic character behavior.  
+- **Transition to the alley feels abrupt:** The shift from the intimate room to the cold, rainy alley lacks a clear emotional or physical bridge. The sudden change in setting (from velvet to cobblestones) disrupts the scene’s rhythm, making the transition feel jarring rather than intentional.  
+- **Dialogue authenticity:** Julian’s lines (“Undress,” “Remember our rules”) are formulaic and lack the West Midlands regional cadence the user requested. His voice feels more like a generic Dom than a character rooted in the area’s dialect.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent with her established self-authored first-person POV — observant, direct, and modern London English. However, her compliance with Julian’s commands (“I nodded, biting my lip”) lacks the subtle defiance or curiosity that might make her agency more dynamic.  
+- **Julian’s voice:** Overly smooth and polished, with no trace of West Midlands inflection. His dialogue (“You’re leaving early,” “Now it’s my turn”) feels rehearsed rather than spontaneous, missing the grit or nuance that could ground him in the region.  
+
+**Specific line/scene suggestions:**  
+1. **Room scene:** Trim the repetitive descriptions of Tessa’s undressing and Julian’s touch. Replace the repeated “Remember our rules” with a variation (e.g., “Our rules still apply, Tessa”) to avoid cliché.  
+2. **Alley transition:** Add a physical or emotional cue to bridge the shift — e.g., Julian’s grip tightening on her back as the club’s heat fades, or Tessa’s breath quickening as they step into the rain.  
+3. **Dialogue authenticity:** Infuse Julian’s speech with West Midlands traits (e.g., “Aye, luv, we’ve got a long way to go yet”) to ground him in the region. For Tessa, add subtle defiance in her compliance (“I nodded, though my fingers itched to pull him closer”).  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:07-leaving-the-crowd -->
