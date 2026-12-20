@@ -23,6 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 8.2
+  15-raising-the-edge: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -38,13 +39,14 @@ chapters_reviewed:
 - 12-mouth-worship
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
-updated_at: '2026-12-20T16:41:30.839138+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+- 15-raising-the-edge
+updated_at: '2026-12-20T16:44:29.624688+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (14 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (15 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -413,3 +415,26 @@ The opening scene's sensory immersion (beeswax candles, aged leather, the tactil
 **Score: 8.2/10**  
 The chapter excels in atmosphere and emotional intimacy but could sharpen its West Midlands dialect consistency and smooth transitions between physical and emotional beats.
 <!-- /CHAPTER:14-the-core-set-piece-part-i -->
+
+<!-- CHAPTER:15-raising-the-edge -->
+### Raising the Edge (`15-raising-the-edge`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:44 UTC
+
+**What hooked you:**  
+The opening scene is a strong hook with vivid, sensory-rich descriptions of Tessa and Ben’s physical intimacy. The slow-burn pacing and tactile details ("heat of his skin," "stubble rough against her skin") immerse the reader in the moment, creating immediate emotional and physical connection. The dialogue feels warm and playful, with Tessa’s teasing and Ben’s confident, affectionate replies establishing a believable dynamic.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2’s emotional stakes:** The tension around Tessa’s impending confession to Ben about Oliver is underdeveloped. The dialogue between them is overly polite and lacks the raw, urgent edge that would make the reader *feel* the weight of her unspoken secret. The transition from the sensual scene to the more subdued, conflicted mood feels abrupt, with no clear emotional bridge.  
+- **AI-cliché language:** Phrases like "supernova of sensation," "coiled spring ready to snap," and "guttural groan" lean into overused erotic tropes that feel formulaic rather than visceral.  
+
+**Character & UK voice authenticity (West Midlands):**  
+- **Tessa’s voice:** Her dialogue is warm and colloquial ("I don’t know if I’d survive that," "I think we might need to make this a regular thing") but lacks the distinct West Midlands cadence (e.g., contractions like "I’m," "you’re," or regional slang like "innit" or "cheerio").  
+- **Ben’s voice:** His lines ("I could do this all day," "Come for me, Tessa") are smooth and confident but slightly too polished for a West Midlands setting. A more grounded, working-class edge (e.g., "I could do this all day, love") would feel more authentic.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace "shivers dancing down her spine" with a more visceral, grounded image: *“Her skin prickled like he’d brushed a match against it.”*  
+2. **Scene 2:** Add subtle tension in their dialogue. Instead of Ben saying, “I’m listening,” try: *“Go on then. I’m listening.”* (The “then” adds a West Midlands conversational rhythm.)  
+3. **Scene 3:** Replace “I could get used to waking up like this every day” with: *“I could get used to this, innit?”* (The contraction and slang inject regional authenticity.)  
+
+**Score: 7.8/10**
+<!-- /CHAPTER:15-raising-the-edge -->
