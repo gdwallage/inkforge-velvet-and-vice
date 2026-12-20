@@ -18,6 +18,7 @@ chapter_scores:
   07-leaving-the-crowd: 7.5
   08-behind-locked-doors: 8.5
   09-negotiation-consent: 7.2
+  10-undressing-slowly: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -28,13 +29,14 @@ chapters_reviewed:
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
 - 09-negotiation-consent
-updated_at: '2026-12-20T16:26:25.677603+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
+- 10-undressing-slowly
+updated_at: '2026-12-20T16:29:27.937916+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (9 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (10 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -265,3 +267,31 @@ The opening scene’s atmospheric tension (rain-soaked London, Tessa’s profess
 **Score: 7.2/10**  
 The chapter has strong atmospheric hooks and a clear setup for future tension, but it lacks the emotional depth and pacing precision needed to fully engage the reader. Tightening the dialogue, adding character nuance, and sharpening the stakes would elevate it.
 <!-- /CHAPTER:09-negotiation-consent -->
+
+<!-- CHAPTER:10-undressing-slowly -->
+### Undressing Slowly (`10-undressing-slowly`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:29 UTC
+
+**What hooked me:**  
+The slow, deliberate pacing of Tessa’s undressing is compelling, with vivid sensory details that immerse the reader in the scene. The descriptions of her clothing (e.g., "emerald-green Agent Provocateur briefs," "Wolford stockings") and the atmospheric setting (rain on the skylight, "reclaimed oak floorboards") create a rich, intimate mood. The tension builds gradually through physical proximity and unspoken promises, which feels authentic to the series’ vanilla-to-erotic progression.  
+
+**Where tension dipped or felt artificial:**  
+- **Overly verbose metaphors:** Phrases like "like a trapped butterfly" or "like a Birmingham bonfire night" feel clichéd and detract from the rawness of the scene. They risk alienating readers who prefer grounded, visceral language.  
+- **Dialogue flatness in Scene 2:** The exchange between Tessa and the male character ("You're not going to touch me, are you?" / "Not yet") lacks the West Midlands dialectal flavor expected for authenticity. The dialogue feels generic, missing the regional cadence and colloquialisms that could make the interaction feel more lived-in.  
+- **Sudden tonal shift:** The transition from explicit physical intimacy to the abrupt question about breakfast ("Would you like some breakfast?") feels jarring. It undercuts the erotic momentum without justification.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Consistent with her established persona—observant, self-aware, and modern London English. Her internal monologue ("a treasure map she'd spent years hunting down") reflects her curiosity and agency.  
+- **Male character’s voice:** Lacks regional specificity. The dialogue is polished but lacks the West Midlands dialectal quirks (e.g., "innit," "chuffed," or "barmy") that would anchor him in the setting. His lines ("Not yet") feel too RP or generic for the requested West Midlands authenticity.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace generic lines with West Midlands-inflected phrasing. Example:  
+   - Original: *"You're not going to touch me, are you?"*  
+   - Revised: *"You ain't gonna touch me, are ya?"* (adds regional lilt and immediacy).  
+2. **Avoid clichéd metaphors:** Replace "like a trapped butterfly" with something more visceral, e.g., *"like a live wire under my skin."*  
+3. **Smooth the breakfast transition:** Instead of an abrupt question, weave it into the scene. Example:  
+   - *"He groaned, his hips jerking involuntarily. Tessa pulled back, her breath ragged. 'Coffee?' she murmured, her voice a whisper against his chest. 'Before we...'"*  
+
+**Score: 7.5/10**  
+The chapter excels in atmospheric buildup and character consistency but falters in regional dialogue authenticity and overreliance on clichéd metaphors. Tightening the West Midlands dialect and trimming verbose imagery would elevate the scene’s impact.
+<!-- /CHAPTER:10-undressing-slowly -->
