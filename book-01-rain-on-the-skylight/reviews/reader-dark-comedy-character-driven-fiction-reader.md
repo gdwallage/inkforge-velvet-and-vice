@@ -7,7 +7,7 @@ persona: Dark Comedy & Character-Driven Fiction Reader
 title: Dark Comedy & Character-Driven Fiction Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.2
+score: 7.3
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.8
@@ -15,6 +15,7 @@ chapter_scores:
   04-across-town: 6.5
   05-arrival-first-look: 7.2
   06-drinks-double-meanings: 7.5
+  07-leaving-the-crowd: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-across-town
 - 05-arrival-first-look
 - 06-drinks-double-meanings
-updated_at: '2026-12-20T16:17:07.502683+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
+- 07-leaving-the-crowd
+updated_at: '2026-12-20T16:20:02.319667+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.2 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.3 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -197,3 +199,26 @@ The chapter opens with a strong hook—Tessa and Julian’s initial meeting in a
 
 **Score: 7.5/10**
 <!-- /CHAPTER:06-drinks-double-meanings -->
+
+<!-- CHAPTER:07-leaving-the-crowd -->
+### Leaving the Crowd (`07-leaving-the-crowd`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:20 UTC
+
+**What hooked you:**  
+The chapter opens with a strong, charged dynamic between Tessa and Julian in the private club room. The slow, deliberate pacing and physical descriptions (e.g., "the bass line resonating deep in her stomach," "his fingers tracing along her collarbone") create immediate intimacy and tension. The power dynamic is clear, with Julian’s commands ("Undress") and Tessa’s compliance reinforcing their relationship’s structure. The transition to the alley and car scene maintains momentum through sensory details (rain, cold, tea) and the intimacy of the confined space.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2 (the alley/car):** The dialogue feels overly polished and formulaic ("I want to kiss you," "Drink"). The shift from Julian’s dominant persona to a tender, almost hesitant tone in the car lacks buildup, making it jarring. The tea-drinking moment feels contrived, as if inserted to "soften" the scene rather than organically arise from their dynamic.  
+- **Pacing in the club scene:** The first scene’s explicit physical descriptions (e.g., "his fingers finding her wet entrance") are effective but slow the momentum. The repetition of Julian’s "Remember our rules" line feels repetitive and undercuts the tension by emphasizing control over spontaneity.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Julian’s dialogue** leans heavily on RP/posh London cadence ("You're leaving early," "Remember our rules"), which clashes with the West Midlands’ more working-class, colloquial speech. A West Midlands accent might use phrases like "you’re off early" or "stick to the rules" with a flatter intonation.  
+- **Tessa’s voice** is consistent with her established character (modern, observant London English), but her reactions in the car scene ("a question in her eyes" → "My place") feel overly passive, lacking the assertiveness that defines her in earlier chapters.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1 (club room):** Replace "Remember our rules" with a more visceral command tied to their dynamic, e.g., "This is *my* pace, Tessa." This reinforces Julian’s control without sounding repetitive.  
+2. **Scene 2 (alley/car):** Tighten the dialogue to avoid artificial softness. For example, Julian’s line "I want to kiss you" could be rephrased as "You’re not running from this, are you?" to maintain tension.  
+3. **West Midlands dialect tweaks:** Adjust Julian’s speech to include regional quirks (e.g., "Aye, you’re off early" instead of "You're leaving early") and use contractions ("you’re" → "you’re") to match the accent.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:07-leaving-the-crowd -->
