@@ -17,6 +17,7 @@ chapter_scores:
   06-drinks-double-meanings: 7.8
   07-leaving-the-crowd: 7.2
   08-behind-locked-doors: 8.2
+  09-negotiation-consent: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -26,13 +27,14 @@ chapters_reviewed:
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
 - 08-behind-locked-doors
-updated_at: '2026-12-20T10:31:26.148021+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
+- 09-negotiation-consent
+updated_at: '2026-12-20T10:31:59.720180+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/09-negotiation-consent.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.3 / 10** (8 chapter(s) reviewed)
+**Overall Book Score:** **7.3 / 10** (9 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -250,3 +252,30 @@ The chapter opens with immediate physical tension and a slow-burn sensuality tha
 
 **Score: 8.2/10**
 <!-- /CHAPTER:08-behind-locked-doors -->
+
+<!-- CHAPTER:09-negotiation-consent -->
+### Negotiation & Consent (`09-negotiation-consent`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 10:31 UTC
+
+**What hooked you:**  
+- The opening scene’s atmospheric tension (rain, Wardour Street, Louboutins) immediately sets a moody, cinematic tone that feels like a classic noir setup. The contrast between Tessa’s professional drive and the sudden romantic pivot creates intrigue.  
+- The rain as a metaphor for emotional turbulence is well-executed, and the transition from a business meeting to a potential romantic/sexual encounter feels plausible in a city like London.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Rushed romantic escalation:** The shift from professional meeting to Mr. Thompson’s proposal to go to his suite feels abrupt. Tessa’s hesitation is minimal, and the decision to follow him lacks the psychological friction that would make the moment feel earned. The dialogue between them is smooth but lacks the subtle power dynamics or hesitation that could heighten tension.  
+- **Overly polished dialogue:** The conversation between Tessa and Mr. Thompson leans into clichéd “charming businessman” tropes. His lines (“I find myself quite taken with you”) feel formulaic, lacking the grit or authenticity that would make his character believable in a West Midlands context.  
+- **Unrealistic resolution:** The morning-after scene ends with Tessa leaving without addressing the emotional or professional implications of the night. The abruptness feels artificial, as if the author skipped over the messy aftermath of such a decision.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Tessa’s voice:** Her internal monologue and dialogue are sharp and modern, but they lean toward a more metropolitan (London-centric) dialect rather than West Midlands. Phrases like “I had a wonderful time” feel slightly too RP for a West Midlands setting.  
+- **Mr. Thompson’s voice:** His dialogue is overly smooth and lacks regional flavor. A West Midlands character might use more colloquial terms (“I’m quite taken with you” → “I’m proper taken with you”) or incorporate local slang to feel authentic.  
+- **Continuity issue:** The previous chapter’s ending (neighbor’s footsteps) sets up a “suspenseful pause,” but this chapter’s opening doesn’t cleanly bridge the tension. The transition feels like a reset rather than a continuation.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace Mr. Thompson’s line “I find myself quite taken with you” with something like “I’m proper taken with you, luv” to inject West Midlands flavor.  
+2. **Pacing adjustment:** Slow the romantic pivot by adding a moment of internal conflict for Tessa. For example:  
+   *“She wanted to say no, to walk away and pretend this never happened. But his eyes—those steady, confident eyes—held her in place, and she knew she was already a goner.”*  
+3. **Morning resolution:** Add a brief moment of tension or ambiguity in the morning scene. For example, Mr. Thompson could hint at future complications (“We’ll have to be careful, luv—your boss might have questions about where you were last night”).  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:09-negotiation-consent -->
