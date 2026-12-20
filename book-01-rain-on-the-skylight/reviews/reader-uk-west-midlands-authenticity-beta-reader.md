@@ -7,7 +7,7 @@ persona: UK West Midlands Authenticity Beta Reader
 title: UK West Midlands Authenticity Beta Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.6
+score: 7.7
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -22,6 +22,7 @@ chapter_scores:
   11-first-touch-warm-up: 7.8
   12-mouth-worship: 7.5
   13-shifting-the-dynamic: 8.2
+  14-the-core-set-piece-part-i: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -36,13 +37,14 @@ chapters_reviewed:
 - 11-first-touch-warm-up
 - 12-mouth-worship
 - 13-shifting-the-dynamic
-updated_at: '2026-12-20T16:38:37.409168+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/13-shifting-the-dynamic.md
+- 14-the-core-set-piece-part-i
+updated_at: '2026-12-20T16:41:30.839138+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.6 / 10** (13 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (14 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -386,3 +388,28 @@ Tessa’s voice is consistent — modern, observant, and self-aware, with London
 
 **Score: 8.2/10**
 <!-- /CHAPTER:13-shifting-the-dynamic -->
+
+<!-- CHAPTER:14-the-core-set-piece-part-i -->
+### The Core Set-Piece (Part I) (`14-the-core-set-piece-part-i`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:41 UTC
+
+**What hooked you:**  
+The opening scene's sensory immersion (beeswax candles, aged leather, the tactile descriptions of Ben's touch) creates an immediate, intimate atmosphere. The slow-burn physical tension between Tessa and Ben feels organic, with their dialogue reflecting genuine emotional vulnerability. The line *"You're so bloody beautiful"* is a strong hook—authentic West Midlands dialect ("bloody") adds regional flavor without feeling forced.  
+
+**Where tension dipped or felt artificial:**  
+- The kitchen scene’s dialogue ("I can't just pretend he doesn't exist") feels slightly over-polished, lacking the raw, stammering edge of real emotional conflict. The transition from the physical climax to the "Oliver conversation" is abrupt, lacking a bridge (e.g., a pause, a lingering touch, or a shift in body language to signal the emotional pivot).  
+- The repetition of "we lay entwined" and "our bodies entwined" in the closing paragraphs feels redundant, diluting the emotional weight of their connection.  
+
+**Character & UK voice authenticity:**  
+- Tessa’s voice is consistent: modern, observant, and warm, with a West Midlands cadence in phrases like *"you're so bloody beautiful"* and *"I can't just pretend he doesn't exist."*  
+- Ben’s dialogue ("I want you. But are you sure about this? About us?") feels slightly too RP for a West Midlands context. A more grounded line might be *"You know I want you, Tess. But are you sure about this? About us?"* (shortening "Tessa" to "Tess" aligns with regional familiarity).  
+- The use of "bloody" and "ragged with desire" feels authentic, but the kitchen scene’s dialogue could lean into more colloquial contractions ("I’ve" vs. "I have") to mirror West Midlands speech patterns.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace *"the world around us faded away"* with *"the world outside this room vanished"*—more visceral and grounded.  
+2. **Scene 3:** Add a physical detail during the Oliver conversation, e.g., *"Ben’s fingers tightened around the table edge, his knuckles whitening as he fought to stay calm."* This grounds the emotional stakes in tangible action.  
+3. **Closing lines:** Trim the redundant "entwined" phrases. Instead, end with a tactile image: *"His breath still unsteady, Ben pressed a kiss to her knuckles, the weight of their unspoken future hanging between them."*  
+
+**Score: 8.2/10**  
+The chapter excels in atmosphere and emotional intimacy but could sharpen its West Midlands dialect consistency and smooth transitions between physical and emotional beats.
+<!-- /CHAPTER:14-the-core-set-piece-part-i -->
