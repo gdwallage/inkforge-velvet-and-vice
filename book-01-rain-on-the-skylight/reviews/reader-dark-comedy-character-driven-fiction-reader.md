@@ -7,20 +7,22 @@ persona: Dark Comedy & Character-Driven Fiction Reader
 title: Dark Comedy & Character-Driven Fiction Reader — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.7
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.8
+  03-getting-ready-in-marylebone: 6.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
-updated_at: '2026-12-20T16:05:22.478912+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
+- 03-getting-ready-in-marylebone
+updated_at: '2026-12-20T16:08:10.955049+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.7 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -91,3 +93,27 @@ The chapter opens with a strong hook—the mysterious email and the tantalizing 
 
 **Score: 7.8/10**
 <!-- /CHAPTER:02-soho-desk-first-spark -->
+
+<!-- CHAPTER:03-getting-ready-in-marylebone -->
+### Getting Ready in Marylebone (`03-getting-ready-in-marylebone`)
+*Score:* **6.8/10** · *Updated:* 2026-12-20 16:08 UTC
+
+**What hooked you:**  
+The vivid, sensory-rich opening of *Getting Ready in Marylebone* immediately immerses the reader in Tessa’s world. The detailed descriptions of her room—cashmere throws, velvet chaise, the curated walk-in wardrobe—establish a tactile, luxurious atmosphere that feels authentic to a Marylebone flat. The slow build of anticipation as she prepares for the night is compelling, with the emerald silk slip and the gold pendant serving as subtle, symbolic hooks that hint at deeper themes of self-ownership and curiosity.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Dialogue authenticity (West Midlands UK):** The chapter lacks regional dialect markers. While the setting is West London, the dialogue feels overly polished and generic (e.g., “Areast thou ready?” is archaic and jarring; Tessa’s internal monologue is modern but lacks the colloquial cadence of a West Midlands speaker).  
+- **Continuity friction:** The chapter abruptly shifts to *Chapter 02: Soho Desk & First Spark* (Oliver Ashford scene), which feels like a misplaced fragment. This disrupts the standalone nature of Chapter 03 and creates confusion. The transition from Tessa’s preparation to a separate scene with Oliver (a different chapter’s content) breaks immersion.  
+- **AI clichés:** Phrases like “shiver down my spine” and “sparks up my arm” are overused and detract from the grounded, visceral language the series aims for.  
+
+**Character & UK voice authenticity:**  
+Tessa’s first-person voice is consistent with her established persona: observant, witty, and self-aware. However, the Oliver scene’s dialogue (“A chance to make history, Tessa. To shake up the status quo”) feels overly dramatic and lacks the casual, modern London cadence expected. The West Midlands dialect is absent, which might be intentional (as the setting is West London), but the dialogue still feels too formal for a character who’s described as a “Senior Account Director” in a vibrant industry.  
+
+**Specific line/scene suggestions:**  
+1. **Dialogue authenticity:** Replace archaic phrases like “Areast thou ready?” with something more natural, e.g., “Ready?” or “You’re sure?” to align with Tessa’s modern voice.  
+2. **Continuity fix:** Remove the Oliver Ashford scene entirely or rework it as a flashback or memory within Chapter 03 to avoid confusion. The abrupt shift to a different chapter’s content breaks the standalone structure.  
+3. **Cliché replacement:** Replace “shiver down my spine” with visceral, specific language, e.g., “a cold prickle at the base of my neck” or “the air between us feels charged, like static before a storm.”  
+
+**Score: 6.8/10**  
+The chapter has strong sensory hooks and a compelling setup, but the inclusion of a misplaced scene, AI clichés, and lack of regional dialect in dialogue undermine its impact. Tightening continuity and grounding the language in Tessa’s West London voice would elevate the chapter significantly.
+<!-- /CHAPTER:03-getting-ready-in-marylebone -->
