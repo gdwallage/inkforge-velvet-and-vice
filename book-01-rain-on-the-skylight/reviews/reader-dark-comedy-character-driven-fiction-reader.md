@@ -20,6 +20,7 @@ chapter_scores:
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.5
   11-first-touch-warm-up: 7.5
+  12-mouth-worship: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -32,13 +33,14 @@ chapters_reviewed:
 - 09-negotiation-consent
 - 10-undressing-slowly
 - 11-first-touch-warm-up
-updated_at: '2026-12-20T16:31:57.812389+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
+- 12-mouth-worship
+updated_at: '2026-12-20T16:34:53.827703+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/12-mouth-worship.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (11 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (12 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -330,3 +332,27 @@ The visceral, sensory-rich descriptions of Tessa’s physical exploration and th
 **Score: 7.5/10**  
 The chapter excels in emotional intimacy and sensory detail but falters in pacing, dialect authenticity, and character depth. With sharper dialogue, tighter pacing, and a more distinct male voice, it could elevate the tension and immersion.
 <!-- /CHAPTER:11-first-touch-warm-up -->
+
+<!-- CHAPTER:12-mouth-worship -->
+### Mouth & Worship (`12-mouth-worship`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:34 UTC
+
+**What hooked me:**  
+The opening scene is a strong sensual hook, with Tessa’s slow, deliberate physicality and the tactile descriptions of unbuttoning his shirt, tracing his collarbones, and the visceral heat of their connection. The intimacy feels immediate and immersive, with a focus on Tessa’s agency and control, which aligns with her established character arc as a self-authored explorer of desire. The dialogue (“You are beautiful,” “Not yet”) is concise and charged with power dynamics, creating a magnetic pull between the characters.
+
+**Where tension dipped or felt artificial:**  
+- **Repetition of scenes:** The second half of the chapter (from “Tessa straddled his lap…” onward) is a near-identical rehash of the first half. This creates a jarring dissonance, making the reader question whether this is a continuity error or intentional. The repetition dilutes the tension, as the same physical and emotional beats are recycled without progression.  
+- **Overly generic resolution:** The post-coital dialogue (“That was... incredible,” “It was perfect”) feels slightly formulaic, lacking the sharp, specific emotional resonance that would make the moment feel earned. The male character’s lines are generic (“I want you,” “Come for me”), which risks making him feel like a placeholder rather than a distinct individual.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Tessa’s voice:** Her first-person narration is consistent with her established persona—observant, confident, and linguistically grounded in modern London English. However, the West Midlands dialect is underutilized. Subtle regional touches (e.g., “innit,” “lads,” or “chuffed”) could deepen authenticity, especially if the setting is explicitly West Midlands.  
+- **Male character’s voice:** His dialogue lacks distinctiveness. Lines like “I want you” and “Come for me” are common in romance fiction but could be sharpened with idiosyncratic phrasing (e.g., “Aye, I want you, luv” or “Don’t make me wait, love”).  
+
+**Specific line/scene suggestions:**  
+1. **Avoid repetition:** Cut the second instance of the scene where Tessa straddles him and moves against him. The first half already builds the tension effectively; the repetition feels like a missed opportunity for progression.  
+2. **Differentiate the male character:** Give him a unique verbal tic or phrase that reflects his background. For example, if he’s from the West Midlands, he might say, “Christ, Tessa, don’t tease me like that,” or “I’m not a lad who can wait, love.”  
+3. **Enhance post-coital dialogue:** Replace the generic resolution with something more emotionally specific. Example: “You’re the first who’s ever made me feel like this—like I’m not just a body, but a whole damn universe.”  
+4. **Add regional flavor:** Sprinkle West Midlands dialect into Tessa’s narration or the male character’s dialogue. For example, Tessa could say, “I’m chuffed to pieces, love,” or the male character might mutter, “Blimey, you’re somethin’ else.”  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:12-mouth-worship -->
