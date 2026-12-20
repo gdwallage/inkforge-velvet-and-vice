@@ -50,8 +50,8 @@ chapters_reviewed:
 - 18-aftercare-quiet-truth
 - 19-the-cab-home-or-morning-after
 - 20-black-ribbon-notebook-bookend
-updated_at: '2026-12-20T16:07:37.072686+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
+updated_at: '2026-12-20T16:10:44.335573+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
@@ -131,24 +131,25 @@ Tessa’s internal monologue is consistent and evocative, with a modern London E
 
 <!-- CHAPTER:04-across-town -->
 ### Across Town (`04-across-town`)
-*Score:* **7.2/10** · *Updated:* 2026-12-20 10:29 UTC
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:10 UTC
 
 **What hooked me:**  
-The opening train journey and Tessa’s introspective thoughts about Oliver create a warm, anticipatory mood. The sensory details (cityscape, train rhythm, fried food smells) ground the scene in a relatable West London setting. The first encounter with Oliver feels emotionally authentic, with subtle physical cues (hand-holding, thumb tracing) that build intimacy without over-explaining.  
+The opening scene on the train is immersive, with vivid sensory details (the "familiar rhythm of the wheels," the "smell of fried food") that ground the reader in Tessa’s world. The introspective tone and focus on emotional connection with Oliver (e.g., "the man behind the confident exterior") create a tender, relatable dynamic. The wine bar scene with Oliver feels warm and intimate, with the tactile detail of his hand "tracing small circles on my palm" adding physicality to their bond.
 
 **Where tension dipped or felt artificial:**  
-- **Pacing lags** in the wine bar scene: The dialogue between Tessa and Oliver is emotionally rich, but the transition to the restaurant scene (with an unnamed date) feels abrupt and unexplained. The second date lacks the same emotional stakes or specificity, making it feel like a disjointed subplot.  
-- **Dialogue authenticity** in the restaurant scene is flat. The date’s lines (“You look stunning,” “I’ve been looking forward to this all week”) are generic and lack the West Midlands dialect flavor promised. The emotional connection between Tessa and the date feels unearned.  
-- **Continuity friction** between scenes: The chapter jumps between two separate encounters (Oliver and the unnamed date) without clear context, leaving the reader confused about which relationship is central.  
+- **Continuity friction:** The abrupt shift from Oliver at the wine bar to an unnamed date at a restaurant (with no clear transition or explanation) creates confusion. The reader is left wondering if this is a separate scene or a mistake in the draft.  
+- **Tension in the restaurant scene:** The second date is underdeveloped, with minimal stakes or conflict. The dialogue feels generic ("I’ve been looking forward to this all week") and lacks the emotional weight of the wine bar scene. The abrupt ending ("I close the door behind me...") leaves the reader hanging without resolution.  
 
 **Character & UK voice authenticity:**  
-- Tessa’s voice is consistent and relatable, with West London cadence in her thoughts (“fashionably late is still late”).  
-- Oliver’s dialogue (“Evening,” “You’re right on time”) subtly hints at a West Midlands accent, but the unnamed date’s voice lacks regional specificity. The date’s lines feel too polished for a West Midlands context, which could be a missed opportunity.  
+- **Tessa’s voice:** Consistent and authentic, with modern London English ("fashionably late is still late," "the most important person in the world").  
+- **Oliver’s voice:** Warm and confident, with a subtle West Midlands lilt ("Evening," "you're right on time"). However, the second date’s dialogue lacks regional specificity—more West Midlands idioms (e.g., "I’m knackered," "cheerio") could deepen authenticity.  
+- **Believability:** Oliver feels grounded as a romantic lead, but the second date is a flat, nameless character with no backstory or motivation, making the scene less engaging.  
 
 **Specific line/scene suggestions:**  
-1. **Clarify the restaurant scene’s purpose:** If this is a separate story (e.g., a standalone date with the unnamed date), explicitly name the character or provide context for why this encounter matters. If it’s part of Oliver’s storyline, tie it to the wine bar scene (e.g., “As we left the wine bar, Oliver mentioned a surprise…”) to avoid confusion.  
-2. **Deepen the restaurant date’s dialogue:** Add West Midlands-specific phrasing (e.g., “Aye, you look smashing,” “I’ve been chuffed to bits waitin’ for you”) and give the date a distinct personality or background (e.g., a local musician, a friend of a friend).  
-3. **Tighten transitions:** Use time markers (e.g., “Later that evening,” “By the time we reached the restaurant”) to clarify the timeline and avoid jarring shifts between scenes.  
+1. **Clarify the transition between scenes:** Add a clear marker (e.g., a time jump, a new paragraph with "Hours later," or a shift in setting) to avoid confusion between Oliver and the second date.  
+2. **Develop the second date:** Give him a name, backstory, or unique trait (e.g., "He’s the art dealer from the gallery last week") to make him memorable.  
+3. **Enhance dialogue authenticity:** Replace generic lines with West Midlands-specific phrasing (e.g., "I’ve been counting down the hours" → "I’ve been on tenterhooks for this, luv").  
+4. **Build tension in the restaurant scene:** Introduce subtle conflict (e.g., the date’s nervousness about their connection, or Tessa’s lingering doubts about Oliver) to mirror the wine bar’s emotional stakes.  
 
 **Score: 7.2/10**
 <!-- /CHAPTER:04-across-town -->
