@@ -16,6 +16,7 @@ chapter_scores:
   05-arrival-first-look: 8.2
   06-drinks-double-meanings: 8.5
   07-leaving-the-crowd: 7.5
+  08-behind-locked-doors: 8.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -24,13 +25,14 @@ chapters_reviewed:
 - 05-arrival-first-look
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
-updated_at: '2026-12-20T16:20:36.591115+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
+- 08-behind-locked-doors
+updated_at: '2026-12-20T16:23:38.043633+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -208,3 +210,25 @@ The opening scene in the club is a strong hook, with Julian’s commanding prese
 
 **Score: 7.5/10**
 <!-- /CHAPTER:07-leaving-the-crowd -->
+
+<!-- CHAPTER:08-behind-locked-doors -->
+### Behind Locked Doors (`08-behind-locked-doors`)
+*Score:* **8.5/10** · *Updated:* 2026-12-20 16:23 UTC
+
+**What hooked you:**  
+The opening scene is a masterclass in sensual tension. The immediate physicality of Julian’s actions—pulling Tessa flush against him, the slow, deliberate undressing—creates a magnetic pull. The dialogue (“patience, darling,” “come for me, darling”) reinforces Julian’s Dom persona while keeping Tessa’s vulnerability intact. The pacing is tight, with each touch and kiss escalating desire without overloading the reader. The line *“I don’t have a condom”* is a bold, emotionally charged moment that adds trust and intimacy, elevating the scene beyond mere physicality.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- The second scene (bedroom transition) loses some momentum. The shift from the chaise lounge to the bedroom feels abrupt, with Julian’s dialogue (*“I could spend all night just looking at you”*) echoing clichés that dilute the unique voice of the West Midlands dialect. The repetition of physical descriptions (e.g., Julian’s shirt being “open at the collar” in both scenes) feels redundant and slightly artificial.  
+- The line *“You’re absolutely breathtaking”* is generic and lacks the visceral specificity that would make it feel fresh. The scene’s climax (*“I could get used to this”*) is emotionally resonant but could be tightened to avoid a slight sag in momentum.  
+
+**Character & UK voice authenticity:**  
+Julian’s voice aligns with his high-protocol Dom persona—measured, commanding, and slightly RP. However, the West Midlands dialect is underrepresented. For example, Julian’s line *“Patience, darling”* could be softened with regional inflections (e.g., *“Patience, love”* or *“Wait, luv”*). Tessa’s internal monologue (“I’m clean, and I trust you”) is modern and authentic, but her reactions to Julian’s touch could lean more into the West Midlands’ colloquial warmth (e.g., *“Aye, I’m clean”* or *“Trust you, Julian”*).  
+
+**Specific line/scene suggestions:**  
+- **Dialogue:** Replace *“I could spend all night just looking at you”* with *“I could lose myself in the way you look under this light, luv”* to inject regional flavor and specificity.  
+- **Pacing:** Smooth the transition from the chaise lounge to the bedroom by adding a moment of hesitation or sensory detail (e.g., *“The velvet cushions were cool against her back, but Julian’s heat was everywhere”*).  
+- **Redundancy:** Trim the repetition of Julian’s shirt description; focus instead on new details (e.g., *“The faint scent of his cologne lingered, mingling with the musk of their sweat”*).  
+
+**Score: 8.5/10**
+<!-- /CHAPTER:08-behind-locked-doors -->
