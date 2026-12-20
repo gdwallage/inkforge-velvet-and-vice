@@ -14,19 +14,21 @@ chapter_scores:
   03-getting-ready-in-marylebone: 6.8
   04-across-town: 6.5
   05-arrival-first-look: 7.2
+  06-drinks-double-meanings: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
 - 05-arrival-first-look
-updated_at: '2026-12-20T16:14:15.547842+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
+- 06-drinks-double-meanings
+updated_at: '2026-12-20T16:17:07.502683+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.2 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.2 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -171,3 +173,27 @@ The chapter opens with vivid sensory details (velvet curtain, polished floor, cl
 
 **Score: 7.2/10**
 <!-- /CHAPTER:05-arrival-first-look -->
+
+<!-- CHAPTER:06-drinks-double-meanings -->
+### Drinks & Double Meanings (`06-drinks-double-meanings`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:17 UTC
+
+**What Hooked Me:**  
+The chapter opens with a strong hook—Tessa and Julian’s initial meeting in a Soho bar, where their dialogue hints at mutual curiosity and a slow-burn tension. The West Midlands accent (Julian’s crisp, rounded vowels) feels authentic, and the dynamic between Tessa’s guarded curiosity and Julian’s confident charm creates immediate intrigue. The electricity of their handshake and the “rules” conversation (“I want more than just a one-night stand”) sets up a promising emotional core.  
+
+**Where Tension Dipped or Felt Artificial:**  
+- **Repetition of Dialogue:** The same exchange (“Tell me about yourself,” “I work in events planning,” “I’m in finance”) occurs verbatim twice, once in the first half and again near the end. This feels like a drafting error or misplaced scene, breaking immersion and diluting the build-up of tension.  
+- **Overly Smooth Dialogue:** The conversation lacks friction or subtext that might hint at deeper layers (e.g., Julian’s “business” in Canary Wharf could be a red flag, but it’s never explored). The dialogue leans too heavily on “dry wit” and “easy conversation,” which feels slightly AI-generated in its predictability.  
+
+**Character & UK Voice Authenticity:**  
+- **Tessa’s Voice:** Consistent with her established persona—observant, self-aware, and slightly guarded. Her references to “a bad breakup” and “fresh start” align with her character arc.  
+- **Julian’s West Midlands Accent:** The rounded vowels and “guilty as charged” line are well-executed, but his dialogue could use more regional idioms or cultural references (e.g., “Jewellery Quarter” is mentioned, but his personality could lean more into Birmingham-specific quirks).  
+
+**Specific Line/Scene Suggestions:**  
+1. **Avoid Repetition:** Cut the duplicated dialogue block (the “Tell me about yourself” exchange) to maintain pacing and avoid confusion.  
+2. **Add Subtext:** When Julian says, “I work in finance down in Canary Wharf,” hint at ambiguity (e.g., “business” could imply something more than just finance—drop subtle clues like “It’s not all spreadsheets and boardrooms, if that’s what you’re thinking”).  
+3. **Sensory Details:** Flesh out the bar’s atmosphere more—e.g., the scent of whiskey, the clink of glasses, or the way Julian’s fingers linger on Tessa’s palm during the handshake.  
+4. **Internal Conflict:** Show Tessa’s hesitation more clearly (e.g., “His grip was firm, but her mind raced—*was this a mistake?*”).  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:06-drinks-double-meanings -->
