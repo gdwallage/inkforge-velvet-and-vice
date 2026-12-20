@@ -15,6 +15,7 @@ chapter_scores:
   04-across-town: 7.2
   05-arrival-first-look: 8.2
   06-drinks-double-meanings: 7.5
+  07-leaving-the-crowd: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -22,13 +23,14 @@ chapters_reviewed:
 - 04-across-town
 - 05-arrival-first-look
 - 06-drinks-double-meanings
-updated_at: '2026-12-20T16:18:11.212226+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/06-drinks-double-meanings.md
+- 07-leaving-the-crowd
+updated_at: '2026-12-20T16:21:14.724821+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -179,3 +181,27 @@ The chapter opens with a compelling meet-cute in a Soho bar, using the warm, dim
 
 **Score: 7.5/10**
 <!-- /CHAPTER:06-drinks-double-meanings -->
+
+<!-- CHAPTER:07-leaving-the-crowd -->
+### Leaving the Crowd (`07-leaving-the-crowd`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:21 UTC
+
+**What hooked you:**  
+The opening scene is visually immersive, with vivid descriptions of the club’s atmosphere (sandalwood, leather, sweat) and the physicality of Tessa and Julian’s interaction. The tension is palpable in the first scene, with Julian’s commands and Tessa’s anticipation creating a slow-burn erotic rhythm. The pacing is tight, with sensory details (the cool air of the private room, the velvet of the chaise lounge) that ground the scene in realism.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2 (the alley/car transition):** The shift from the private room to the alley feels abrupt, with no clear reason for the abrupt change in setting. The dialogue in the car (“Drink,” “If you’ll have me”) lacks the same intensity as the first scene, softening the erotic tension into something more romantic than sensual.  
+- **Redundancy in dialogue:** Julian’s repetition of “Remember our rules” feels forced, as if the author is overemphasizing the power dynamic rather than letting it emerge naturally from their interactions.  
+- **AI clichés:** Phrases like “a shiver ran down her spine” and “the heat building inside her” are overused and detract from the grounded, visceral language the series demands.  
+
+**Character & UK voice authenticity (West Midlands focus):**  
+- **Julian’s voice:** His dialogue is overly formal and lacks the colloquial cadence expected in West Midlands speech. A Dom in this setting might use more direct, earthy language (e.g., “You’re not in charge here, Tessa” instead of “Undress”).  
+- **Tessa’s reactions:** Her internal monologue is passive (e.g., “She knew she had to be patient”) rather than active, which weakens her agency. A West Midlands voice might be more assertive or sassy in such moments.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1 (private room):** Replace “Remember our rules” with a more visceral command, such as “You’ll do what I say, or I’ll make you beg.” This aligns with the series’ focus on high-protocol Dom dynamics and avoids AI clichés.  
+2. **Scene 2 (car):** Add sensory friction—describe the rain as “slapping the cobblestones” or Tessa’s breath as “visible in the cold air” to heighten tension. Replace the tea scene with a more intense moment, such as Julian’s hand brushing her thigh under the car seat, forcing her to lean into him.  
+3. **Dialogue authenticity:** Infuse Julian’s lines with West Midlands idioms. For example, when he says “If you’ll have me,” rephrase to “You’ll take it, won’t you, love?” to reflect a more regional tone.  
+
+**Score: 7.5/10**
+<!-- /CHAPTER:07-leaving-the-crowd -->
