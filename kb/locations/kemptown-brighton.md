@@ -4,53 +4,35 @@ name: Kemptown (LGBTQ+ Quarter)
 parent_id: brighton
 location_type: District
 lighting_kelvin: 2400K (Neon & Velvet Bars)
-atmosphere: Kemptown after midnight smells of gin, sea salt, and warm skin. Fairy
-  lights and neon bounce off Regency bay windows along St James's Street while cabaret
-  cellars and leather-friendly cocktail bars keep the night humming until 3am.
-where_it_is: Kemptown, immediately east of Brighton Palace Pier along St James's Street,
-  Marine Parade, and the surrounding Regency squares.
-appearance: Narrow four-storey terraced townhouses with basement cabaret bars, velvet
-  banquettes, mirrored backrooms, and boutique guesthouses tucked down quiet side
-  streets.
-secrets_here: Pride and queer nightlife, sapphic flirtation with Camille Vance, backstage
-  cabaret dressing rooms, and loud, unhurried mornings in high-ceilinged seafront
-  rooms.
-travel_from_home: '87.5 km | Walk: N/A (18 min from Brighton Stn) | Cycle: 6 min from
-  Brighton Stn | Cab/Uber: 6-9 min cab from Brighton Stn (night 4-6 min cab) | Rail:
-  Train to Brighton Stn (55-60 min) + 18 min seafront walk / 6 min Uber'
+atmosphere: Kemptown after midnight is a sensory tapestry of gin, sea salt, and warm
+  skin. Fairy lights and neon spill across Regency bay windows on St James's Street,
+  casting a glow over cabaret cellars and leather-friendly cocktail bars that pulse
+  until 3am. The air hums with the low thrum of basslines, the clink of glasses, and
+  the murmur of whispered conversations in velvet-draped corners. By dawn, the district
+  exhales—high-ceilinged seafront rooms echo with the lingering laughter of revelers,
+  while morning light filters through heavy sash windows overlooking Marine Parade.
+where_it_is: Kemptown lies immediately east of Brighton Palace Pier, stretching along
+  St James's Street, Marine Parade, and the surrounding Regency squares. Its postcode
+  BN2 1 encompasses a labyrinth of narrow four-storey terraced townhouses, their facades
+  weathered by sea air and time, with basement cabaret bars, velvet banquettes, and
+  boutique guesthouses tucked into quiet side streets.
+appearance: 'The district''s architecture is a blend of Regency elegance and subversive
+  charm: narrow terraced townhouses with sash windows, mirrored backrooms, and boutique
+  guesthouses. Basements house dimly lit cabaret bars with velvet corner booths, while
+  upper floors boast high-ceilinged seafront rooms with open French balconies. By
+  day, the streets are quiet; by night, they transform into a kaleidoscope of neon
+  and fairy lights.'
+secrets_here: 'Kemptown is the heart of Brighton''s LGBTQ+ nightlife—a sanctuary for
+  queer culture, sapphic flirtations, and clandestine cabaret. Backstage dressing
+  rooms hold secrets of performers like Camille Vance, while leather-friendly bars
+  and boutique guesthouses cater to those seeking intimacy or escapade. The district''s
+  rhythm shifts with the tides: 2am-3am brings the crescendo of cabaret energy, while
+  dawn reveals the quiet aftermath of revelry in high-ceilinged rooms with sea views.'
+travel_from_home: '87.5 km from Tessa''s Marylebone flat. By foot: 18 minutes from
+  Brighton Station (seafront walk). By cycle: 6 minutes from Brighton Station (Lime/Santander).
+  By cab/Uber: 6-9 minutes (daytime), 4-6 minutes (late night). By rail: 55-60 minutes
+  to Brighton Station via Southern/Thameslink, then 18 minutes walk or 6-minute Uber
+  to Kemptown.'
 ---
 
-# Kemptown (LGBTQ+ Quarter)
-
-## Atmosphere & Sensory Palette
-Kemptown after midnight smells of gin, sea salt, and warm skin. Fairy lights and neon bounce off Regency bay windows along St James's Street while cabaret cellars and leather-friendly cocktail bars keep the night humming until 3am.
-
-## Location & Approach
-Kemptown, immediately east of Brighton Palace Pier along St James's Street, Marine Parade, and the surrounding Regency squares.
-
-## Architectural & Material Details
-Narrow four-storey terraced townhouses with basement cabaret bars, velvet banquettes, mirrored backrooms, and boutique guesthouses tucked down quiet side streets.
-
-## After-Hours & Story Hooks
-Pride and queer nightlife, sapphic flirtation with Camille Vance, backstage cabaret dressing rooms, and loud, unhurried mornings in high-ceilinged seafront rooms.
-
-## Spatial Notes, Props & Sightlines
-- **Key Props:** Velvet corner booths, basement stage curtains, heavy sash windows overlooking Marine Parade.
-- **Lighting:** 2400K warm amber bulbs mixed with magenta and cyan neon spill.
-## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
-- **Straight/Route Distance:** 87.5 km
-- **On Foot:** N/A (18 min from Brighton Stn)
-- **Cycle (Lime / Santander):** 6 min from Brighton Stn
-- **Uber / Black Cab:** 6-9 min cab from Brighton Stn (daytime) · 4-6 min cab (late night)
-- **Tube / Elizabeth Line / Rail:** Train to Brighton Stn (55-60 min) + 18 min seafront walk / 6 min Uber
-
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** BN2 1 (St James's St & Marine Parade)
-- **Nearest Stations & Drop-Offs:** 18 min seafront walk or 6 min cab from Brighton Station
-- **Surrounding Streetscape:** Brighton's historic LGBTQ+ quarter packed with cabaret cellars, leather/kink bars, Georgian guesthouses, and seafront suites.
-- **Time-of-Day Rhythm & Acoustics:** Warm amber lamps + neon spill; 2am-3am cabaret energy; open French balcony doors.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+Kemptown's essence is a collision of history and hedonism. By day, its Regency terraces and boutique guesthouses exude quiet sophistication, their narrow streets lined with Georgian guesthouses and seafront suites. By night, the district becomes a labyrinth of velvet booths, basement cabaret stages, and leather bars where the air is thick with gin and possibility. The scent of saltwater mingles with the heady perfume of leather and jasmine, while neon signs flicker against the dark. Key props—stage curtains, sash windows, and heavy velvet—anchor the scene, their textures and lighting (2400K amber bulbs mingling with magenta and cyan neon) creating a chiaroscuro of intimacy and spectacle. The district's rhythm is dictated by the tides: 2am-3am sees cabaret crowds spilling into the streets, while dawn brings the hush of open French balconies and the lingering echo of laughter in high-ceilinged rooms. Travel here is a ritual—whether a 6-minute Uber from Brighton Station or a 18-minute seafront walk, the journey is as much part of the experience as the destination itself.

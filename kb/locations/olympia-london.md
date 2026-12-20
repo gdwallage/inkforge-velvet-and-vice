@@ -4,50 +4,31 @@ name: Olympia London
 parent_id: west-london
 location_type: Venue
 lighting_kelvin: 3800K (Barrel-Vaulted Glass & Stage)
-atmosphere: Sunlight pouring through Victorian barrel-vaulted glass onto catwalks,
-  boudoir photography booths, and adult lifestyle / erotica expos where Tessa promotes
-  shows and knows every backstage door.
-where_it_is: Olympia London, Hammersmith Road, W14 (Kensington Olympia).
-appearance: Iconic 1886 iron-and-glass barrel-vaulted exhibition hall with upper galleries,
-  backstage model dressing rooms, and press lounges.
-secrets_here: Fashion-week backstage quickies, Theo Bellamy's boudoir photography
-  booths, and erotica/lifestyle expo VIP after-parties.
-travel_from_home: '5.8 km | Walk: N/A (72 min) | Cycle: 22 min cycle | Cab/Uber: 22-32
-  min Uber/Cab (night 14-18 min late-night) | Rail: Bond St -> Shepherd''s Bush (Central,
-  11 min) + Overground 1 stop'
+atmosphere: Sunlight filters through the 1886 iron-and-glass barrel-vaulted ceiling,
+  casting golden-hour warmth over catwalks, Theo Bellamy’s boudoir photography booths,
+  and the velvet-rope VIP zones where Tessa navigates erotica expos. The air hums
+  with the scent of fresh linen, model hairspray, and the faint metallic tang of backstage
+  quickies during fashion week. Upper galleries overlook the Grand Hall, where 2700K
+  interior lighting contrasts with autumn rain-slicked tarmac outside, and spring/summer
+  opens rooftop terraces to the Thames.
+where_it_is: Olympia London, Hammersmith Road, W14 (Kensington Olympia)
+appearance: An iconic Grade II* listed iron-and-glass exhibition hall, its Victorian
+  barrel-vaulted structure housing upper galleries, backstage model dressing rooms,
+  and press lounges. Black pipe-and-drape booths line the perimeter, while vanity
+  bulb mirrors and garment racks clutter the corridors behind velvet ropes.
+secrets_here: Fashion-week backstage trysts, Theo Bellamy’s boudoir photography booths
+  (where Tessa’s promo shows are staged), and VIP after-parties at erotica expos that
+  spill into the Kemptown queer scene.
+travel_from_home: 5.8 km from Tessa’s Marylebone flat. 22-minute cycle via Lime/Santander
+  bikes; 22–32-minute Uber/Cab (14–18 minutes late-night). Bond St to Shepherd’s Bush
+  (Central line, 11 minutes) + 1 Overground stop. Avoid walking (72 minutes) unless
+  errands demand it.
 ---
 
-# Olympia London
+Olympia London is a cathedral of desire, its 1886 iron-and-glass barrel-vaulted ceiling a relic of Victorian engineering repurposed for modern decadence. Sunlight slants through the latticework, illuminating catwalks where models preen under 3800K lighting, and Theo Bellamy’s boudoir photography booths—Tessa’s haunt during fashion week—where velvet ropes demarcate VIP zones. The air smells of wool coats in autumn, fresh linen in spring, and the ever-present tang of backstage encounters: quickies in the shadow of garment racks, whispered deals in press lounges, and the electric charge of erotica expos that bleed into Kemptown’s after-hours scene.
 
-## Atmosphere & Sensory Palette
-Sunlight pouring through Victorian barrel-vaulted glass onto catwalks, boudoir photography booths, and adult lifestyle / erotica expos where Tessa promotes shows and knows every backstage door.
+Nestled on Hammersmith Road, W14, the venue’s Grade II* Grand Hall hosts everything from lingerie showcases to bondage art installations. Backstage, black pipe-and-drape booths and vanity mirrors reflect Tessa’s calculated movements as she navigates promo shows, her heels clicking against the ironwork floors. The surrounding streetscape—Kensington Olympia Overground station, Hammersmith’s foggy alleys—frame the building’s dual identity: a historic landmark and a modern playground for the body-positive elite.
 
-## Location & Approach
-Olympia London, Hammersmith Road, W14 (Kensington Olympia).
+Traveling from Tessa’s Marylebone flat, the journey is a ritual. By day, she cycles 22 minutes via Santander bikes, avoiding the 72-minute walk. By night, Uber/Cab whisks her there in 22–32 minutes (14–18 late-night). The Elizabeth line from Bond St to Shepherd’s Bush (Central line, 11 minutes) + 1 Overground stop is the route for Canary Wharf clients. Seasons dictate the rhythm: autumn brings rain-slicked tarmac and 2700K interior warmth; spring/summer opens rooftop terraces to the Thames, where Tessa’s after-parties spill into Brighton’s 55-minute train ride.
 
-## Architectural & Material Details
-Iconic 1886 iron-and-glass barrel-vaulted exhibition hall with upper galleries, backstage model dressing rooms, and press lounges.
-
-## After-Hours & Story Hooks
-Fashion-week backstage quickies, Theo Bellamy's boudoir photography booths, and erotica/lifestyle expo VIP after-parties.
-
-## Spatial Notes, Props & Sightlines
-- **Props:** Backstage garment racks, vanity bulb mirrors, black pipe-and-drape VIP booths, and velvet ropes.
-- **Energy:** Voyeuristic, creative, unapologetically body-positive.
-## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
-- **Straight/Route Distance:** 5.8 km
-- **On Foot:** N/A (72 min)
-- **Cycle (Lime / Santander):** 22 min cycle
-- **Uber / Black Cab:** 22-32 min Uber/Cab (daytime) · 14-18 min late-night (late night)
-- **Tube / Elizabeth Line / Rail:** Bond St -> Shepherd's Bush (Central, 11 min) + Overground 1 stop
-
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** W14 8UX (Hammersmith Rd, West Kensington)
-- **Nearest Stations & Drop-Offs:** Kensington (Olympia) Overground, Hammersmith, Shepherd's Bush
-- **Surrounding Streetscape:** Grade II* Victorian barrel-vaulted iron-and-glass Grand Hall hosting fashion weeks, photography expos, and adult lifestyle/erotica shows.
-- **Time-of-Day Rhythm & Acoustics:** Daylight streaming through ironwork onto catwalks and curtained backstage/VIP booths.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+Continuity is key. Tessa’s heels always signal a black cab/Uber after dark; daytime errands demand Lime bikes. Licensing hours are sacred: standard pubs close at 11pm, but Kemptown’s cabaret bars linger until 3am. Weather is non-negotiable—wool coats in winter, open balconies in summer. The venue’s secrets are etched into its DNA: fashion-week trysts behind velvet ropes, Theo Bellamy’s booths, and VIP after-parties that blur the line between expo and escapade. Every detail, from the ironwork to the rain-slicked tarmac, is a character in Tessa’s story.

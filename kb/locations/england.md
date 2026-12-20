@@ -18,30 +18,8 @@ secrets_here: Cross-country First-Class rail escapes, coastal hotel weekends, an
   cab routes, and geography).
 ---
 
-# England
+England is a sovereign setting where the past and present collide in a tapestry of contrasts. From the rain-slicked tarmac of London's theatre districts to the salt-sharp breeze of Brighton's coastal promenades, the landscape is defined by its duality — the warmth of Georgian stone under late afternoon sun, the cool precision of modern glass towers, and the ever-present whisper of the sea just an hour's journey south. The country's geography is anchored by Greater London, with the fast rail corridor stretching south to Brighton & Hove, where Regency stucco crescents meet the unmarked brass-numbered doors of private townhouses hidden behind Victorian iron train sheds and Portland stone avenues.
 
-## Atmosphere & Sensory Palette
-A damp, electric island of contrast — Georgian stone warmed by late afternoon sun, rain-slicked tarmac outside theatre doors, and the salt-sharp breeze of the Sussex coast less than an hour south of the capital. Everywhere Tessa moves, old-world discretion rubs shoulders with modern glass luxury.
+The spatial rhythm of England is dictated by its transit spines: Victoria, Waterloo, King's Cross, Euston, and Paddington form the arteries connecting central London to Brighton, Heathrow, and European hops. By day, Tessa navigates the city on foot or Lime bike, her heels clicking against cobblestones and polished parquet. By night, black cabs and Uber pickups become her preferred mode, their warm leather seats a contrast to the rain-soaked wool coats of autumn evenings. The sensory signature of the country is unmistakable — espresso and single malt mingling in Soho's dimly lit bars, the briny air of coastal balconies at dawn, and the hum of the Elizabeth line carrying her from Bond Street to Canary Wharf in 13 minutes.
 
-## Location & Approach
-Sovereign setting of England, anchored by Greater London and the fast rail corridor south to Brighton & Hove on the East Sussex coast.
-
-## Architectural & Material Details
-A dense network of Victorian iron train sheds, Portland stone avenues, glass financial towers, Regency stucco crescents, and discreet private townhouses behind unmarked brass-numbered doors.
-
-## After-Hours & Story Hooks
-Cross-country First-Class rail escapes, coastal hotel weekends, and strict UK adult realism (contemporary British English, authentic licensing hours, cab routes, and geography).
-
-## Spatial Notes, Props & Sightlines
-- **Transit Spine:** Victoria, Waterloo, King's Cross, Euston, and Paddington tie central London directly to Brighton, Heathrow, and European hops.
-- **Sensory Signature:** Rain on wool coats, espresso and single malt, warm leather cab seats, and salt air on coastal balconies.
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** UK
-- **Nearest Stations & Drop-Offs:** National Rail, Heathrow (LHR), London City (LCY)
-- **Surrounding Streetscape:** Sovereign English setting anchoring British English, UK licensing laws, Sterling currency, and London-to-Brighton geography.
-- **Time-of-Day Rhythm & Acoustics:** Authentic seasons, rail timetables, and contemporary UK urban/coastal texture.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+Storytelling here is bound by the authenticity of UK realism: pubs close at 11pm, but Kemptown's cabaret bars stay open until 3am. Seasonal shifts dictate the narrative texture — winter brings 2700K interior lighting and the scent of wool coats, while summer opens rooftop terraces and riverside boardwalks. Every journey respects the geography: a Lime bike ride to the Thames, a First-Class rail escape to ExCeL, or a black cab ride along Chiltern Street's side streets. The secrets of England lie in its contrasts — the discreet luxury of a private townhouse, the thrill of a cross-country rail journey, and the unspoken rules of a society where discretion and desire coexist in perfect balance.

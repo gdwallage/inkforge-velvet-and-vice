@@ -18,37 +18,10 @@ travel_from_home: '1.2 km | Walk: 15 min walk | Cycle: 6 min cycle | Cab/Uber: 8
   lines'
 ---
 
-# The West End
+The West End pulses with a rhythm that shifts like a metronome between public spectacle and private intrigue. By 7pm, the district transforms — Edwardian theatres glow with golden marquee lights, their gilded canopies casting long shadows over narrow brick alleys and Georgian townhouse clubs. The air hums with the clatter of stilettos on cobblestones, the scent of roasted chestnuts mingling with the faint tang of champagne from velvet-draped doorways. Just beyond the neon-lit crowds, hidden corridors whisper with the promise of private theatre boxes and VIP hospitality, their discreet doors clicking open to worlds unseen.
 
-## Atmosphere & Sensory Palette
-Between 7pm and 1am the West End feels charged like a live wire — theatregoers in silk and wool, warm roasted-nut carts on the kerb, and quiet side streets just twenty yards from the crowds where private club doors open with a soft click.
+Navigating this district feels like walking a tightrope between eras: flagship stone arcades house flagship boutiques, while shadowy cut-throughs lead to Soho's clandestine corners. The geography is a grid of theatrical energy — a 15-minute walk from Tessa's Marylebone flat, but a universe away in atmosphere. By night, the West End becomes a labyrinth of contrasts: the roar of a packed theatre crowd gives way to the hush of a private club's velvet-lined hallway, where the scent of cashmere coats lingers beside the metallic bite of rain-slicked tarmac.
 
-## Location & Approach
-Central London's West End — bounded by Oxford Street, Regent Street, Piccadilly, and Covent Garden / Shaftesbury Avenue.
+Travel here is as much a ritual as the district itself. By day, a 6-minute cycle on a Lime bike weaves through traffic; by night, an Uber arrives in 8-14 minutes, its driver navigating the chaos of Oxford Street's late-night revelry. The Elizabeth line offers a faster route to Canary Wharf, while the Night Tube's Friday/Saturday runs ensure no one is stranded after a post-show rendezvous. Seasonal shifts dictate the pace — autumn brings wool coats and 2700K interior lighting, while summer opens rooftop terraces and Brighton balcony doors, their views framed by the River Thames.
 
-## Architectural & Material Details
-Edwardian stone theatres with gilded canopies, narrow brick cut-throughs, Georgian townhouse clubs, and flagship stone shopping arcades.
-
-## After-Hours & Story Hooks
-Post-show adrenaline, private theatre boxes, discreet Soho and Mayfair hotel suites, and backstage VIP hospitality.
-
-## Spatial Notes, Props & Sightlines
-- **Transitions:** Thirty seconds from crowded neon pavement into dead-quiet velvet-lined corridors.
-- **Wardrobe & Scent:** Cashmere coats, Dior/Tom Ford, champagne and rain.
-## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
-- **Straight/Route Distance:** 1.2 km
-- **On Foot:** 15 min walk
-- **Cycle (Lime / Santander):** 6 min cycle
-- **Uber / Black Cab:** 8-14 min Uber/Cab (daytime) · 5-7 min late-night (late night)
-- **Tube / Elizabeth Line / Rail:** Bakerloo / Central / Jubilee / Elizabeth lines
-
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** W1 / WC2
-- **Nearest Stations & Drop-Offs:** Oxford Circus, Bond Street, Piccadilly Circus, Tottenham Ct Rd
-- **Surrounding Streetscape:** Overarching central entertainment, retail, agency, and private-club district.
-- **Time-of-Day Rhythm & Acoustics:** Walkable 5-15 min grid between every West End venue; Night Tube Fri/Sat.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+Every detail is a story hook: the thirty-second transition from crowded pavement to dead-quiet corridor, the scent of Dior mingling with champagne, the way a black cab's engine hums as it idles outside a Mayfair suite. The West End is not just a place — it's a living, breathing narrative, its secrets etched into every stone and shadow.

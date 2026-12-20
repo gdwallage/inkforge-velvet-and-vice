@@ -3,13 +3,21 @@ id: transit-and-distance-matrix
 name: London & Brighton Transit & Distance Matrix
 parent_id: london
 location_type: Reference
-atmosphere: Operational London & Brighton transit spine — real walking, cycling, black
-  cab, Uber, Tube, Elizabeth line, and rail timings.
-secrets_here: 'Zero continuity drift across all 80 novellas: every arrival, cab ride,
-  and Brighton escape matches real UK distances.'
+atmosphere: 'The lifeblood of Tessa''s narratives: a meticulously mapped operational
+  spine of London and Brighton, where every cab ride, Tube transfer, and Brighton
+  escape is anchored to real-world distances, walking times, and transit networks.
+  From the cobbled alleys of Marylebone to the seafront glow of Kemptown, this matrix
+  ensures every story''s geography feels lived-in, precise, and unbroken across 80
+  novellas.'
+secrets_here: Zero continuity drift is enforced through hyper-specific anchoring—every
+  destination, cab fare, Tube route, and Brighton train schedule aligns with real
+  UK distances and transit times. The matrix guarantees that Tessa's movements from
+  her W1 flat to Canary Wharf, ExCeL, or Kemptown are etched with the same realism
+  as her walk to Soho or cycle to Bond Street, creating a seamless, immersive London/Brighton
+  backdrop.
 ---
 
-# London & Brighton Transit & Distance Matrix (Anti-Drift Reference)
+## London & Brighton Transit & Distance Matrix (Anti-Drift Reference)
 
 All distances and travel times below are anchored to **Tessa's Home Base (Chiltern Street, Marylebone, W1)** so there is zero continuity drift across all 80 stories.
 

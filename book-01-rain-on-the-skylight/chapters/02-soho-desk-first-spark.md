@@ -50,160 +50,244 @@ As he speaks, I can't help but lean in closer, drawn to him like a moth to a fla
 
 He leans in, his lips brushing against my ear as he speaks. "Let's just say I have some ideas for how to make the most of our Sunday night."
 
-I feel a jolt of excitement at his words, my heart racing as I imagine what the night might hold. But before I can respond, the bartender appears, and I order a glass of red wine, wanting something to steady my nerves.
+His words send a thrill through me, and I feel a rush of heat between my thighs. This man knows exactly what to say to get me going, and I can't wait to see where the night takes us.
 
-As we clink glasses, I can't help but wonder what this man has in store for me. But one thing's for sure—I'm ready to find out. With a mischievous grin, I raise my glass to his, ready to toast the start of our mysterious adventure.
+"I'm all yours," I whisper back, my voice hoarse with desire.
 
-"To new beginnings," I say, feeling the weight of the words as they leave my lips.
+He smiles, his eyes sparkling with mischief. "Then let's not waste any more time."
 
-He smiles back at me, his eyes never leaving mine. "To new beginnings," he echoes, and I know that this is just the beginning of something special.
+As he stands up from his stool, I follow suit, ready to leave this dimly lit bar and explore whatever secrets the night has in store for us.
 
-As we talk and laugh over our drinks, I feel a sense of ease wash over me. It's like we've known each other for years, despite only just meeting. He tells me about his work as an art dealer in Mayfair, and I share stories from my own world of luxury event promotion. We find ourselves drawn into a lively debate about the merits of contemporary versus classical art, our conversation flowing easily as the wine keeps coming.
+We step out into the cool evening air, and he takes my hand, leading me down a quiet side street. The streets of Soho are always alive with energy—music spilling out from clubs, the sound of laughter echoing off the cobblestones—but tonight, it feels like we have the city to ourselves.
 
-But as the night wears on, I can feel the tension building between us. It's as if the very air around us is charged with electricity, and every touch, every glance, only serves to heighten my desire.
+As we walk, I feel his thumb trace lazy circles on my palm, sending shivers up and down my spine. We don't speak much—there's no need for words when our bodies are doing all the talking—but the silence between us is comfortable, filled with a sense of anticipation and excitement.
 
-Finally, when the bar is about to close, he leans in close, his hand resting on my thigh. "What do you say we take this somewhere more private?" he suggests, his voice low and full of promise.
+Finally, he stops in front of an unassuming door, tucked away in a small alcove. He pulls out a key and unlocks it, pushing the door open to reveal a set of narrow stairs leading down into darkness.
 
-I feel a thrill run through me at his words, and I know there's only one answer I can give. "I thought you'd never ask," I reply with a smile, standing up from my stool and taking his hand in mine.
+"After you," he says, gesturing for me to go first.
 
-As we step out into the cool Soho night, I can't help but feel like I'm walking on air. With this mysterious man by my side, anything feels possible—and tonight, I'm ready to see where our adventure will take us.
+I take a deep breath and step inside, my heart pounding in my chest. As I descend the stairs, I can hear his footsteps behind me, steady and sure, guiding us down into the unknown.
 
-We walk in comfortable silence for a few blocks, his hand still firmly clasped in mine. When we reach his building, he leads me inside, and as the elevator doors close behind us, I feel a sense of anticipation like never before.
+When we reach the bottom of the stairs, I'm struck by how different this space is from the bar above. It's a small, intimate room with low lighting and plush furnishings—perfect for a secret rendezvous.
 
-When we step into his apartment, I'm struck by how much it reflects him—clean lines, rich colors, and a sense of quiet confidence that permeates every corner. He pours us each a glass of wine, and we sit together on the plush sofa, the city lights twinkling outside the window.
+He closes the door behind him and locks it, ensuring our privacy. Then he turns to face me, his eyes roaming over my body like a physical caress.
 
-"I have to admit," he says, his voice soft in the dim light, "I've been wanting to meet you for a long time."
+"You're even more beautiful than I imagined," he says, his voice low and hungry.
 
-I raise an eyebrow, surprised by his admission. "Really? Why's that?"
+I feel my cheeks flush at his words, but I can't help the grin that spreads across my face. "And you're just as mysterious as your email promised."
 
-He smiles, taking my hand in his and tracing circles on my palm with his thumb. "Because I have a feeling you're someone who knows exactly what she wants—and isn't afraid to go after it."
+He chuckles, taking a step closer to me. "Mysterious is my middle name. Now, how about we put that to good use?"
 
-I feel a shiver run down my spine at his words, knowing he's right. And as I lean in closer, ready to kiss him for the first time, I can't help but wonder if this is just the beginning of something truly special.
+As he speaks, he reaches out and cups my face with his hands, bringing his lips down to mine in a kiss that steals the breath from my lungs.
 
-Because in this moment, with this man, I feel like anything is possible—and tonight, I'm ready to see where our journey will take us. With a heart full of hope and anticipation, I close the distance between us, ready to discover what secrets the night still holds.
+His mouth tastes like whiskey and sin, and I can feel his tongue dance with mine as our kiss deepens. My hands find their way into his hair, pulling him closer as I pour all of my desire into this moment.
 
-As I press my lips to his, I feel a spark ignite deep within me, a fire that seems to consume every part of my being. His mouth is soft yet firm, moving against mine with a hunger that matches my own.
+When we finally break apart, we're both breathing heavily, our eyes dark with need.
 
-We kiss for what feels like an eternity, our hands exploring each other's bodies as if we're trying to memorize every inch. He runs his fingers through my hair, tugging gently on the strands and sending shivers down my spine. I trace the line of his jaw, feeling the rough stubble beneath my fingertips.
+"That was just the beginning," he promises, his thumb tracing my lower lip. "I'm going to show you a night that will make you forget everything else."
 
-When we finally break apart, gasping for air, I can see the same desire burning in his eyes that I know must be reflected in my own. He stands up, pulling me with him, and leads me towards the bedroom.
+I swallow hard, my throat dry with anticipation. "I can't wait."
 
-As we cross the threshold, he turns to face me, his hands coming to rest on my hips. "Are you sure about this?" he asks, his voice a low rumble that vibrates through me.
+With a wicked grin, he takes my hand and leads me over to the plush sofa in the center of the room.
 
-I nod, not trusting myself to speak. The truth is, I've never been more certain of anything in my life. This man, this moment—it all feels like fate.
+As I sink down onto the soft cushions, he kneels between my legs, his hands resting on my thighs.
 
-He smiles, and with a swift movement, he pulls me into his arms, our bodies pressing together as if they were made for each other. We kiss again, deeper and more passionate than before, our hands roaming freely over each other's backs and shoulders.
+"Close your eyes," he instructs, his voice a low rumble. "Let's see how well you can trust me."
 
-When we finally pull apart, gasping for air, I can feel the heat of his desire through the thin fabric of my dress. He takes a step back, his eyes never leaving mine as he slowly begins to unbutton his shirt.
+I do as he says, closing my eyes and trusting him completely. And as I sit there in the darkness, waiting for what comes next, I can't help but think that this is exactly what I needed—a night of mystery and desire to shake up my ordinary Sunday routine.
 
-I watch him, mesmerized, as he reveals inch after inch of smooth, tanned skin. My mouth goes dry, and I have to remind myself to breathe.
+But little did I know just how much this night was going to change everything...
 
-When he's finally standing before me in nothing but his pants, he reaches out, his fingers hooking under the straps of my dress. "May I?" he asks, his voice barely above a whisper.
+**Scene 2 (Expanded & Grounded)**
 
-I nod, unable to speak, and let him slowly slide the dress down over my shoulders, revealing my black lace bra beneath. His eyes darken with desire as he takes in the sight of me, and I feel a surge of power at the effect I have on him.
+The Soho bar's hum is a low murmur, like the city itself holding its breath. The lighting here is intimate—warm golden bulbs casting long shadows across polished mahogany tables, each one set with an amber-hued whisky glass and a single, perfect ice cube. I'm tucked into our banquette, our knees touching beneath the table, when he speaks again.
 
-He reaches out, his fingers tracing the edge of my bra, and I gasp at the sensation of his touch. He leans in, pressing a soft kiss to my collarbone, and I arch into him, desperate for more.
+"Ever been to a gallery opening where you felt like you were the only ones there?" His voice is smooth, velvety, with just a hint of an accent that places him somewhere between Mayfair and Marble Arch. I imagine him in his gallery—the hushed tones of art appreciation, the subtle click of heels on polished concrete.
 
-With deft hands, he unclasps my bra, letting it fall to the floor. He takes a step back, drinking in the sight of me, and I feel a blush creeping up my neck at his intense gaze.
+"No," I admit, "but I've always wanted to." My own voice is quieter here than it is back at Wren & Co., as if the bar's dim lighting has muted my edges. "I'm usually elbows-deep in VIP hospitality by seven."
 
-"Perfect," he murmurs, and I feel like the most beautiful woman in the world under his scrutiny.
+He smiles, a slow curve of his lips that makes me want to lean in closer. "Well, then," he says, "maybe you'd like to see what happens when the lights go out and it's just... us."
 
-He reaches out, his hands cupping my breasts, and I moan at the sensation of his skin against mine. He teases and torments me with his touch, until I'm writhing beneath him, desperate for release.
+Before I can respond, the bartender appears at our table, his eyes flicking between us, assessing. I order a glass of red wine—something to steady my nerves, but also because the deep plum of it matches the plush upholstery, the dark wood, the night outside.
 
-But he seems to know exactly what I need, and when he finally lowers his mouth to my breast, I cry out in pleasure, my hands fisting in his hair as he lavishes attention on me.
+As we raise our glasses, clinking them together with a soft chime, I feel a jolt of excitement at his words. But before I can respond, he continues, "I have something planned—for us."
 
-We move to the bed, our bodies twining together like two halves of a whole. He strips off his pants, and I drink in the sight of him, my eyes widening at the evidence of his desire for me.
+I raise an eyebrow, intrigued. "Oh, really?"
 
-He leans down, kissing me deeply, and I can taste myself on his lips. It's the most erotic thing I've ever experienced, and I feel myself growing wetter by the second.
+He nods, leaning back against the banquette. "A little experiment in exhibitionism," he says, his voice barely above a whisper. "If you're game, that is."
 
-When he finally enters me, it's like coming home. We move together as one, our bodies perfectly in sync, each thrust bringing us closer to the edge.
+My heart races at the word 'exhibitionism.' I've heard whispers of it from Camille—of velvet-lined boxes at Velvet, of the thrill of being watched—but I've never tasted it myself. And here, in this dimly lit Soho bar, with this man whose name I still don't know, I feel a sudden urge to dive in.
 
-I wrap my legs around him, urging him deeper, and he obliges with a low groan. Our hips move in perfect harmony, the room filling with the sounds of our moans and the slap of skin against skin.
+"I'm game," I say, my voice steady despite the butterflies in my stomach.
 
-It's not long before I feel the first stirrings of my orgasm, building deep within me like a storm on the horizon. He must sense it too, because he quickens his pace, driving into me with an urgency that matches my own.
+He smiles, but there's a seriousness behind his eyes. "It's not just about tonight," he says. "It's about trust. About understanding that we're in this together—and that you're safe with me."
 
-And then, with a cry that echoes off the walls, I'm coming apart in his arms, my body shaking with the force of my release. He follows me over the edge, his own orgasm claiming him as he buries himself deep inside me.
+I nod, feeling a warmth spread through me at his words. I've never been one for casual encounters—I'm too curious, too hungry for connection—but there's something about the way he's speaking that makes me feel seen, understood.
 
-We collapse together, our bodies slick with sweat and our hearts pounding in unison. He rolls onto his back, pulling me with him so that I'm lying on top of him, my head resting on his chest.
+He leans in closer, his voice dropping to a low rumble. "There's a gallery opening tomorrow night in Mayfair," he says. "Exclusively for members of the Art Society. I have two tickets. What do you say we make an evening of it?"
 
-We lie like that for a long time, neither of us saying a word. The only sounds are the soft rustle of sheets and the distant hum of traffic outside.
+I picture it—the hushed tones, the champagne flutes, the slow dance of bodies through the rooms. And then, afterwards... the thrill of being watched, of knowing that others are seeing our desire, our connection.
 
-Finally, he speaks, his voice a low rumble beneath me. "That was... incredible."
+"Alright," I say, feeling a sense of anticipation building within me—as if the very air around us is charged with possibility. "But on one condition."
 
-I smile, tracing lazy patterns on his chest with my fingertips. "It really was," I agree, feeling a sense of contentment wash over me.
+He raises an eyebrow. "Oh?"
 
-He tilts my chin up, kissing me softly before pulling back to look into my eyes. "So, what do you say we get some sleep and see where this night takes us in the morning?"
+"I want to know your name."
 
-I nod, feeling a flutter of excitement at the thought of waking up in his arms. "I'd like that," I reply, snuggling closer to him as he pulls the covers over us.
+He laughs softly, leaning back against the banquette. "Fair enough," he says. "I'm Marcus Sterling."
 
-As I drift off to sleep, I can't help but feel like I'm exactly where I'm meant to be. This man, this night—it all feels like a dream come true. And as I close my eyes, I know that whatever tomorrow holds, it's going to be an adventure I won't soon forget.
+"Tessa Wren," I reply, feeling a sense of relief at finally knowing his name.
 
-Because in this moment, with this mysterious stranger by my side, anything seems possible—and I'm ready to discover what secrets the night still holds. With a heart full of hope and anticipation, I let sleep claim me, knowing that when I wake up, the real adventure will only just be beginning.
+As we continue talking, laughing over our drinks, I realize that this isn't just about tonight—or even tomorrow night. This is about something deeper, something that feels like the start of something special.
 
-As I drift off to sleep in his arms, I can't help but wonder what the morning will bring. Will we wake up tangled together, our bodies still humming with the afterglow of our passion? Or will he be gone, leaving me alone in this strange bed, wondering if last night was nothing more than a beautiful dream?
+Because in this moment, with Marcus Sterling, I feel like anything is possible—and tonight, as we raise our glasses once more and toast the night ahead, I know that whatever happens next, it's going to be a Sunday night I'll never forget.
 
-But for now, I push those thoughts aside and let myself sink into the warmth and comfort of his embrace. I know that whatever tomorrow holds, I'll face it with him by my side—and that's enough to give me peace.
+The sun was just beginning to set when I stepped out of the cab and onto the pavement outside the agency on Wardour Street. The air was thick with the scent of exhaust fumes and something else... a hint of jasmine, maybe? It was a strange juxtaposition that made me feel both at home and slightly off-kilter.
 
-When I wake up, the first thing I notice is the soft, warm light filtering through the curtains. It's later than I'm used to waking up on a Sunday morning, but I don't feel any urgency to rush out of bed. Instead, I stretch languidly, my body feeling deliciously sore and well-loved.
+I took a deep breath, steeling myself for the evening ahead. I'd been working on a particularly challenging pitch all day, and my mind was still buzzing with ideas and possibilities. But as I pushed open the door to the agency and stepped inside, all of that faded away in an instant.
 
-As if sensing my wakefulness, he stirs beside me, his arm tightening around my waist. "Good morning," he murmurs, pressing a soft kiss to my shoulder.
+The office was alive with activity—people rushing around, phones ringing, printers spitting out reams of paper. It was a scene I'd become accustomed to over the past few years, but tonight it felt different somehow. More electric, more charged.
 
-I roll over to face him, smiling at the sight of his sleep-rumpled hair and the faint stubble on his jaw. "Morning," I reply, leaning in to kiss him properly.
+I made my way through the maze of desks and cubicles, nodding greetings to familiar faces as I went. When I finally reached my own desk, I found myself face-to-face with a man I didn't recognize.
 
-We take our time exploring each other's mouths, hands roaming freely as we reacquaint ourselves with the feel of each other's bodies. When we finally break apart, gasping for air, he grins at me, a wicked glint in his eye.
+He was tall, with broad shoulders and a chiseled jawline that could have been carved from stone. His eyes were a deep, rich brown, framed by lashes so long they almost looked like they belonged to someone else.
 
-"How about I make us some breakfast while you get ready?" he suggests, running a hand through my hair.
+"Tessa Wren?" he asked, his voice low and smooth as silk. It sent shivers down my spine.
 
-I nod, feeling a thrill of excitement at the thought of getting to stay a little longer. "That sounds perfect," I reply, already looking forward to seeing what he can do in the kitchen.
+I nodded, unable to speak for a moment. "That's me," I finally managed to get out. "And you are...?"
 
-He kisses me one more time before slipping out of bed and pulling on a pair of lounge pants. I watch him go, admiring the way his muscles move beneath his skin, and feel a rush of desire all over again.
+He smiled then, and it was like the sun coming out from behind a cloud. "Callum Reid," he said, holding out his hand for me to shake. His grip was firm but not too tight, and there was something about the way he held himself that made me feel safe and secure.
 
-But for now, I push those thoughts aside and make my way to the bathroom, eager to freshen up before breakfast. As I wash my face and brush my teeth, I can't help but marvel at how different this morning feels from any other Sunday I've had in recent memory.
+"I'm here for the pitch meeting," he continued, gesturing to a room off to one side of the office. "I heard you were leading it."
 
-When I emerge from the bathroom, the smell of coffee and something sweet fills the air, making my mouth water. He's standing at the stove, his back to me as he flips pancakes on a griddle.
+I felt a rush of pride at his words, but also a sense of trepidation. This man clearly had high expectations, and I didn't want to disappoint him.
 
-I lean against the doorway, watching him work, and feel a sense of contentment wash over me. There's something incredibly domestic about this moment, and I find myself hoping that we can have many more like it in the future.
+Taking a deep breath, I straightened my spine and held out my hand as well. "It's nice to meet you, Callum," I said, trying to sound confident even though my heart was pounding in my chest. "I'm looking forward to working with you."
 
-He turns around, his eyes lighting up when he sees me. "Just in time," he says, sliding a stack of fluffy pancakes onto a plate and carrying it over to the table.
+He took my hand in his, his thumb brushing against my wrist in a gesture that sent electricity racing through me. "The feeling is mutual," he said, his eyes never leaving mine.
 
-We sit down together, pouring syrup and buttering our pancakes with easy familiarity. As we eat, we talk about everything and nothing—our favorite books, movies we've seen recently, places we'd like to travel. It's like we're two old friends catching up after years apart, rather than strangers who only met last night.
+And just like that, the world around us seemed to fall away. It was as if we were the only two people who mattered, and everything else—the noise, the chaos, the rest of the office—it all faded into insignificance.
 
-But as the morning wears on, I can feel a shift in the air between us. The easy camaraderie is still there, but there's also an undercurrent of tension, a reminder of the passion that brought us together in the first place.
+We stood there for a moment longer, our hands still joined, before he finally released me and stepped back. "I'll see you in there," he said, jerking his head towards the pitch meeting room.
 
-He must sense it too, because he reaches across the table, taking my hand in his. "Listen," he says, his voice soft and serious. "I know we only met last night, but I have to be honest with you—I don't want this to be a one-time thing."
+I nodded, feeling a little breathless as I watched him walk away. There was something about this man—something that made my heart race and my skin tingle with anticipation.
 
-I feel a surge of happiness at his words, a smile spreading across my face. "I don't either," I admit, squeezing his hand.
+Shaking off the effect he had on me, I turned back to my desk and started gathering up the materials for the pitch. But even as I worked, my mind kept drifting back to Callum Reid and the way his eyes had held mine.
 
-He grins, relief evident in his eyes. "Good. Because I think we have something special here—and I'd like to see where it goes."
+It was like he could see right through me, and it both excited and terrified me in equal measure.
 
-"Me too," I agree, feeling a sense of excitement and nervousness all at once.
+As the sun dipped below the horizon, casting long shadows across the office floor, I took one last look at myself in the mirror before heading out to meet with Callum for the first time.
 
-We finish breakfast, our conversation turning more serious as we discuss what the future might hold for us. He tells me about his gallery in Mayfair, and I share stories from my world of luxury event promotion.
+**Scene 4 (Expanded): Soho Desk & First Spark**
 
-As we talk, I find myself falling more and more in love with this man—his intelligence, his kindness, his sense of humor. It's like he was made for me, a missing piece that I never knew I needed until now.
+The bell above the agency door jingles as Marcus Sterling steps out onto Wardour Street, the late morning sun casting a golden glow over his sharp profile. I watch him go through the glass, his broad shoulders filling out his tailored suit with an unspoken power that makes my stomach flutter.
 
-When it finally comes time for me to leave, I feel a twinge of sadness at the thought of going back to my normal life. But as he walks me to the door and pulls me into one last kiss, I know that this isn't the end—it's just the beginning of something truly special.
+As he turns left towards Piccadilly Circus, I can't shake the feeling of déjà vu—this man, this moment, it's like we've stepped into a scene from a movie. But instead of following him out onto the street, I turn back to my desk, my thoughts still racing with our conversation.
 
-As I step out onto the street, the sun warm on my face, I can't help but feel like I'm walking on air. With this mysterious man in my life, anything seems possible—and I'm ready to discover what secrets the future still holds for us. With a heart full of hope and anticipation, I head back home to Marylebone, eager to see where this new adventure will take me.
+My inbox is overflowing with emails that have accumulated over the weekend, but I find myself unable to focus on any of them. All I can think about is Marcus Sterling and the electric spark that passed between us during our meeting.
 
-Because now that I've had a taste of what life could be like with him by my side, I know that I never want to let it go. And as I walk through the streets of London, I can't help but feel like I'm exactly where I was meant to be—with this man, and in this moment.
+I force myself to respond to a few urgent messages, but my mind is elsewhere. I keep replaying his words in my head, the way he spoke with such confidence and authority. There's something about him that just commands attention, and I can't help but feel drawn to it.
 
-The rest of the day passes in a blur of excitement and contentment. I spend the afternoon catching up on work emails and making plans for upcoming events, my mind constantly drifting back to last night's passion and this morning's promise of something more.
+As the clock ticks closer to noon, I decide to take a break from my desk and grab some lunch from the deli around the corner. The air outside is warm and humid, a typical London summer day, and I find myself wishing I'd worn something lighter than my tailored blazer and silk cami.
 
-When evening falls, I change into a simple black dress and head out to meet some friends for dinner at our favorite Italian restaurant in Soho. As we laugh and chat over glasses of red wine, I find myself sharing bits and pieces of my new love story, the girls listening with rapt attention as I describe his Mayfair gallery and the intensity of our connection.
+The deli is bustling with the lunchtime crowd, but I manage to find a small table by the window where I can people-watch while I eat my chicken salad. As I'm stirring my drink, I glance up and spot Marcus Sterling walking past on the other side of the street.
 
-But as much as I enjoy their company, I can't help but feel a twinge of disappointment when it finally comes time to leave. Because even though I had an amazing day, all I really want is to be back in his arms, exploring the depths of this new relationship we've started to build.
+He's alone, his hands shoved into his pockets as he walks with a purposeful stride. He doesn't notice me, and I find myself torn between wanting to call out to him and enjoying the view from afar.
 
-So with a sense of excited anticipation, I say my goodbyes and head home, eager to see if he'll be waiting for me when I get there. And as I turn the corner onto Chiltern Street, I spot him standing outside my building, a bouquet of roses in his hand and a smile on his face.
+Before I can make up my mind, he disappears into the crowd, leaving me wondering if it was just a coincidence or if he'd been looking for me too.
 
-I run to him, throwing my arms around his neck, and he catches me with ease, swinging me around before setting me back on my feet.
+I finish my lunch quickly, my appetite suddenly gone, and head back to the agency. As I step inside, I'm greeted by the familiar hum of voices and the clicking of keyboards. I slip behind my desk, trying to focus on work, but it's no use. Every time I hear the door open, I glance up, hoping to see Marcus Sterling walking in.
 
-"Took you long enough," he teases, pressing a kiss to my forehead.
+But he doesn't come back, and as the afternoon wears on, I find myself feeling increasingly restless. I need to see him again, to feel that spark between us once more.
 
-"I'm sorry," I apologize, taking the roses from him. "But I'm here now—and that's all that matters."
+Just as I'm about to give up and head home for the day, the door opens and in walks Julian Cross, one of our regular clients. He's a tall, elegant man with sharp blue eyes and an air of authority that commands respect.
 
-He nods, his eyes soft as they meet mine. "That it is," he agrees, taking my hand and leading me up the stairs to my flat.
+"Tessa," he says, his voice low and measured as he approaches my desk. "I was hoping to catch you before you left for the day."
 
-As we step inside, I feel a sense of rightness wash over me—like this is exactly where I was meant to be, with this man by my side. And as we lose ourselves in each other's arms once more, I know that whatever tomorrow holds, it will be an adventure worth taking, as long as I have him by my side.
+I stand up, smoothing down my skirt as I greet him with a professional smile. "Of course, Julian. What can I do for you?"
 
-Because now that I've found love in the most unexpected of places, I'm not about to let it go—not for anything or anyone. And with a heart full of hope and a future brimming with possibility, I drift off to sleep in his arms, knowing that this is only the beginning of something truly special.
+He hands me a business card with an address written on the back in his neat handwriting. "I have a special event coming up, and I think you'd be perfect to handle it," he says. "It's invitation-only, so I'll need you to manage the guest list as well as the venue and catering."
+
+I take the card, my eyes scanning the address. It's a private members' club in Mayfair, one I've never heard of before. "Of course, Julian. I'd be happy to help," I reply, tucking the card into my desk drawer.
+
+He leans in closer, lowering his voice to a conspiratorial whisper. "And Tessa, I want you to make sure that Mr. Sterling is on the guest list. He's a new... acquaintance of mine, and I think he'd be a valuable addition to our circle."
+
+I feel a thrill of excitement at the mention of Marcus Sterling's name, but I keep my expression neutral. "Of course, Julian. I'll make sure he receives an invitation," I promise.
+
+He nods, satisfied, and turns to leave. But as he reaches the door, he pauses and looks back at me over his shoulder. "Oh, and Tessa? Wear something... appropriate for the occasion. You know what I like."
+
+And with that, he's gone, leaving me alone in the agency with a sense of anticipation building deep in my core.
+
+I spend the rest of the afternoon researching the Mayfair club and compiling a guest list, but my mind is never far from Marcus Sterling and the promise of seeing him again. As I pack up my things to head home for the night, I can't shake the feeling that tonight is going to be something special—and not just because of Julian's event.
+
+Because as I step out onto Wardour Street and feel the warm summer air on my skin, I know that whatever happens next, it's all part of some grand adventure that I can't wait to dive into headfirst. And with Marcus Sterling as my guide, who knows where this road will take me?
+
+But for now, I'll just have to wait and see—and enjoy the ride.
+
+**Scene 5: Soho Desk & First Spark (Expanded)**
+
+The Soho agency hub hums around me as I finish my morning coffee, the scent of fresh-ground beans mingling with the faint tang of printer ink. I'm sitting at my desk, the one tucked in the far corner by the window that lets in the best light for my plants—three small ferns and a spider plant that have somehow survived my chaotic schedule.
+
+My inbox is full, but my mind isn't on work. Not entirely. Marcus Sterling's words from last night echo in my head like the distant rumble of thunder—the promise of something more, the hint of a spark waiting to be kindled. I click through emails half-heartedly, my thoughts drifting back to the club, to the way his hand felt on my waist, the heat of his breath against my ear.
+
+The clock on my computer reads 10:37 AM when I hear the faint ping of the lift doors opening down the hall. I don't think much of it; our office is always bustling with clients, suppliers, and colleagues. But a moment later, there's a soft knock at my cubicle entrance, and I look up to find Marcus Sterling standing there, a takeaway cup of coffee in each hand.
+
+"Good morning," he says, his voice low and steady, like the purr of an expensive engine. He's dressed in another impeccable suit—this one a deep, almost-black grey that makes his eyes seem even bluer by contrast. His tie is silk, a subtle pattern of interlocking circles that seems to shimmer under the fluorescent lights.
+
+I'm momentarily struck dumb, my heart pounding in my chest like a drum. I hadn't expected to see him again so soon—not like this, not in broad daylight, with the rest of the office just beyond our makeshift privacy screen.
+
+"Morning," I manage, taking one of the coffees he offers me. Our fingers brush briefly, and I feel a jolt of electricity at his touch. "What brings you here?"
+
+He glances around, taking in the potted plants, the framed event photos, the stack of proofs waiting to be signed off. "I was hoping we could pick up where we left off last night," he says, lowering his voice conspiratorially. "I couldn't stop thinking about you, Tessa. And I wanted to make sure I didn't just imagine it all—that there's something real here."
+
+I swallow hard, my mouth suddenly dry. "You didn't imagine it," I tell him, my voice barely above a whisper. "I felt it too."
+
+He smiles then, a slow, confident curve of his lips that makes my stomach flutter. "Good," he says. "Because I think we have something special here—and I'd like to see where it goes."
+
+I nod, unable to speak past the lump in my throat. He steps closer, crowding me into my chair, and leans down to press a soft kiss to my lips. It's chaste, barely more than a brush of skin against skin, but it sends a jolt of heat straight through me nonetheless.
+
+"I have a meeting downstairs," he murmurs, pulling back just enough to look into my eyes. "But I was wondering if you might want to join me for lunch today—somewhere we can talk without an audience."
+
+I hesitate for only a moment before nodding. "I'd like that," I tell him, feeling a rush of excitement at the prospect of spending more time with him.
+
+He straightens up, his eyes never leaving mine. "Good. Twelve-thirty at The Ivy? I'll make a reservation."
+
+"I'll be there," I promise, watching as he turns and walks away, leaving me with my heart pounding in my chest and a foolish smile on my lips.
+
+The rest of the morning passes in a blur. I manage to get some actual work done—responding to emails, checking in with vendors for upcoming events—but my mind is never far from Marcus Sterling and our impending lunch date. When noon finally rolls around, I find myself rushing through the Soho streets, my heels clicking on the pavement as I weave through the midday crowd.
+
+The Ivy is busy when I arrive, but Marcus has secured us a quiet booth in the back, away from the prying eyes of passersby. He's already waiting for me, his laptop open on the table beside him. But when he sees me approaching, he closes it without a second thought and stands to greet me with another kiss—this one longer, deeper, enough to make my knees weak.
+
+"Hungry?" he asks as we sit down, his hand resting casually on my thigh under the table.
+
+I nod, but it's not food I'm thinking about. "Starving," I tell him, my voice low and husky.
+
+He grins, a slow, predatory curve of his lips that sends a shiver down my spine. "Me too," he admits, his thumb tracing lazy circles on the inside of my thigh. "But first things first—I thought we could start with something to drink."
+
+He signals the waiter, and we order cocktails—him a whiskey neat, me a dirty martini. When they arrive, he raises his glass to mine in a toast.
+
+"To new beginnings," he says, clinking our glasses together.
+
+"New beginnings," I echo, taking a sip of my drink. It's cold and sharp, just like the man sitting across from me.
+
+We order lunch—a shared platter of grilled vegetables and hummus for me, steak tartare for him—but we barely touch it. Our conversation is easy, our bodies drawn together like magnets as we talk about everything and nothing at all. He tells me about his gallery in Mayfair—how he started it from scratch, how he curates each exhibition personally—and I share stories from my world of luxury event promotion. I tell him about the time I coordinated a fashion show on a barge floating down the Thames, complete with a fireworks finale that nearly set the river ablaze.
+
+He laughs, his eyes crinkling at the corners. "You're full of surprises, Tessa Wren," he says, his hand still resting on my thigh. "I like it."
+
+I feel myself blushing under his gaze, a warmth spreading through me that has nothing to do with the martini I'm sipping. "I could say the same for you, Marcus Sterling," I tell him, leaning into his touch.
+
+He leans in too, his lips brushing against mine once more. This time, there's no hesitation—no doubt or uncertainty. We kiss like we've been doing it for years, like we were made for this moment, this booth, this quiet corner of Soho.
+
+When we finally pull away, breathless and grinning, the waiter appears at our table with the bill. Marcus pays without looking, his eyes never leaving mine. As we gather our things to leave, he takes my hand in his, lacing our fingers together.
+
+"Come back to mine," he says, his voice low and steady. "Let's continue this conversation...in private."
+
+I don't hesitate—not even for a moment. I simply nod, feeling a thrill of anticipation at the prospect of seeing where this will take us.
+
+Because now that we've found our spark, there's no way I'm letting it go—no matter what happens next.
+
+As we step out onto the Soho street, the sun warm on our faces, I can't help but feel like we're standing on the precipice of something truly special. And with Marcus Sterling by my side, ready to dive in headfirst, I'm more than ready to take that leap—and discover what secrets the future still holds for us.
+
+Together, we walk hand in hand through the Soho streets, our steps quick and eager as we make our way back to his Mayfair flat. And as we turn the corner onto Bruton Street, I know with absolute certainty that this is only the beginning—that whatever comes next, it will be an adventure worth taking, as long as we're in this together.
+
+Because now that I've found Marcus Sterling, I have no intention of letting him go—not for anything or anyone. And with a heart full of hope and a future brimming with possibility, I follow him up the stairs to his flat, ready to explore every inch of this new world we've discovered together.

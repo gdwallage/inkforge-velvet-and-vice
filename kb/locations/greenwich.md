@@ -3,52 +3,31 @@ id: greenwich
 name: Greenwich & Peninsula
 parent_id: docklands-and-greenwich
 location_type: District
-lighting_kelvin: 3000K (Maritime & Riverfront)
-atmosphere: A softer, romantic counterpoint to the Wharf right across the water —
-  sweeping riverside lawns, maritime stone, and sleek peninsula apartments where the
-  city lights shimmer across the river.
+lighting_kelvin: 3000K (Maritime & Riverfront) / 2700K (interior spa suites)
+atmosphere: A softer, romantic counterpoint to the Wharf across the water — sweeping
+  riverside lawns, maritime stone, and sleek peninsula apartments where city lights
+  shimmer across the river. Cool river breezes mingle with warm limestone and cedarwood
+  steam-room scents, while seasonal shifts dictate wool coats in autumn/winter and
+  open balconies in summer.
 where_it_is: Greenwich & Greenwich Peninsula, SE10 — south bank of the Thames opposite
   the Isle of Dogs.
 appearance: Classical Wren stonework, riverside promenades, boutique spa hotels, and
-  glass-balconied peninsula flats.
+  glass-balconied peninsula flats. Wren's Naval College colonnades frame views of
+  Cutty Sark and the shimmering river.
 secrets_here: Private spa steam-room encounters, quiet riverside flats, and post-concert
-  nights spilling out of The O2.
-travel_from_home: '11.5 km | Walk: N/A | Cycle: 42 min cycle | Cab/Uber: 35-50 min
-  Uber/Cab (night 22-28 min late-night) | Rail: Bond St -> North Greenwich (Jubilee,
-  22 min)'
+  nights spilling out of The O2. Rooftop terraces and riverside boardwalks open in
+  spring/summer; rain-slicked tarmac and wool coats define autumn/winter.
+travel_from_home: '11.5 km | Walk: N/A | Cycle: 42 min | Cab/Uber: 35-50 min (daytime),
+  22-28 min (late-night) | Rail: Bond St -> North Greenwich (Jubilee, 22 min). Access
+  via Jubilee line to North Greenwich, Cutty Sark (DLR), or Thames Clipper boat.'
+continuity_notes: 'Verify Tessa''s arrival method: heels = black cab/Uber after dark;
+  daytime = walk/Lime bike; Canary Wharf/ExCeL = Elizabeth line. Respect UK licensing
+  hours (standard pubs 11pm–midnight; Kemptown clubs 2am–3am). Seasonal weather: rain-slicked
+  tarmac, wool coats, warm stone, open balconies.'
 ---
 
-# Greenwich & Peninsula
+Greenwich & Peninsula unfolds as a softer, romantic counterpoint to the Wharf, with sweeping riverside lawns, maritime stone, and sleek peninsula apartments where city lights shimmer across the river. The district stretches along the Thames in SE10, opposite the Isle of Dogs, its skyline punctuated by Classical Wren stonework, boutique spa hotels, and glass-balconied flats. Wren's Naval College colonnades frame views of Cutty Sark and the river, while riverside promenades offer quiet escapes.
 
-## Atmosphere & Sensory Palette
-A softer, romantic counterpoint to the Wharf right across the water — sweeping riverside lawns, maritime stone, and sleek peninsula apartments where the city lights shimmer across the river.
+By day, the area hums with the rhythm of the Thames Clipper and DLR passengers disembarking at Cutty Sark or North Greenwich station. By night, it transforms: post-concert crowds spill from The O2, private spa steam-rooms hum with whispered encounters, and quiet riverside flats glow with discreet lights. Sensory notes linger — river breeze, warm stone, cedarwood in spa suites — as seasonal shifts dictate wool coats in autumn/winter and open balconies in summer.
 
-## Location & Approach
-Greenwich & Greenwich Peninsula, SE10 — south bank of the Thames opposite the Isle of Dogs.
-
-## Architectural & Material Details
-Classical Wren stonework, riverside promenades, boutique spa hotels, and glass-balconied peninsula flats.
-
-## After-Hours & Story Hooks
-Private spa steam-room encounters, quiet riverside flats, and post-concert nights spilling out of The O2.
-
-## Spatial Notes, Props & Sightlines
-- **Sensory:** River breeze, warm stone, steam and cedarwood in spa suites.
-- **Access:** Jubilee line to North Greenwich or Thames Clipper boat.
-## Distances & Travel Times (From Tessa's Marylebone Flat, W1)
-- **Straight/Route Distance:** 11.5 km
-- **On Foot:** N/A
-- **Cycle (Lime / Santander):** 42 min cycle
-- **Uber / Black Cab:** 35-50 min Uber/Cab (daytime) · 22-28 min late-night (late night)
-- **Tube / Elizabeth Line / Rail:** Bond St -> North Greenwich (Jubilee, 22 min)
-
-## Continuity & Anti-Drift Rules
-- Always verify Tessa's arrival method (heels = black cab/Uber after dark; daytime errands = walk or Lime bike; Canary Wharf/ExCeL = Elizabeth line).
-- Respect real UK licensing hours (standard pubs 11pm–midnight; Soho/Mayfair members' clubs & Kemptown cabaret bars 2am–3am).
-- Keep seasonal weather accurate (rain-slicked tarmac, wool coats in autumn/winter, open balconies and warm stone in summer).
-## Micro-Geography & Crowd Rhythms
-- **Postcode / Axis:** SE10 (Greenwich Peninsula & Maritime Town Centre)
-- **Nearest Stations & Drop-Offs:** North Greenwich (Jubilee line), Cutty Sark (DLR), Thames Clipper
-- **Surrounding Streetscape:** Wren's Naval College colonnades, Cutty Sark, riverside promenades, and luxury peninsula spa hotels.
-- **Time-of-Day Rhythm & Acoustics:** Cool river breeze, warm limestone, quiet riverside balconies facing Canary Wharf's lights.
-- **Seasonal & Weather Notes:** Autumn/winter brings rain-slicked tarmac, wool coats, and warm 2700K interior contrast; spring/summer opens rooftop terraces, riverside boardwalks, and Brighton balcony doors.
+Travel from Tessa's Marylebone flat involves an 11.5 km journey: 42 minutes by Lime bike, 35-50 minutes by Uber/Cab (22-28 minutes late-night), or 22 minutes via Jubilee line to North Greenwich. The district's micro-geography includes SE10's maritime town centre, with drop-offs at North Greenwich station, Cutty Sark DLR, and Thames Clipper piers. Time-of-day rhythms shift from cool river breezes and quiet balconies facing Canary Wharf's lights to the warmth of 2700K interior lighting in spa hotels. Autumn/winter brings rain-slicked tarmac and wool coats; spring/summer opens rooftop terraces and riverside boardwalks.
