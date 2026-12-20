@@ -23,6 +23,7 @@ chapter_scores:
   12-mouth-worship: 7.2
   13-shifting-the-dynamic: 7.5
   14-the-core-set-piece-part-i: 7.2
+  15-raising-the-edge: 7.8
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -38,13 +39,14 @@ chapters_reviewed:
 - 12-mouth-worship
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
-updated_at: '2026-12-20T16:42:10.301551+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/14-the-core-set-piece-part-i.md
+- 15-raising-the-edge
+updated_at: '2026-12-20T16:45:07.037010+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (14 chapter(s) reviewed)
+**Overall Book Score:** **7.5 / 10** (15 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -430,3 +432,28 @@ The sensual, slow-burn physical intimacy in Scene 1 is effective, with vivid sen
 **Score: 7.2/10**  
 The chapter has strong sensual prose and emotional potential, but the dialogue lacks regional authenticity, and the tension between Tessa and Ben’s relationship feels underexplored. Tightening the West Midlands dialect, adding visceral uniqueness to physical descriptions, and deepening the conflict with Oliver would elevate the score.
 <!-- /CHAPTER:14-the-core-set-piece-part-i -->
+
+<!-- CHAPTER:15-raising-the-edge -->
+### Raising the Edge (`15-raising-the-edge`)
+*Score:* **7.8/10** · *Updated:* 2026-12-20 16:45 UTC
+
+**What hooked you:**  
+The opening scene (Scene 1) is a strong hook with immediate physical intimacy and emotional warmth. The sensory details ("heat of his skin through the thin silk," "shivers dancing down her spine") and the tender dialogue ("I could do this all day") create a visceral, immersive atmosphere. The mutual trust and playful teasing between Tessa and Ben feel authentic to a committed, affectionate relationship. The emotional payoff of their climax ("supernova of sensation") is satisfying and leaves the reader wanting more.  
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Scene 2 (The Core Set-Piece):** The transition from a romantic morning to the looming conflict with Oliver feels abrupt. Tessa’s hesitation to disclose Oliver’s presence is emotionally charged, but the scene lacks the tight pacing of a true "set-piece" (e.g., the tension could be heightened by Ben’s reaction to her hesitation, or by foreshadowing Oliver’s role earlier).  
+- **Dialogue Authenticity:** The dialogue in Scene 2 ("I've got to go into the office," "I'll make it up to you tonight") feels overly polished and lacks the grit or regional flavor expected from a West Midlands UK setting. The characters sound more like they’re in a Hollywood rom-com than a grounded, modern London relationship.  
+- **Continuity Friction:** The introduction of Oliver in Scene 2 is jarring without prior context. If this is a new character, his presence needs more setup (e.g., a brief mention of him in earlier chapters or a subtle reference to his lingering influence).  
+
+**Character & UK voice authenticity:**  
+- **Tessa and Ben:** Their dynamic feels believable—Tessa’s playful teasing and Ben’s attentive, protective nature align with a long-term, affectionate partnership. However, their dialogue lacks the rougher edges of West Midlands speech (e.g., contractions like "I’m" instead of "I am," or colloquialisms like "innit" or "chuffed").  
+- **Ben’s Professional Life:** His work call ("I've got to go into the office") is underdeveloped. Adding a hint of his profession (e.g., "I’ve got a meeting with the client about the new project") could ground his urgency in realism.  
+
+**Specific line/scene suggestions:**  
+1. **Scene 1:** Replace "His breath was warm, his stubble rough against her skin, sending shivers dancing down her spine" with "His stubble dragged across my neck like sandpaper—rough, but in a way that made me want to lean into it." (More visceral, less cliché.)  
+2. **Scene 2:** When Tessa hesitates to tell Ben about Oliver, add a physical reaction: "My throat tightened, and I stared at the ceiling, willing myself to say it. But the words stuck, like a stone in my mouth." (Enhances emotional stakes.)  
+3. **Scene 3:** Replace "I could get used to waking up like this every day" with "I could get used to waking up like this every day, even if it meant facing the world again." (Adds subtle foreshadowing of the Oliver conflict.)  
+
+**Score: 7.8/10**  
+The chapter excels in romantic atmosphere and emotional payoff but falters in regional authenticity, continuity, and pacing during the Oliver reveal. Tightening the dialogue to reflect West Midlands speech and adding subtle foreshadowing would elevate the tension and immersion.
+<!-- /CHAPTER:15-raising-the-edge -->
