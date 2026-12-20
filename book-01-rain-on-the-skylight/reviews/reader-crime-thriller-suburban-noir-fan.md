@@ -7,7 +7,7 @@ persona: Crime Thriller & Suburban Noir Fan
 title: Crime Thriller & Suburban Noir Fan — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.1
+score: 7.3
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
@@ -16,6 +16,7 @@ chapter_scores:
   05-arrival-first-look: 8.2
   06-drinks-double-meanings: 7.8
   07-leaving-the-crowd: 7.2
+  08-behind-locked-doors: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -24,13 +25,14 @@ chapters_reviewed:
 - 05-arrival-first-look
 - 06-drinks-double-meanings
 - 07-leaving-the-crowd
-updated_at: '2026-12-20T10:30:51.567431+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/07-leaving-the-crowd.md
+- 08-behind-locked-doors
+updated_at: '2026-12-20T10:31:26.148021+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/08-behind-locked-doors.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.1 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.3 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -224,3 +226,27 @@ The opening scene’s slow-burn tension between Tessa and Julian is compelling. 
 **Score: 7.2/10**  
 The chapter has strong foundational elements but suffers from disjointed pacing, underdeveloped dialogue, and missed opportunities to ground the West Midlands setting. Tightening the scene transitions and infusing regional authenticity would elevate the tension and immersion.
 <!-- /CHAPTER:07-leaving-the-crowd -->
+
+<!-- CHAPTER:08-behind-locked-doors -->
+### Behind Locked Doors (`08-behind-locked-doors`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 10:31 UTC
+
+**What hooked me:**  
+The chapter opens with immediate physical tension and a slow-burn sensuality that aligns perfectly with the series' erotic tone. The visceral descriptions of Julian's touch ("his fingers tangling in her hair," "teasing hers with a confident expertise") and the dialogue ("patience, darling") create a magnetic pull, grounding the reader in Tessa's immediate physical and emotional response. The setting (a locked room after a bar) feels intimate and charged, with the door's "click" acting as a clear trigger for the shift from public to private.
+
+**Where tension dipped or felt artificial:**  
+1. **Pacing lags in mid-scene:** The repeated use of "patience, darling" and the slow, almost ritualistic undressing (e.g., "his hands didn't stop there; they skimmed over her hips and up her sides") risks feeling overly deliberate, reducing the urgency of their connection. The dialogue could benefit from more variation in phrasing to avoid a "scripted" feel.  
+2. **Dialogue authenticity:** Julian's voice is described as "gravelly" and "low," which leans toward a London or East End accent rather than the West Midlands' typically softer, more rounded cadence. For example, phrases like "God, you're beautiful" and "come for me, darling" could be rephrased with more regional inflection (e.g., "Aye, you’re a sight" or "Come on, luv").  
+3. **Continuity friction:** The scene’s focus on physical intimacy overshadows any emotional stakes. While this is intentional for the genre, the absence of prior context (e.g., Julian’s history with Tessa, their power dynamics) makes the "trust" line ("I’m clean, and I trust you") feel abrupt. Earlier chapters could have seeded this relationship’s foundation.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice** remains consistent: her internal monologue ("my heart pounding in my chest like I'd run up five flights of stairs at the British Library") is sharp, observant, and modern London-adjacent.  
+- **Julian’s voice** feels slightly over-polished. To better match West Midlands authenticity, his dialogue could incorporate more contractions and colloquialisms (e.g., "Aye, you’re a sight" instead of "God, you're beautiful"). His "gravelly" tone might be better suited to a South London or East End accent, which could be a deliberate choice but worth noting.  
+
+**Specific line/scene suggestions:**  
+- **Dialogue tweak:** Replace "patience, darling" with phrases like "steady, love" or "take it slow, luv" to inject regional flavor.  
+- **Pacing adjustment:** Trim repetitive physical descriptions (e.g., "his hands roamed over her body as they kissed" → "his hands found her hips, pulling her closer").  
+- **Emotional stakes:** Add a brief memory or internal thought (e.g., *Julian’s touch always made her feel like she was the only person in the room—something she’d never quite understood until now*) to deepen the connection.  
+
+**Score: 8.2/10**
+<!-- /CHAPTER:08-behind-locked-doors -->
