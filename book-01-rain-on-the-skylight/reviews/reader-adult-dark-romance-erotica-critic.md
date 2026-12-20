@@ -7,20 +7,22 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.8
+score: 7.6
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
+  03-getting-ready-in-marylebone: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
-updated_at: '2026-12-20T16:05:59.389335+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
+- 03-getting-ready-in-marylebone
+updated_at: '2026-12-20T16:08:47.783768+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.8 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.6 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -73,3 +75,29 @@ The email hook is sharp and effective—mysterious, tantalizing, and immediately
 
 **Score: 8.2/10**
 <!-- /CHAPTER:02-soho-desk-first-spark -->
+
+<!-- CHAPTER:03-getting-ready-in-marylebone -->
+### Getting Ready in Marylebone (`03-getting-ready-in-marylebone`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:08 UTC
+
+**1. What hooked you:**  
+- The vivid sensory details in the opening (sunlight through drapes, textures of the room, the curated wardrobe) create a rich, immersive atmosphere. The anticipation of the night ("all bets are off") and the symbolic talisman (gold pendant) hint at a personal journey of self-empowerment, which feels compelling.  
+- The second scene’s tension between Tessa and Oliver is sharp, with charged dialogue and physical proximity ("his eyes seem to see right through me," "the heat radiating off of him"). The stakes feel immediate.  
+
+**2. Where tension dipped or felt artificial/AI-written:**  
+- **Pacing in Scene 1:** The first scene is lush but slow, with excessive description of the room and Tessa’s preparation. The emotional payoff (her resolve, anticipation) feels delayed by the lengthy setup.  
+- **Dialogue in Scene 2:** The exchange with Emma is overly polite and lacks regional authenticity ("glowy today" feels generic). The dialogue with Oliver is intense but feels slightly formulaic ("a chance to make history," "unconventional" – clichéd tropes). The transition from the first scene to the meeting feels abrupt, with no clear reason for the shift in location/time.  
+- **AI-isms:** Phrases like "shivers down my spine," "slow burn that promises to ignite," and "the very air is holding its breath" are overused and detract from the grounded tone.  
+
+**3. Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her internal monologue is observant and self-aware, with a modern London cadence. However, her dialogue in Scene 2 lacks the West Midlands dialect the user requested. Phrases like "I’m just another day in paradise" could be rephrased to include contractions or colloquialisms (e.g., "I’m just another day in paradise, Em" or "Ain’t nothin’ but a regular Tuesday").  
+- **Oliver’s voice:** His dialogue is smooth but lacks a distinct regional flavor. A West Midlands accent could be hinted at with phrases like "Oi, Tessa" or "We’ve got a bit of a situation here."  
+
+**4. Specific line/scene suggestions:**  
+- **Scene 1 (Marylebone):** Trim the descriptive overload. Replace "the quiet hum of a moped" with a more visceral detail, like "the distant clatter of a skip bin being wheeled down the street."  
+- **Scene 2 (Soho):** Foreshadow the meeting with Oliver in Scene 1. For example, Tessa could think, *"I wonder if Oliver’s in the office today – he’s been on my mind since yesterday."*  
+- **Dialogue tweak:** Replace "A chance to make history" with something more regionally specific, like "A chance to shake things up, Tessa. Properly."  
+- **Avoid AI clichés:** Replace "the very air is holding its breath" with something like "the air felt thick, like it was waitin’ for somethin’ to happen."  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:03-getting-ready-in-marylebone -->
