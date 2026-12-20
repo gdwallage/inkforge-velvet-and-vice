@@ -7,24 +7,26 @@ persona: Adult / Dark Romance & Erotica Critic
 title: Adult / Dark Romance & Erotica Critic — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 7.7
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 8.2
   03-getting-ready-in-marylebone: 7.2
   04-across-town: 7.2
+  05-arrival-first-look: 8.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
 - 03-getting-ready-in-marylebone
 - 04-across-town
-updated_at: '2026-12-20T16:11:49.776445+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/04-across-town.md
+- 05-arrival-first-look
+updated_at: '2026-12-20T16:14:50.845281+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/05-arrival-first-look.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -124,3 +126,27 @@ Tessa’s internal monologue is consistent and believable, with natural first-pe
 
 **Score: 7.2/10**
 <!-- /CHAPTER:04-across-town -->
+
+<!-- CHAPTER:05-arrival-first-look -->
+### Arrival & First Look (`05-arrival-first-look`)
+*Score:* **8.2/10** · *Updated:* 2026-12-20 16:14 UTC
+
+**What hooked me:**  
+The opening scene’s atmospheric immersion—velvet curtains, polished floors, and the “low hum of conversation”—creates a vivid, moody setting that immediately draws the reader into the bar’s ambiance. The introduction of Oliver is masterfully paced, with his physical description (stormy blue eyes, confident posture) and the slow build of tension between him and Tessa. The dialogue feels natural, with Oliver’s smooth, upper-class cadence (e.g., “private schools and family money”) adding layers to his character. The physical proximity and unspoken questions between them create a magnetic pull that keeps the reader engaged.
+
+**Where tension dipped or felt artificial:**  
+1. **Dialogue Authenticity (West Midlands UK):** While Oliver’s voice aligns with a posh, upper-class background, Tessa’s dialogue lacks regional specificity. West Midlands speech patterns (e.g., contractions like “’ere” or “’ave,” or casual phrasing) are absent, making Tessa’s voice feel slightly generic. For example, her line “It’s been...unexpected” could be rephrased with a regional twist (e.g., “It’s been a right proper surprise”) to ground her in the West Midlands context.  
+2. **Continuity in the Morning Scene:** The abrupt shift to the morning scene feels disconnected from the previous night’s intensity. The emotional payoff of their encounter is underdeveloped—Tessa’s reflection on the night is minimal, and the transition to her receiving Oliver’s message lacks the lingering tension or unresolved desire that would make the scene resonate.  
+
+**Character & UK Voice Authenticity:**  
+- **Tessa:** Her voice is consistent in tone (warm, observant) but lacks regional flavor. To align with West Midlands authenticity, her speech could incorporate more colloquial phrases (e.g., “I’m knackered” instead of “I’m tired,” or “bloody hell” for emphasis).  
+- **Oliver:** His dialogue is well-crafted for his background (e.g., “private schools and family money”), but his physicality (e.g., “his hand resting lightly on my lower back”) could be more subtly suggestive of his class—perhaps a slight hesitation in his touch, or a more deliberate, calculated movement.  
+
+**Specific Line/Scene Suggestions:**  
+1. **Dialogue Authenticity:** Replace Tessa’s line “It’s been...unexpected” with something like “It’s been a proper right shock, innit?” to inject West Midlands flavor.  
+2. **Morning Scene Integration:** Add a brief, visceral memory of Oliver’s touch or a lingering physical sensation (e.g., “The ghost of his lips still tingled on mine”) to bridge the night’s climax with the morning’s calm.  
+3. **Oliver’s Physicality:** When describing his movements, emphasize his class through subtle cues (e.g., “his tailored suit was so crisp, it could’ve cut glass” or “his steps were deliberate, as if the floor belonged to him”).  
+
+**Score: 8.2/10**  
+The chapter excels in atmospheric tension and character chemistry, with rich sensory details and a slow-burn romance. However, regional authenticity for Tessa and the emotional payoff in the morning scene need refinement to fully immerse the reader in the West Midlands context and sustain the emotional arc.
+<!-- /CHAPTER:05-arrival-first-look -->
