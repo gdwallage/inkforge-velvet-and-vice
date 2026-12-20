@@ -7,20 +7,22 @@ persona: Commercial Fiction Commissioning Editor
 title: Commercial Fiction Commissioning Editor — Rain on the Skylight
 book_id: book-01-rain-on-the-skylight
 status: open
-score: 7.5
+score: 7.4
 chapter_scores:
   01-morning-on-chiltern-street: 7.5
   02-soho-desk-first-spark: 7.5
+  03-getting-ready-in-marylebone: 7.2
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
-updated_at: '2026-12-20T16:07:08.086700+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/02-soho-desk-first-spark.md
+- 03-getting-ready-in-marylebone
+updated_at: '2026-12-20T16:10:07.962048+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.5 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -81,3 +83,29 @@ The email hook ("Sunday Night Plans?") is effective—mysterious, intriguing, an
 
 **Score: 7.5/10**
 <!-- /CHAPTER:02-soho-desk-first-spark -->
+
+<!-- CHAPTER:03-getting-ready-in-marylebone -->
+### Getting Ready in Marylebone (`03-getting-ready-in-marylebone`)
+*Score:* **7.2/10** · *Updated:* 2026-12-20 16:10 UTC
+
+**What hooked you:**  
+The rich sensory details of Tessa’s Marylebone flat—sunlight on velvet, the curated chaos of her wardrobe—create a vivid, immersive atmosphere. The anticipation of the night ahead is palpable, and the symbolic "T" pendant adds a layer of personal significance that feels intimate and purposeful. The transition to the Soho scene with Oliver is sharp, though the disconnect between the two scenes (a romantic setup vs. a corporate proposal) feels abrupt.
+
+**Where tension dipped or felt artificial/AI-written:**  
+- **Pacing in the Marylebone scene:** The slow, almost meditative description of Tessa’s ritual (e.g., “dust motes dance in the sunbeams,” “the soft ticking of my grandmother’s antique clock”) risks losing momentum. The reader may feel the erotic tension is diluted by the focus on setting rather than Tessa’s internal state.  
+- **Dialogue in the Soho scene:** Oliver’s lines (“A chance to make history,” “the kind of unconventional that requires a certain level of discretion”) feel overly polished and corporate, lacking the raw, West Midlands colloquialism the user requested. The scene reads like a pitch meeting rather than a charged romantic encounter.  
+- **Unresolved transition:** The shift from Tessa’s sensual preparation to a cold, transactional meeting with Oliver lacks a clear emotional or narrative bridge. The reader is left wondering why the two scenes are juxtaposed.  
+
+**Character & UK voice authenticity:**  
+- **Tessa’s voice:** Her internal monologue is rich and self-aware, but her vulnerability is underdeveloped. She feels more like a curator of her own desires than someone actively navigating them.  
+- **Oliver’s voice:** His dialogue is too formal and calculated for a West Midlands context. A more authentic tone might use contractions (“A chance to make history, Tessa?”) or regional slang (“unconventional” → “off-the-wall”).  
+- **Continuity:** The absence of the “black-ribbon notebook” (a key series motif) in this chapter creates a disconnect from the series bible’s emphasis on Tessa’s self-authored exploration of desire.  
+
+**Specific line/scene suggestions:**  
+1. **Marylebone scene:** Trim the descriptive overload. Replace “the organized chaos of my professional life spilling over from my desk” with a tighter image, e.g., “my desk’s chaos—a stack of pitch decks, a half-empty coffee cup—hints at the day ahead.”  
+2. **Soho scene:** Add physicality to Oliver’s dialogue. Instead of “his eyes seem to see right through me,” try: “his gaze lingers on my collarbone, like he’s memorizing every scar.”  
+3. **Dialogue authenticity:** Replace Oliver’s “discretion” with a West Midlands-inflected phrase: “discretion, Tessa—like the kind you’d need if you were shagging a client.”  
+4. **Transition fix:** Link the two scenes via Tessa’s internal conflict. For example, after the velvet box scene: “Tonight is about claiming my power—but what if tonight’s not about me at all?”  
+
+**Score: 7.2/10**
+<!-- /CHAPTER:03-getting-ready-in-marylebone -->
