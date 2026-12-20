@@ -19,6 +19,7 @@ chapter_scores:
   08-behind-locked-doors: 8.2
   09-negotiation-consent: 7.2
   10-undressing-slowly: 7.5
+  11-first-touch-warm-up: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -30,13 +31,14 @@ chapters_reviewed:
 - 08-behind-locked-doors
 - 09-negotiation-consent
 - 10-undressing-slowly
-updated_at: '2026-12-20T16:28:49.738983+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/10-undressing-slowly.md
+- 11-first-touch-warm-up
+updated_at: '2026-12-20T16:31:57.812389+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/11-first-touch-warm-up.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.4 / 10** (10 chapter(s) reviewed)
+**Overall Book Score:** **7.4 / 10** (11 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -301,3 +303,30 @@ The vivid, tactile descriptions of Tessa’s undressing—like the "puddle of li
 **Score: 7.5/10**  
 The scenes are rich in atmosphere and sensual detail, but the dialogue’s lack of regional authenticity and the passive male character risk undermining the tension. Tightening the prose and grounding the dialogue in West Midlands dialect would elevate the scene.
 <!-- /CHAPTER:10-undressing-slowly -->
+
+<!-- CHAPTER:11-first-touch-warm-up -->
+### First Touch & Warm-Up (`11-first-touch-warm-up`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 16:31 UTC
+
+**What Hooked Me:**  
+The visceral, sensory-rich descriptions of Tessa’s physical exploration and the emotional intimacy between her and the unnamed partner are compelling. The slow, deliberate pacing in Scene 1 and Scene 3 creates a tender, almost reverent atmosphere that feels like a "first time" moment—a hook that invites readers to savor the vulnerability and mutual desire. The emotional payoff in the final lines of Scene 3 (“this was where she belonged”) resonates as a strong emotional anchor.  
+
+**Where Tension Dipped or Felt Artificial:**  
+- **Pacing:** The scenes are overly slow in the middle, with excessive focus on physical description (e.g., “the faint scent of soap and something uniquely him” or “the ridges of muscle there”) that risks feeling like a list of sensations rather than a narrative. The lack of external stakes (e.g., time pressure, interruptions, or conflicting desires) makes the tension feel static.  
+- **Dialogue Authenticity:** The dialogue lacks West Midlands UK dialect markers (e.g., “innit,” “chuffed,” “bruv”) and instead leans on generic, polished British English. The male partner’s lines are minimal and reactive (“You,” he said simply), which makes him feel underdeveloped as a character.  
+- **Character Believability:** The male partner’s passivity (“he let out a soft groan,” “he didn’t rush”) contrasts with Tessa’s agency, but his lack of internal monologue or distinct voice makes him feel like a prop rather than a fully realized person.  
+
+**Character & UK Voice Authenticity:**  
+- **Tessa’s Voice:** Consistent with the series’ established first-person POV—warm, observant, and modern London English. However, her introspection (“I want to understand him, to connect with him on a deeper level”) feels slightly overwrought, as if she’s narrating a romantic novel rather than a sensual encounter.  
+- **West Midlands Dialect:** Missing entirely. The dialogue should incorporate regional quirks (e.g., “You’re *perfect*” could become “You’re *proper* perfect, innit?”) to ground the interaction in the West Midlands context.  
+
+**Specific Line/Scene Suggestions:**  
+1. **Dialogue Authenticity:** Replace generic lines like “You’re perfect” with West Midlands-inflected phrasing:  
+   - Original: “You’re perfect,” she whispered.  
+   - Suggestion: “You’re *proper* perfect, innit?” she murmured, her voice low.  
+2. **Pacing:** Introduce subtle interruptions or external cues to break the monotony of physical description. For example, in Scene 2, add a line like, “The clock on the wall ticked loudly, a reminder that the club would close in ten minutes,” to inject urgency.  
+3. **Character Depth:** Give the male partner a distinct voice. For example, instead of “He let out a soft groan,” write: “He groaned, his voice rough like gravel, ‘Christ, Tessa, you’re driving me mad.’”  
+
+**Score: 7.5/10**  
+The chapter excels in emotional intimacy and sensory detail but falters in pacing, dialect authenticity, and character depth. With sharper dialogue, tighter pacing, and a more distinct male voice, it could elevate the tension and immersion.
+<!-- /CHAPTER:11-first-touch-warm-up -->
