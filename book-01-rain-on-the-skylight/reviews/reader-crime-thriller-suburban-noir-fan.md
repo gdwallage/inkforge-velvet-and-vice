@@ -24,6 +24,7 @@ chapter_scores:
   13-shifting-the-dynamic: 8.2
   14-the-core-set-piece-part-i: 6.5
   15-raising-the-edge: 7.5
+  16-the-core-set-piece-part-ii: 7.5
 chapters_reviewed:
 - 01-morning-on-chiltern-street
 - 02-soho-desk-first-spark
@@ -40,13 +41,14 @@ chapters_reviewed:
 - 13-shifting-the-dynamic
 - 14-the-core-set-piece-part-i
 - 15-raising-the-edge
-updated_at: '2026-12-20T10:35:18.096184+00:00'
-chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/15-raising-the-edge.md
+- 16-the-core-set-piece-part-ii
+updated_at: '2026-12-20T10:35:53.774174+00:00'
+chapter_path: velvet-and-vice/book-01-rain-on-the-skylight/chapters/16-the-core-set-piece-part-ii.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** Rain on the Skylight (`book-01-rain-on-the-skylight`)
-**Overall Book Score:** **7.1 / 10** (15 chapter(s) reviewed)
+**Overall Book Score:** **7.1 / 10** (16 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -458,3 +460,27 @@ The sensual, slow-burn intimacy in Scene 1 is a strong hook. The tactile details
 **Score: 7.5/10**  
 The chapter excels in sensual detail and emotional warmth but falters in pacing and tension buildup. The unresolved Oliver subplot and repetitive scenes weaken the impact, while regional dialect authenticity could be sharpened to deepen immersion.
 <!-- /CHAPTER:15-raising-the-edge -->
+
+<!-- CHAPTER:16-the-core-set-piece-part-ii -->
+### The Core Set-Piece (Part II) (`16-the-core-set-piece-part-ii`)
+*Score:* **7.5/10** · *Updated:* 2026-12-20 10:35 UTC
+
+**1. What Hooked Me:**  
+The opening scene delivers a visceral, high-stakes romantic encounter between Tessa and Ben, with excellent physical tension and primal energy. The rain-soaked setting, Ben’s raw physicality (calloused hands, “primal urgency”), and the power dynamic (Tessa’s submission framed as “voluntary surrender”) create immediate erotic and emotional stakes. The scene’s sensory details (rain, sweat, the “soothing symphony” of rain) ground the romance in a gritty, atmospheric London realism that aligns with suburban noir’s mood.  
+
+**2. Where Tension Dipped or Felt Artificial:**  
+- **Post-Climax Lull:** After the sex scene, the pacing slows into a overly sentimental dialogue (“I have to say, it was pretty amazing for me too”) that feels tonally at odds with the series’ edgy, kink-driven premise. The emotional intimacy feels unearned and risks softening the character-driven tension.  
+- **Julian’s Message:** The abrupt shift to Julian’s text (“I want you to come to my club tonight”) lacks setup. Readers unfamiliar with the series bible (which establishes Julian as a high-protocol Dom) may find the sudden command jarring. The “unfinished business” line needs more context to avoid feeling like a deus ex machina.  
+
+**3. Character & UK Voice Authenticity:**  
+- **Ben’s Voice:** While his physicality (“rough from years of manual labour”) aligns with a West Midlands copper, his dialogue lacks regional dialect or slang. A line like “You’re mine now” feels too generic; adding a West Midlands twang (“You’re *me* now, luv”) would deepen authenticity.  
+- **Tessa’s Voice:** Consistently sharp and modern (“Wow,” “I’ll be there”), but her submission to Ben feels more like a romantic surrender than a kink-driven dynamic (as seen in other series chapters). This risks flattening her agency.  
+
+**4. Specific Line/Scene Suggestions:**  
+- **Scene 1:** Trim the post-sex dialogue to avoid tonal drift. Replace the “I have to say, it was pretty amazing” line with a more visceral reaction (e.g., “Still feelin’ you in me bones, luv”).  
+- **Scene 2:** Foreshadow Julian’s role earlier (e.g., a brief mention of his “club” in a prior chapter). For the text exchange, add a line like “*Unknown: You remember the rules, don’t you? No touching yourself. That’s my job.*” to reinforce his Dom persona without exposition.  
+- **Ben’s Dialogue:** Use West Midlands-specific phrasing (e.g., “Aye, luv” instead of “Good morning, beautiful”) to ground his voice.  
+
+**5. Score: 7.5/10**  
+The chapter excels in atmospheric tension and physical stakes but falters in maintaining the series’ kink-driven tone and regional authenticity. Tightening the post-sex pacing and deepening Ben’s dialect would elevate the scene’s impact.
+<!-- /CHAPTER:16-the-core-set-piece-part-ii -->
