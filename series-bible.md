@@ -9,7 +9,7 @@ status: active
 ---
 
 # **Velvet and Vice: A Progressive Escalation Series Bible**  
-*80 Standalone Novellas (Books 01–80) — 38,000 Words Total*  
+*80 Standalone Novellas (Books 01–80) — 38,000 Words Each*  
 
 ---
 

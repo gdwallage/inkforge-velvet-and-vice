@@ -1,6 +1,6 @@
 ---
 chapter_number: 16
-title: The Core Set-Piece (Part II)
+title: Unhurried Grinding (Part II)
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
 heat_level: 3
@@ -8,6 +8,8 @@ setting: Tessa's Marylebone Flat
 sexual_activity: Lazy spooning sex & unhurried grinding
 status: outlined
 published: true
+love_interest: Callum Reid
+tense: past
 ---
 
 # Chapter 16: The Core Set-Piece (Part II)
