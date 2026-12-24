@@ -3,7 +3,23 @@ book_id: book-01-rain-on-the-skylight
 series_id: velvet-and-vice
 book_number: 1
 title: Rain on the Skylight
-genre: Ultra-Vanilla Heterosexual Romance & Sensual Slow Burn (Heat 3/5)
+genre: Sensual Slow-Burn Vanilla Erotic Romance (18+ NSFW · Heat 3/5)
+content_rating: 18+ NSFW
+explicitness: unabridged_vanilla_nsfw
+language_profile: direct_british_18_plus_anatomical
+ghostwrite_directive: >-
+  Everyday vanilla heterosexual intimacy—NO kink/restraints/safewords/thriller plots—
+  written with unabridged 18+ NSFW direct British anatomical language, explicit
+  sensory detail, dirty talk that fits Tessa & Callum, and zero fade-to-black.
+  Follow the Heat & Tension Spec: single ascending escalation ladder, deliberate
+  delay / stop-start control, workplace friction, zero Hallmark wrap-ups.
+rag_limit: 8
+rag_min_score: 0.35
+rag_focus:
+  - explicit vanilla adult intimacy
+  - oral and manual foreplay
+  - slow spooning sex and grinding
+  - natural British dirty talk
 primary_setting: Tessa's Chiltern Street Flat (Flat 3B, Marylebone, London W1)
 love_interest: Callum Reid
 locked_cast:
