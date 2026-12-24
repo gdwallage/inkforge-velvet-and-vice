@@ -12,7 +12,7 @@ love_interest: Callum Reid
 tense: past
 ---# Chapter 11: Unlocking the Door
 
-By half past one, the damp wool of Callum's jacket on the hallway hook had mostly stopped dripping onto the parquet floor.
+By half past one, Callum's damp leather jacket on the hallway hook had mostly stopped dripping onto the parquet floor.
 
 He stood by the console table lacing up his mud-flecked Sambas—one foot propped casually on the skirting board, grey jumper tucked half-straight under his coat—while I leaned against the doorjamb of the sitting room with my arms folded loosely across my chest.
 

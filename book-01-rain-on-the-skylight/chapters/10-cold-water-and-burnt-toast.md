@@ -28,7 +28,7 @@ I pulled two tall tumblers from the high cupboard, ran the cold tap until the pi
 
 Bramble trotted in on stiff, offended paws—clearly furious at having been evicted from the duvet earlier—and parked himself directly between Callum's bare ankles. Without missing a beat, Callum crouched halfway down and dug his thumbs cleanly behind the dog's floppy ears until Bramble leaned sideways against his knee with a long, theatrical groan.
 
-"Unbelievable," I muttered, filling the kettle again. "Six years of vet bills and salmon biscuits, and you fold for a bloke who couldn't even grill toast properly."
+"Unbelievable," I muttered, filling the kettle again. "Six years of muddy Regent's Park mornings and half my roast chicken, and you fold for a bloke who couldn't even grill toast properly."
 
 "Speaking of," Callum said, glancing at the bread bin. "Round two?"
 
@@ -82,4 +82,4 @@ I kicked his bare shin lightly beneath the stool. He laughed low, leaning sidewa
 
 It wasn't a grand promise. We hadn't sorted out HR, or Sarah from Finance, or how awkward Wednesday's client feedback call might feel if one of us went quiet. Yet looking at him sitting there in rumpled jeans with butter on his knuckle and my spaniel pressed solidly against his foot, I realised I wasn't braced for impact any more.
 
-Whatever Monday looked like, I wouldn't be shrinking myself just to survive it.
+I carried both rinsed tumblers over to the draining board, glancing up at the round kitchen clock ticking steadily past half past twelve.

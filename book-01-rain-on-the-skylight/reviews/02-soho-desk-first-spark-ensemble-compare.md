@@ -13,17 +13,25 @@ status: resolved
 
 # Multi-Model Compare & Merge: How He Ended Up in Flat 3B
 
-## Scene 1 — Variants: chat-large (1282w, 100/100), prose-12b (1147w, 82/100), author-deep (776w, 64/100)
-- **chat-large:** Strongest sensory imagery (honey-thick light, dust motes) and sophisticated internal monologue regarding the "glass boardroom" friction; however, it lacks the specific local realism of the neighbour interaction.
-- **prose-12b:** Provides a good "ground rules" dialogue beat, but fails the POV lock by switching to 3rd person and introduces a forbidden thriller element (Oliver’s note) that violates the "no thriller cliffhangers" rule.
-- **author-deep:** Successfully incorporates the downstairs neighbour (Mrs. Patel) for UK realism, but fails the POV lock and contains repetitive structural errors (re-pasting the opening paragraph at the end).
+## Scene 1 — Variants: chat-large (1192w, 100/100), prose-12b (778w, 100/100), author-deep (800w, 100/100)
+Judge (chat-large) failed (Server error '500 Internal Server Error' for url 'http://litellm:4000/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500); selected best draft (chat-large).
 
-## Scene 2 — Variants: chat-large (1315w, 100/100), prose-12b (1037w, 100/100), author-deep (1064w, 100/100)
-- **chat-large:** Strongest on the "professional mask" dialogue and the specific sensory details of the boutique coffee roastery; weakest on the "sorted" repetition and slightly generic transitions.
-- **prose-12b:** Strongest on the "mug collection" world-building (Camden Market/Oliver's gift); weakest on the 3rd-person POV violation and over-reliance on "shiver" tropes.
-- **author-deep:** Strongest on the internal monologue regarding the "delicate balance" and the wardrobe transition; weakest on the 3rd-person POV violation and the "Hallmark" style closing.
+## Scene 2 — Variants: chat-large (1218w, 100/100), prose-12b (682w, 94/100), author-deep (390w, 100/100)
+- **chat-large:** Strongest on sensory coffee details (boutique roastery, "velvety froth") and the realistic interaction with Mrs. Patel; weakest on internal monologue depth and slightly "wordy" in the professional dialogue.
+- **prose-12b:** Strongest on the "red paint" motif and the internal conflict regarding the "line" drawn at Wren & Co.; weakest on the prompt's required continuity (it depicts him already gone).
+- **author-deep:** Strongest on the "Manchester lilt" and the psychological "girl behind the executive" subtext; weakest on length and specific UK environmental texture.
 
-## Scene 3 — Variants: chat-large (1139w, 100/100), prose-12b (771w, 88/100), author-deep (703w, 94/100)
-- **chat-large:** Strongest for character-specific dialogue ("Final_Final_v3" joke, "peace in the middle of a riot") and atmospheric "honeyed" lighting; weakest for "AI-slop" descriptors like "cinematic" and "velvet warmth."
-- **prose-12b:** Strongest for the emotional "crossing the line" core and the "no regrets" sentiment; weakest for heavy-handed clichés ("tapestry woven together," "eyes alight").
-- **author-deep:** Strongest for the "no rush" sentiment and the "edge of something great" framing; weakest for the "heart skip a beat" tropes and the slightly too-melodramatic "tears" for a Heat 2 scene.
+## Scene 3 — Variants: chat-large (1096w, 100/100), prose-12b (781w, 94/100), author-deep (453w, 100/100)
+- **Draft 1 (chat-large):** Strongest on sensory texture (the "butter-yellow light," the "mismatched mugs") and the nuanced contrast between Callum’s professional persona and his domestic presence; however, it occasionally leans into slightly over-dense descriptions.
+- **Draft 2 (prose-12b):** Strongest on the "on/off" dialogue and the physical proximity of the "caging" move; however, the "predatory" descriptor feels slightly misaligned with the requested vanilla heat level and British understatedness.
+- **Draft 3 (author-deep):** Strongest on the direct emotional vulnerability regarding "last night" and the "reading people" dynamic; however, it is significantly shorter and suffers from internal repetition.
+
+## Scene 4 — Variants: chat-large (1314w, 100/100), prose-12b (692w, 100/100), author-deep (1512w, 100/100)
+- **chat-large:** Strongest on the sensory "Executive" persona and the specific Marylebone atmosphere (bin lorries, pavement textures); weakest on brevity and slightly leans into "shiver down the spine" clichés.
+- **prose-12b:** Strongest on the internal emotional "knot" and the transition from lover to colleague; weakest on sensory depth and word count (too brief for the required scope).
+- **author-deep:** Strongest on the "pre-meeting champagne" agency realism and the "assume" dialogue; weakest on heavy US-isms ("car horns blaring," "heart rate pick up") and geographical drift away from the Marylebone/West End focus.
+
+## Scene 5 — Variants: chat-large (1123w, 100/100), prose-12b (1148w, 100/100)
+- **chat-large:** Strongest in its evocative internal monologue regarding the "Executive" persona versus the private self, and the "peace in the middle of a riot" metaphor; weakest in slightly repetitive "heartbeat" descriptors and a lack of specific backstory.
+- **prose-12b:** Strongest in the inclusion of the "coffee incident" backstory and the tactile detail of the silver watch; weakest in slightly cliché dialogue ("Penny for your thoughts") and a more generic narrative flow.

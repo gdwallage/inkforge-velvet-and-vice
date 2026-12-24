@@ -54,7 +54,7 @@ Then Callum pushed off the worktop and walked back towards me. He stopped an arm
 
 "Do what?"
 
-"Rewrite it into a mistake so it feels tidier." He dropped his voice a notch, no tease left in it now. "I didn't walk you up Chiltern Street because of the rain. I left my Bianchi locked outside the pub and paid a black cab twelve quid to wait round the corner while you went up in the lift—no, I didn't even get that far. I decided I wasn't going home somewhere around the second round when you started tearing apart the client's brief on a soggy coaster."
+"Rewrite it into a mistake so it feels tidier." He dropped his voice a notch, no tease left in it now. "I didn't walk you up Chiltern Street because of the rain. I left my Bianchi locked outside the pub and paid a black cab twelve quid just so I had an excuse to walk you up Chiltern Street to your door. I decided I wasn't going home somewhere around the second round when you started tearing apart the client's brief on a soggy coaster."
 
 My grip tightened on the tea towel. "Callum—"
 
