@@ -5,7 +5,8 @@ pov: Tessa Wren (1st Person)
 tone: Explicit Slow-Burn Vanilla · Positional shift, angle & tempo escalation
 heat_level: 5
 setting: Tessa's Marylebone Flat
-sexual_activity: Penetration, shifting from missionary to hands-and-knees/sideways, raw dirty talk
+sexual_activity: Penetration, shifting from missionary to hands-and-knees/sideways,
+  raw dirty talk
 status: ready
 published: true
 love_interest: Callum Reid

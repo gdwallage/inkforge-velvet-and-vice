@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 01: Bramble's Verdict
+---
+
+# Chapter 01: Bramble's Verdict
 
 I woke up smelling cedarwood before I opened my eyes.
 

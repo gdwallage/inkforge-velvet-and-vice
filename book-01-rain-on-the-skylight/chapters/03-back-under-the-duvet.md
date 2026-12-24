@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 03: Back Under the Duvet
+---
+
+# Chapter 03: Back Under the Duvet
 
 Rain had shifted from a rattle to a steady grey hush across the skylight by the time we made it back to the bedroom.
 

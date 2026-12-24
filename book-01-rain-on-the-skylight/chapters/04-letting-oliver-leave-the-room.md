@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 04: Letting Oliver Leave the Room
+---
+
+# Chapter 04: Letting Oliver Leave the Room
 
 The buzz against the oak nightstand wasn't loud, yet it sliced cleanly through the warm hush of the duvet.
 

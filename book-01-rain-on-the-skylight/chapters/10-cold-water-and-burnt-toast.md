@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 10: Cold Water & Burnt Toast
+---
+
+# Chapter 10: Cold Water & Burnt Toast
 
 Ten minutes after the bedroom finally stopped spinning, we were both absurdly proud of ourselves for locating the floor.
 

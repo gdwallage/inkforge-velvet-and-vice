@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 05: Asking Without Performing
+---
+
+# Chapter 05: Asking Without Performing
 
 I reached past Callum's shoulder, held down the side button on my phone until the red slider appeared, and dragged it cleanly across the glass.
 

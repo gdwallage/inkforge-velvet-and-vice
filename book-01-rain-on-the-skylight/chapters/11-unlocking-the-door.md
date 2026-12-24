@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 11: Unlocking the Door
+---
+
+# Chapter 11: Unlocking the Door
 
 By half past one, Callum's damp leather jacket on the hallway hook had mostly stopped dripping onto the parquet floor.
 

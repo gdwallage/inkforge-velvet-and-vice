@@ -10,7 +10,9 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 02: The Unspoken Line
+---
+
+# Chapter 02: The Unspoken Line
 
 The kettle clicked off with a sharp snap that neither of us moved to answer.
 

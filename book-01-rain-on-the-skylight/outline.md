@@ -7,49 +7,60 @@ genre: Sensual Slow-Burn Vanilla Erotic Romance (18+ NSFW · Heat 3/5)
 content_rating: 18+ NSFW
 explicitness: unabridged_vanilla_nsfw
 language_profile: direct_british_18_plus_anatomical
-ghostwrite_directive: >-
-  Everyday vanilla heterosexual intimacy—NO kink/restraints/safewords/thriller plots—
-  written with unabridged 18+ NSFW direct British anatomical language, explicit
-  sensory detail, dirty talk that fits Tessa & Callum, and zero fade-to-black.
-  Follow the Heat & Tension Spec: single ascending escalation ladder, deliberate
-  delay / stop-start control, workplace friction, zero Hallmark wrap-ups.
+ghostwrite_directive: 'Everyday vanilla heterosexual intimacy—NO kink/restraints/safewords/thriller
+  plots— written with unabridged 18+ NSFW direct British anatomical language, explicit
+  sensory detail, dirty talk that fits Tessa & Callum, and zero fade-to-black. Follow
+  the Heat & Tension Spec: single ascending escalation ladder, deliberate delay /
+  stop-start control, workplace friction, zero Hallmark wrap-ups.'
 rag_limit: 8
 rag_min_score: 0.35
 rag_focus:
-  - explicit vanilla adult intimacy
-  - oral and manual foreplay
-  - slow spooning sex and grinding
-  - natural British dirty talk
+- explicit vanilla adult intimacy
+- oral and manual foreplay
+- slow spooning sex and grinding
+- natural British dirty talk
 primary_setting: Tessa's Chiltern Street Flat (Flat 3B, Marylebone, London W1)
 love_interest: Callum Reid
 locked_cast:
-  - Tessa Wren (narrator, 28, Senior Account Director at Wren & Co., 1st-person 'I')
-  - Callum Reid (27, Shoreditch Creative Director at Wren & Co.; Manchester-born, tattooed forearms, Bianchi bike, Escentric Molecules 01)
-  - Bramble (Tessa's oversized spaniel mix)
-  - Mrs. Patel (downstairs neighbour, brief hallway/buzzer mention only)
+- Tessa Wren (narrator, 28, Senior Account Director at Wren & Co., 1st-person 'I')
+- Callum Reid (27, Shoreditch Creative Director at Wren & Co.; Manchester-born, tattooed
+  forearms, Bianchi bike, Escentric Molecules 01)
+- Bramble (Tessa's oversized spaniel mix)
+- Mrs. Patel (downstairs neighbour, brief hallway/buzzer mention only)
 forbidden_character_names:
-  - Julian Cross
-  - Marcus Sterling
-  - Mr. Thompson
-  - Dominic Mercer
-  - Alistair Thorne
-  - Sebastian Kerr
-  - Noel Brennan
-  - Theo Bellamy
-  - Camille Vance
+- Julian Cross
+- Marcus Sterling
+- Mr. Thompson
+- Dominic Mercer
+- Alistair Thorne
+- Sebastian Kerr
+- Noel Brennan
+- Theo Bellamy
+- Camille Vance
 pov: Tessa Wren (1st Person)
 tense: past
 heat_level: 3
-series_arc_phase: Night 1 of 80 — Opening night of the Black-Ribbon Moleskine (do NOT resolve the 80-night arc!)
+series_arc_phase: Night 1 of 80 — Opening night of the Black-Ribbon Moleskine (do
+  NOT resolve the 80-night arc!)
 target_words: 38000
 status: ready
 published: true
 adult_content: true
-blurb: 'A drenched Sunday morning in Marylebone is supposed to be Tessa Wren''s sanctuary—espresso, Bramble hogging the duvet, and no obligations before Monday''s pitch on Wardour Street. Instead, Callum Reid is still asleep in her bed, his tattooed arm slung across her waist and a faint trace of Escentric Molecules 01 lingering on her pillowcase.
+blurb: 'A drenched Sunday morning in Marylebone is supposed to be Tessa Wren''s sanctuary—espresso,
+  Bramble hogging the duvet, and no obligations before Monday''s pitch on Wardour
+  Street. Instead, Callum Reid is still asleep in her bed, his tattooed arm slung
+  across her waist and a faint trace of Escentric Molecules 01 lingering on her pillowcase.
 
 
-  They work across the glass from each other every day, which is exactly why Tessa swore she wouldn''t cross that line—especially not two weeks after closing the door on her controlling ex. Yet with nowhere to be and the morning stretching unhurried ahead of them, neither of them is rushing to get dressed. What follows is lazy, breathless, skin-against-skin honesty: teasing, friction, and the quiet risk of letting someone who knows her coffee order see her completely unguarded.'
-jacket_tease: He sits across from her glass office on Wardour Street every Monday—which makes waking up with Callum Reid's arm across her waist on a rainy Marylebone Sunday a very dangerous start to eighty nights.
+  They work across the glass from each other every day, which is exactly why Tessa
+  swore she wouldn''t cross that line—especially not two weeks after closing the door
+  on her controlling ex. Yet with nowhere to be and the morning stretching unhurried
+  ahead of them, neither of them is rushing to get dressed. What follows is lazy,
+  breathless, skin-against-skin honesty: teasing, friction, and the quiet risk of
+  letting someone who knows her coffee order see her completely unguarded.'
+jacket_tease: He sits across from her glass office on Wardour Street every Monday—which
+  makes waking up with Callum Reid's arm across her waist on a rainy Marylebone Sunday
+  a very dangerous start to eighty nights.
 ---
 
 # Book 01: Rain on the Skylight — Bespoke 20-Chapter Novella Outline (38,000w)
