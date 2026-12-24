@@ -2,50 +2,50 @@
 chapter_number: 9
 title: Release
 pov: Tessa Wren (1st Person)
-tone: Vanilla Romance · Sunday midday peak intimacy
-heat_level: 3
+tone: Explicit Slow-Burn Vanilla · Single earned peak climax & immediate aftermath
+heat_level: 5
 setting: Tessa's Marylebone Flat
-sexual_activity: Grounded, unhurried climax & shared exhaustion
+sexual_activity: Intense climax together & breathless physical collapse
 status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 09: Release
+---
 
-For three slow breaths after I said his name, the only thing moving in the room was the thin shift of grey light across the skylight.
+# Chapter 09: Release
 
-Then Callum's forearm locked cleanly around my waist, pulling me back flush against his chest as the rhythm rolled in again—slower at first, then heavier, deeper, every inch of contact unhurried and impossible to ignore.
+Hearing his own name tore the last scrap of restraint clean off him.
 
-My palm pressed flat over the back of his hand against my stomach. The tension coiled low inside me had stopped feeling like a climb and started feeling like heat stacked right behind my ribs, waiting for the smallest push to tip over completely.
+Callum's fingers clamped tight onto my hipbones, dragging me flush back against his thighs as his hips drove hard and fast—deep, uneven, relentless thrusts that sent the wooden frame knocking steadily against the skirting board. His free hand slid straight around my ribs to flatten hard against my lower belly while his thumb worked my clit in tight, unforgiving circles.
 
-"Callum," I gasped, losing the thread halfway through the breath.
+Every breath ripped sharp out of my chest. My elbows slid forward into the crumpled pillows, cheek crushed hot against the damp cotton as my cunt clenched wildly around him—slick, swollen, burning right on the ragged edge.
 
-"I've got you, Tess," he murmured—not smooth, not rehearsed, his Manchester vowels dropping rough and clipped against my damp shoulder blade. "Don't hold back. Let it happen."
+"Right there—oh god, Callum, don't stop—I'm gonna come—"
 
-The next stroke hit the exact spot that broke my balance cleanly in half.
+"Come for me, Tess," he rasped, voice shot completely rough, breath slamming hot against the back of my damp shoulder. "Let go. Let me feel you break."
 
-My thighs locked tight against his knee, a sharp, breathless cry tearing straight out of my throat without a single thought left behind it to edit how loud it sounded. Heat spilled loose everywhere at once—tight pulses rolling slow and dizzying through my belly, leaving my fingers knotted white into the crumpled Egyptian cotton and every muscle down my back trembling hard against his chest.
+Two more deep, heavy thrusts split my control wide open.
 
-Callum stayed right with me—holding me anchored inside the shake, pressing damp, uneven kisses against the nape of my neck until his own breath fractured sharply beside my ear. Two more ragged thrusts, a low groan pulled straight from his throat, and he went still flush against my spine, forehead dropping softly between my shoulder blades as both of us stayed tangled breathless in the centre of the wrecked mattress.
+A raw, loud cry tore straight out of my throat—zero restraint, zero polite muffling—as the orgasm hit hard and blinding, my inner walls clamping violently tight around his cock while every muscle down my thighs and lower back shook uncontrollably. Wet warmth spilled slick across his hand; my fingers ripped white wrinkles into the pillowcase beneath my face.
 
-Neither of us spoke for a long minute.
+Callum didn't pull back an inch—riding me hard straight through every spasming pulse until a guttural, ragged groan tore straight from his throat. His grip locked bruised-tight on my hips as he drove deep to the hilt, burying himself completely as he came hard inside me—jerking twice, three times, thick hot pulses flooding deep while his chest dropped heavy across my damp back.
 
-The flat gradually came back into focus around the edges of the silence: the steady, ordinary tick of the bedside clock, the faint hum of the fridge down the corridor, a bus shifting gears two streets over along Baker Street.
+For a full minute neither of us moved except to drag air back into our lungs.
 
-My chest lifted and fell against his damp arm, slowly finding its way back down towards normal.
+My knees gave out slowly, sliding us sideways down onto the tangled duvet until we collapsed chest to spine—sweat cooling thin between my shoulder blades, slick skin stuck together where the fitted sheet had popped clean off the bottom corner of the mattress.
 
-Eventually Callum exhaled—a long, shaky sound that warmed the hollow behind my ear—and shifted slightly so his chin rested lightly on my shoulder.
+Down the hall, the fridge hummed softly. Beside the lamp, the clock ticked steadily past 11:48 a.m.
 
-"Well," he rasped, voice half gone. "I think we officially owe the duvet an apology."
+Eventually Callum shifted half an inch back, pressing one lazy, damp kiss right onto the sweat-damp hollow of my shoulder blade before sliding gently free. A cool rush of air hit between my thighs immediately, followed by the soft weight of his arm falling lazily across my ribs.
 
-A weak, breathless laugh shook out of me before I could stop it. I glanced down at the fitted sheet pulled completely off the bottom-left corner of the mattress, two pillows shoved halfway across the rug, and my stolen black tee crumpled in a knot beside the nightstand.
+"Bloody hell," he croaked, voice practically gone.
 
-"That corner wasn't even loose before you got here," I whispered.
+A weak, wrecked laugh shook out of my chest. I glanced sideways at the pillows knocked halfway onto the rug and my stolen t-shirt tangled around the bedpost.
 
-"You're blaming me?" He pressed a lazy kiss just below my ear, arms staying looped loosely across my ribs. "Give me five minutes to regain feeling in my left leg and I'll fix the sheet myself."
+"Told you not to ruin my sheets," I whispered, barely loud enough to carry over our breathing.
+
+He pulled a corner of the quilt halfway up over my bare hip, pressing his face into my damp hair with a muffled groan. "Give me five minutes to remember how my legs work, and I'll go fetch us some cold tap water."
 
 "Liar."
 
-"Massive liar," he agreed happily, turning his nose briefly into my damp hair. "Wait till you see how bad I am at folding corners."
-
-I rested my cheek softly against the pillow, staring across the rumpled linen without a single urge to check my phone, straighten the nightstand, or rehearse excuses for tomorrow morning's boardroom. For the first time in longer than I cared to remember, being thoroughly wrecked on a rainy Sunday felt entirely like mine.
+"Massive liar," he agreed quietly against my neck.

@@ -2,68 +2,64 @@
 chapter_number: 7
 title: Stop-Start & Slow Undressing
 pov: Tessa Wren (1st Person)
-tone: Vanilla Romance · Sunday late-morning escalation & deliberate delay
-heat_level: 3
+tone: Explicit Slow-Burn Vanilla · Sunday late morning, deliberate delay & oral focus
+heat_level: 4
 setting: Tessa's Marylebone Flat
-sexual_activity: Slow undressing, withholding, playful stop-start teasing, oral focus held at the brink
+sexual_activity: Stripping completely, oral sex, deliberate withholding at the brink
 status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 07: Stop-Start & Slow Undressing
+---
 
-The washed-black t-shirt finally hit the floor beside the rug, leaving only the cool brush of daylight air across my shoulders before Callum drew the heavy duvet back up over my ribs.
+# Chapter 07: Stop-Start & Slow Undressing
 
-"Hold still," he murmured against the hollow just beneath my ear.
+My sleep shorts finally joined his t-shirt beside the rug, leaving both of us completely bare beneath the grey skylight.
 
-"You've been saying that for ten minutes."
+I shoved his boxers down over his hips myself—hooking my heels behind his calves so he had to lift up and kick them clear across the floorboards—then rolled straight onto his lap before he could grab the duvet back over us.
 
-"And you're terrible at following directions."
+"Hold still," I said, straddling his thighs with my knees braced wide on the mattress, watching his eyes drop immediately to my flushed chest and bare thighs.
 
-His breath came warm and uneven against my damp nape as he hooked one tattooed arm firmly beneath my waist, sliding my cotton sleep shorts down over my hips without a shred of hurry. The linen dragged softly over my thighs, pooling down near my ankles until I kicked it free—bare skin meeting warm skin from shoulder blades to calves.
+"You're not very good at letting me lead, are you?"
 
-When my hips shifted instinctively back against him, seeking faster friction, Callum froze.
+"Didn't realise I'd signed a contract."
 
-His palm flattened firmly against my lower belly, holding me completely still against his chest.
+I leaned forward, bracing one hand flat against his sternum while my other hand sank down to grip his cock, pressing the flushed tip flat against my wet cunt—not sliding inside yet, just dragging slowly back and forth through my slickness until his pupils blew dark and his hands clamped hard onto my hips.
 
-"Not yet," he breathed, voice roughening half an octave.
+"Tessa—" His voice cracked half an octave lower, every ounce of dry agency cool stripped raw off his face.
 
-A frustrated little sound slipped straight out of my throat. "Callum—"
+"Thought you said we weren't rushing." I rolled my hips down a fraction harder, letting the thick ridge catch right against my clit. Wet, hot, slick friction that made my own thighs tremble. "Show me how patient you actually are."
 
-"Every time you rush, you miss the best bit." His mouth trailed slowly along the curve of my jaw, teeth grazing once, light enough to make my ribs tighten hard. "Stay with me here. Feel it before we chase anything."
+A rough curse broke out of him. His thumbs dug hard into the soft skin above my hipbones, lifting me half an inch clear before flipping us smoothly in one quick, effortless roll so my shoulder blades hit the crumpled pillows and he braced between my knees.
 
-The ticking bedside clock sounded impossibly loud—10:42 a.m., less than three hours before he had to pull his damp jacket back on and head out towards Hackney. Every minute inside the warm quilt felt stolen straight out of the middle of an ordinary London Sunday.
+Cool daylight hit my nipples instantly; they drew tight and aching under the breeze before his palms dragged down my ribs to nudge my thighs wide apart.
 
-Slowly, deliberately, he rolled me onto my back amidst the crumpled sheets. Cool air hit my chest for half a second before his palms covered it, broad and warm, thumbs sweeping lazily over peaked skin while his eyes stayed locked straight onto mine.
+"Keep your eyes open," he said flatly, voice stripped thin.
 
-"Keep your eyes open," he said softly.
+I didn't look away. My chest rose and fell hard, neck flushed bright red, watching him slide straight down the mattress between my legs until his chin brushed the damp inner crease of my thigh.
 
-My fingers knotted into the pillows above my head. It felt absurdly exposed—bright grey skylight overhead, zero shadows left to hide behind, Monday's Creative Director watching every tiny flinch across my face with naked, unhurried curiosity.
+"You're gorgeous like this," he murmured, breath hot right against my swollen labia. "Loud. Wet. Stop hiding."
 
-When he slid lower down the bed, resting both hands solidly over the inside of my thighs to nudge them gently apart, my stomach dropped straight through the mattress.
+His tongue landed flat and firm along my cunt—dragging slowly all the way up from my opening to the hood of my clit before closing his lips right around it and sucking gently.
 
-"Stop looking like you're about to apologise," he muttered, pressing one soft, distracting kiss to the inner edge of my knee.
+My heels slammed down into the mattress. My fingers twisted white in the thick dark hair at the back of his skull, holding his face squarely where I needed it.
 
-"I'm not—"
+"Oh—fuck, Callum, right there—"
 
-The rest of the sentence broke cleanly in two as his mouth finally landed where I'd been aching for it all morning.
+He hummed low directly against my clit—the vibration shooting straight through my hips—and slid two thick fingers deep inside me at the exact same second, curling them firmly upward against the front wall while his mouth stayed locked tight.
 
-Warm, deliberate, maddeningly unhurried. Zero mechanical rushing—just patient, attentive pressure that listened to every single hitch in my breath. My knee knocked clumsily against his shoulder once; he didn't blink, just let out a low, amused hum that vibrated straight through every nerve ending I had and sent my back arching clean off the linen.
+The wet, steady rhythm stripped every coherent thought right out of my skull. My breath came in sharp, frantic little gasps; my back lifted clean off the sheet, thighs clamping tight around his ears as his thumb tapped sharp, relentless circles beside his tongue.
 
-Heat stacked lower, tighter, pulling every scattered thought about Wardour Street and Oliver and tomorrow morning down to one thin bright wire stretched almost to breaking.
+"Don't stop—please, god, I'm right there—"
 
-My heels dug hard into the mattress. "Callum—oh god, right there—don't stop—"
+And two seconds shy of coming apart, Callum pulled both his mouth and fingers clean off me, resting his slick chin right against my hipbone while my chest heaved furiously against the cool air.
 
-And right on the brink—two seconds shy of tipping over—he eased back cleanly, resting his damp cheek against my thigh while my chest heaved raggedly against the cool air.
+I stared down at him, completely breathless, skin flushed and stinging with frustrated heat.
 
-I blinked down at him through blurred focus, breathless and furious and thoroughly undone.
+"Are you actually taking the piss?" I gasped.
 
-"Are you actually joking?" I gasped.
+His wet mouth curved into a sharp, wicked half-grin. "You started it."
 
-His crooked grin flashed dark against the pale sheet. "Told you I wasn't rushing."
+Before he could move another inch, I gripped his shoulders, hauled him straight up my body until his cock pressed hot and throbbing against my belly, and flipped my hands down to steer him squarely to my entrance.
 
-Before he could laugh any harder, I grabbed two fistfuls of his damp hair and hauled him straight back up the mattress until his shoulders blocked out the skylight. I flipped us onto our sides—back flush to his chest, leg hooked tight over his hip, heels tangling cleanly beneath the duvet.
-
-"No more stopping," I whispered unevenly, pulling his tattooed forearm firmly back across my waist.
-
-His low exhale hit the back of my neck, every shred of lazy amusement finally stripped bare. "Good."
+"My turn to talk," I whispered against his ear, biting hard on the edge of his jaw. "Stop teasing me and fuck me."

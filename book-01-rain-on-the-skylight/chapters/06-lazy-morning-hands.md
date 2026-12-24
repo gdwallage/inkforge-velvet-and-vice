@@ -2,78 +2,56 @@
 chapter_number: 6
 title: Lazy Morning Hands
 pov: Tessa Wren (1st Person)
-tone: Vanilla Romance · Sunday morning, no rush
-heat_level: 3
+tone: Explicit Slow-Burn Vanilla · Sunday morning, direct 18+ heat
+heat_level: 4
 setting: Tessa's Marylebone Flat
-sexual_activity: Lazy morning tactile warm-up & slow touching
+sexual_activity: Reciprocal tactile warm-up, manual stimulation, unguarded vocal reactions
 status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 06: Lazy Morning Hands
+---
 
-We didn't hurry onto our backs or chase some dramatic rush to the centre of the mattress. Instead, we stayed tangled sideways across the crumpled linen—my knee hooked loosely between his calves, his bare forearm braced over the curve of my waist while the grey skylight softened every angle in the room.
+# Chapter 06: Lazy Morning Hands
 
-When Callum shifted closer, his watchless wrist bumped the small of my back—cool skin against the warm hollow just above my sleep shorts—and a surprised yelp slipped straight out of me.
+We stayed sideways across the crumpled linen—my leg hooked over his hip, his bare forearm braced over my waist—until his cold, watchless wrist bumped the small of my back and a sharp yelp jumped straight out of me.
 
-"Oh, god—are your hands always made of ice?"
+"Christ—are your hands always made of ice?"
 
-He laughed low against my collarbone, immediately rubbing his palms together like he was trying to light a scout campfire under the quilt. "Manchester circulation. Sorry. Give me ten seconds."
+He laughed low against my collarbone, immediately rubbing his palms together under the quilt like a bloke waiting for a bus in January. "Manchester circulation. Give me ten seconds."
 
 "You're banned from the bed until you defrost."
 
-"Not a chance." He tucked his cold fingers neatly against my ribs under the cotton instead, warming them shamelessly right over my pulse until I squirmed and laughed hard enough that the mattress creaked beneath us.
+"Not a chance." He slid them straight up beneath the hem of my cotton shorts instead, planting both cool palms flat against the warm curve of my arse until I squirmed and laughed so hard the slats creaked beneath us.
 
-That was the disarming part about Callum Reid: even half-naked under my duvet, with Monday's glass boardroom waiting less than twenty-four hours away, he didn't act like intimacy was a glossy advert he had to direct. He laughed when my elbow caught his chin. He kissed the tip of my nose when I grimaced at his cold thumb. Everything felt human, unpolished, and astonishingly easy to breathe inside.
+"Callum!"
 
-Gradually the laughter slowed down into something warmer and heavier.
+"Told you I'm resourceful."
 
-His palms heated up against my skin—broad, calloused lightly across the base of his fingers from sketching and holding bike handlebars through London winters. They moved unhurriedly now: across my ribs, up the shallow slope of my collarbone, pausing along the ridge of my shoulder where the strap of my sleep shorts slipped lower without either of us rushing it.
+His hands heated up fast—broad, lightly calloused across the knuckles from sketching and gripping bike bars through London rain. Slowly, the laughter dropped out of my throat. When he shifted his grip wider, squeezing both cheeks once before his fingertips dragged forward along my hipbone, my stomach tightened instantly.
 
-I closed my eyes and let my head tip back into the goose-down pillow.
+I stopped waiting for him to set the tempo. I slid my own hand flat down his chest—over warm, dark hair and the hard ridge of his ribs—all the way to the waistband of his boxers, hooking my thumb straight under the elastic.
 
-Every brush of his thumb felt louder in the quiet flat. Downstairs, a delivery van rattled briefly along Chiltern Street before fading around the corner. Somewhere near the wardrobe, Bramble snored once, soft and contented, buried safely in the dark green velvet armchair.
+Callum's breath stalled halfway in. His hips twitched forward against my palm—hard, thick, already hot through the thin cotton.
 
-Callum's lips followed the trail his fingers had started—never wet or sloppy, just warm, attentive kisses laid along the hollow beneath my throat, the sharp edge of my collarbone, the soft skin just inside the curve of my arm. His teeth grazed lightly once, making my breath catch sharply against the roof of my mouth.
+"Look at you," I murmured, pressing the heel of my hand lightly down along his length and feeling the involuntary jump beneath my wrist. "Thought you were the patient one."
 
-Out of pure, ingrained habit—two years of sharing walls with a man who treated noise like poor manners—I clamped my lips shut, swallowing the sound back down into my chest.
+"Keep doing that," he rasped, Manchester vowels thickening sharp right behind my ear, "and we'll see how patient I am."
 
-Callum stopped at once.
+I squeezed once, slow and deliberate, through the cotton before sliding my hand beneath it to wrap my fingers directly around the bare heat of his cock. Smooth, flushed, twitching hard in my grip. A low groan pulled straight out of his chest before he could bite it back—his forehead dropping sharply onto my shoulder.
 
-He didn't move a muscle away; he just turned his head slightly against my neck so his cheek brushed mine, his hand pausing flat against my stomach where my ribs were still held too tight.
+"Jesus, Tessa—"
 
-"Hey," he murmured right beside my ear. "Don't do that."
+"Don't edit yourself, Reid," I whispered, echoing his own line right back at him as I ran my thumb across the slick tip.
 
-"Do what?" My voice came out thin, slightly breathless.
+His jaw clenched against my collarbone, one sharp curse leaving his teeth. In answer, his hand slid cleanly down between my thighs, slipping past the thin wet gusset of my sleep shorts straight to my cunt. His knuckles pressed once against the damp folds before two fingers pushed smoothly between them, slick immediately, circling my clit in slow, firm pressure.
 
-"Swallow it." He shifted up just enough to catch my eye, dark gaze steady and impossibly gentle. "You just bit half a breath in two. Don't edit yourself for me, Tess."
+My back bowed straight off the pillow. A bright, unguarded sound ripped out of my throat—loud enough that two weeks ago I'd have clamped my mouth shut before Oliver could make a dry joke about the neighbours.
 
-Heat rushed across my cheekbones—not shyness over being naked beside him, more the sharp, sudden embarrassment of being caught red-handed performing an old reflex I hadn't even realised I still carried.
+Callum didn't smile or tease. His palm flattened hard against my stomach while his fingertips worked tighter, faster, drawing a wet, unmistakable slickness across my thighs.
 
-"Oliver used to..." I trailed off, swallowing once. "He wasn't cruel about it. He just made quiet jokes if I got too loud. Said the neighbours below could hear everything. After a while you just stop letting yourself make a sound."
+"Fuck, you're soaked," he muttered right against my neck, biting lightly at the pulse beating wild under my jaw. "And here I was trying to be polite about Sunday morning."
 
-Callum exhaled slowly through his nose, his thumb sliding over the soft skin just beneath my bottom rib. "Mrs. Patel watches *Corrie* at half volume until midnight. She's not keeping notes through the plaster."
+"Don't be polite." My wrist sped up around his cock, dragging firm from base to head, feeling his balls draw tight against my palm while his breath broke ragged against my damp hair. "Just touch me properly."
 
-A small, breathless laugh slipped past my guard. "That's romantic."
-
-"I'm a poet." He dipped down, brushing his lips softly over the corner of my mouth before trailing them back to the sensitive curve below my ear. "I want to hear what actually feels good to you. Not the polite version."
-
-Something heavy and knotted unhooked quietly behind my breastbone.
-
-When his palm slid back down over my waist, dipping lazily beneath the elasticated hem of my cotton shorts to cup the warm curve of my hip, I didn't pull my breath back in. I let the low sigh escape openly against his shoulder, my fingers curling into the thick dark hair at the nape of his neck.
-
-His whole chest expanded beneath my palm—a quiet, unmistakable flicker of satisfaction as he felt me stop holding back.
-
-"Better," he whispered, voice roughening just around the vowels as his palm moved wider, slower, grazing lower across my belly until my hips tilted instinctively up to meet him.
-
-"Don't stop," I breathed, surprising even myself with how plain it sounded.
-
-No performance. No guessing whether my shoulders looked flattering against the pillows. Just his warm, patient hands teaching me how good it felt to stay entirely inside my own skin for a change.
-
-Callum's fingers stayed over the edge of the cotton, resting lightly against the warmth between my thighs as his thumb began a slow, teasing circle—never forcing the pace, just testing how quickly my breathing changed when I let him read the truth of it.
-
-A sharp hitch tore from my throat before I could think twice.
-
-His crooked grin warmed straight against my jaw. "There she is."
-
-I tugged his shoulder down closer, refusing to let him smile at me from three inches away—and when his mouth found mine again, deep and unhurried, I stopped keeping track of Monday morning entirely.
+His free hand gripped my chin, turning my face back just enough so his mouth caught mine hard—swallowing the next breathless moan straight off my tongue while both of us kept moving, testing how fast we could push the other one past pretending.

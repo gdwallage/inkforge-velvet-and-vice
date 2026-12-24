@@ -2,64 +2,62 @@
 chapter_number: 8
 title: Unhurried Grinding
 pov: Tessa Wren (1st Person)
-tone: Vanilla Romance · Sunday morning, no rush
-heat_level: 3
+tone: Explicit Slow-Burn Vanilla · Positional shift, angle & tempo escalation
+heat_level: 5
 setting: Tessa's Marylebone Flat
-sexual_activity: Peak slow-burn spooning rhythm
+sexual_activity: Penetration, shifting from missionary to hands-and-knees/sideways, raw dirty talk
 status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----# Chapter 08: Unhurried Grinding
+---
 
-By midday, the flat had warmed up behind the steady drumming of rain along the skylight, the white linen tangled around our ankles while we stayed pressed chest to spine along the centre of the mattress.
+# Chapter 08: Unhurried Grinding
 
-There was nothing lazy left in the rhythm now.
+He didn't hesitate for half a second.
 
-Callum moved behind me with deep, unhurried steadiness—every stroke deliberate, drawing almost all the way back before sliding home again along that exact maddening angle that left my stomach twisting tight around every breath. Sweat cooled thinly between my shoulder blades, mixing with the warm cedar trace of *Escentric Molecules 01* rising off his skin.
+Callum braced one forearm beside my ear, reached between us to steady his cock against my soaked entrance, and pushed inside slowly—stretching me inch by thick inch until both of us stopped moving completely, foreheads knocking together while a raw, breathless gasp tore clean out of my throat.
 
-"Right there," I gasped, my own voice ragged against the damp pillowcase. "Callum—god, don't change a thing."
+"Fuck," he muttered, chest heaving heavy against my breasts. "Feels insane, Tess."
 
-"Not planning to." His words broke halfway through, clipped short by a low exhale straight against the back of my neck. His tattooed forearm tightened cleanly across my lower belly, anchoring my hips back against his so every rolling tilt met him without wasted space.
+My heels hooked instantly behind his thighs, dragging him flush to the hilt. For three slow beats we just breathed hard inside each other's mouths—sweat prickling along my collarbones, his pulse hammering thick and hard right inside me, the damp cedarwood trace of *Escentric Molecules 01* mixing with the sharp salt of skin.
 
-My fingers knotted into the duvet beneath my knees. Every nerve from my chest down felt pulled taut like guitar wire—not sharp or panicked, just bright, heavy heat gathering lower with every slow beat of his hips.
+"Move," I breathed.
 
-With Oliver, sex had always felt like crossing a checklist before turning the bedside lamp off. Get there quietly, tidy up, sleep facing opposite walls.
+He drew almost all the way out and drove straight back in—slow, heavy, grinding his pelvis squarely against my clit on every deep forward push. The headboard thumped once against the Victorian plaster.
 
-With Callum, every breath felt deliberately drawn out, as though neither of us wanted to rush past the edge of losing control. His palm slid an inch higher across my stomach, steadying my ribcage while his mouth brushed damp kisses across the crest of my shoulder.
+I wrapped my ankles tighter around his waist, tilting my hips upward to meet him stroke for stroke—not soft, not polite, wanting the weight and slap of skin every time he buried himself to the base.
 
-"You feel incredible, Tess," he muttered, Manchester vowels slurring darker and rougher right behind my ear. "Trying very hard not to lose my head here."
+"Look at me," he rasped, jaw clenched hard, dark eyes fixed dead onto mine. "Every single time I watched you walk into that glass boardroom in that grey skirt, this is what I was thinking about."
 
-"Then stop trying."
+Heat flashed fierce straight across my ribs. "Yeah? While we were pitching Aldgate?"
 
-A tight, breathless laugh vibrated straight against my spine. His teeth caught lightly along the ridge of my shoulder before his other hand slipped between our bodies, fingers finding me cleanly where we joined. His thumb moved in slow, steady circles timed precisely with the deep pull of his hips.
+"Especially during Aldgate."
 
-My knees gave slightly into the mattress. A long, unguarded moan tore straight out of my throat—loud enough that two weeks ago I would have buried my face straight into the mattress out of embarrassment. Now I didn't care. I arched my back harder into him, chasing the friction, my hand reaching blindly behind my hip to grip the damp muscle of his thigh.
+A breathless, filthy little laugh jumped out of my throat right before the tempo broke harder. His hand slid under my knee, hooking my leg high up over his tattooed forearm so the angle changed sharply—deeper, rougher, dragging directly over every raw nerve inside me until my eyes squeezed shut and a sharp, loud moan broke completely loose.
 
-"That's it," he breathed unevenly, every smooth agency defence stripped clean off his voice. "Let me hear you."
+"Open them," he muttered, thumb dropping squarely onto my clit to rub fast, firm circles in time with his thrusts. "Don't shut me out."
 
-The tempo deepened just a fraction—heavier, closer, breath colliding awkwardly in the humid space between our faces. My heels hooked tighter against his calves, pulling him flush with nothing left between us but heat and skin and the unsteady thump of his pulse hammering directly against my shoulder blade.
+My eyes snapped straight back onto his—pupils wide, face flushed, zero composure left anywhere in the room.
 
-My thoughts shrank down to simple physical facts: the slide of his sweat-slick forearm under my ribs, the soft knock of the headboard against the plaster, the dizzy, rising coil pulling tighter behind my navel with every single stroke.
+When my thighs started to shake too hard to hold the angle, I pushed flat against his chest, rolling us smoothly over until he dropped back onto the crumpled pillows and I climbed straight astride his hips, sliding all the way down his cock until my knees sank deep into the mattress on either side of his ribs.
 
-I was seconds away—balanced right on the thin bright edge where thinking stops entirely.
+Callum let out a sharp, stunned curse—both hands flying immediately to grip my arse, steadying me as I rolled my hips hard in slow, filthy circles before lifting up and dropping straight back down faster, louder, watching his own composed face finally fracture underneath me.
 
-And then Callum slowed deliberately, holding deep inside me, his fingers curling firmly across my hipbone until my trembling hips stilled against his.
+"Fuck—Tessa—don't stop doing that—"
 
-A sharp, frustrated whimper broke out of me. "Callum—please—"
+"Thought you liked taking it slow," I gasped, leaning forward so my bare breasts brushed straight over his slick chest, grinding harder until his thumbs bit bright red marks into my hips.
 
-"Look at me," he whispered, voice barely holding together.
+His eyes squeezed shut for half a second, jaw tight, breath ragged. "Forget slow."
 
-"What?"
+In one sudden, fluid heave he lifted me forward onto my hands and knees along the centre of the wrecked mattress, kneeling close behind me with one broad palm spread flat between my shoulder blades and the other locking hard onto my hip.
 
-"Don't hide facing the window." His palm slid gently along my waist, encouraging without forcing, until I turned my head over my shoulder to meet his eyes directly.
+He drove straight back in from behind—deeper than before, slick slap of skin ringing loud against the quiet flat, tempo finally snapping from slow and heavy to urgent and completely breathless.
 
-His pupils were blown dark, jaw clenched tight with effort, damp hair sticking across his forehead. There was zero smooth detachment left anywhere on his face—just raw, unguarded focus trained solely on mine.
+"Callum—oh god—right there, harder—"
 
-"Say my name," he murmured against the corner of my jaw. "Not the ceiling. Just me."
+"Say it again," he groaned right against the curve of my spine, teeth grazing sweat-damp skin as his thumb slipped around between my thighs to press sharp directly onto my clit. "Don't hide from me now. Say my name."
 
-Heat flooded behind my ribs all at once—sharper than the friction, impossibly exposed, because saying it while looking straight into his eyes meant admitting this wasn't just a borrowed body on a grey Sunday. It was *him*.
+I looked back hard over my shoulder, meeting his blown dark eyes directly without blinking.
 
-"Callum," I breathed, holding his gaze without blinking.
-
-His eyes squeezed shut for half a second like the single syllable had cracked something wide open inside him. Then he pressed his forehead briefly against my temple, hooked his fingers tight over my stomach again, and let the rhythm roll back in—deeper, steadier, refusing to drop a single inch of contact as we tipped together towards the edge.
+"Callum—fuck, Callum, right there—"
