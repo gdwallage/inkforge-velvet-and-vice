@@ -1,6 +1,6 @@
 ---
 id: 03-getting-ready-in-marylebone-ensemble-compare
-title: 'Multi-Model Compare & Merge: Getting Ready in Marylebone'
+title: 'Multi-Model Compare & Merge: Two O''Clock Shadows & Coffee'
 target_type: chapter
 target_id: velvet-and-vice/book-01-rain-on-the-skylight/chapters/03-getting-ready-in-marylebone.md
 writers:
@@ -11,24 +11,9 @@ judge: chat-large
 status: resolved
 ---
 
-# Multi-Model Compare & Merge: Getting Ready in Marylebone
+# Multi-Model Compare & Merge: Two O'Clock Shadows & Coffee
 
-## Scene 1 — Variants: prose-12b (1059w, 100/100), author-deep (1987w, 100/100)
-Judge (chat-large) failed (Client error '400 Bad Request' for url 'http://litellm:4000/v1/chat/completions'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400); selected best draft (prose-12b).
-
-## Scene 2 — Variants: prose-12b (1063w, 88/100)
-Single surviving draft (prose-12b); others errored: chat-large: Client error '400 Bad Request' for url 'http://litellm:4000/v1/chat/completions'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400; author-deep: 
-
-## Scene 3 — Variants: prose-12b (1876w, 88/100), author-deep (3713w, 88/100)
-Judge (chat-large) failed (Client error '400 Bad Request' for url 'http://litellm:4000/v1/chat/completions'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400); selected best draft (prose-12b).
-
-## Scene 4 — Variants: prose-12b (1111w, 94/100), author-deep (2446w, 94/100)
-Judge (chat-large) failed (Client error '400 Bad Request' for url 'http://litellm:4000/v1/chat/completions'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400); selected best draft (prose-12b).
-
-## Scene 5 — Variants: prose-12b (657w, 94/100), author-deep (566w, 100/100)
-Judge (chat-large) failed (Client error '400 Bad Request' for url 'http://litellm:4000/v1/chat/completions'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400); selected best draft (author-deep).
+## Scene 1 — Variants: chat-large (1215w, 100/100), prose-12b (940w, 88/100), author-deep (2924w, 88/100)
+- **chat-large:** Strongest on sensory grounding (Egyptian cotton, *Escentric Molecules 01*) and authentic UK realism (oat flat white, Marylebone setting). Weakness: The internal monologue regarding the boardroom is slightly safe and lacks the "dryly funny" edge of the persona.
+- **prose-12b:** Weakness: Total failure of POV lock (uses 3rd person "Tessa"), heavy reliance on "AI-slop" clichés ("heart fluttered," "sense of calm"), and lacks any specific British texture.
+- **author-deep:** Strongest on the physical texture of the silk sleepwear and the "playing with fire" subtext. Weakness: Massive continuity breach (introduces Oliver at the office, violating the "never enters the scene" rule) and excessive use of banned "shiver down her spine" tropes.

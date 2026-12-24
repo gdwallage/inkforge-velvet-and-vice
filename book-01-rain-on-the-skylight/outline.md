@@ -26,7 +26,7 @@ tense: past
 heat_level: 3
 series_arc_phase: Night 1 of 80 — Opening night of the Black-Ribbon Moleskine (do NOT resolve the 80-night arc!)
 target_words: 38000
-status: draft
+status: ready
 published: true
 adult_content: true
 blurb: 'A drenched Sunday morning in Marylebone is supposed to be Tessa Wren''s sanctuary—espresso, Bramble hogging the duvet, and no obligations before Monday''s pitch on Wardour Street. Instead, Callum Reid is still asleep in her bed, his tattooed arm slung across her waist and a faint trace of Escentric Molecules 01 lingering on her pillowcase.
