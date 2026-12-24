@@ -10,8 +10,3 @@ status: outlined
 ---
 
 # Chapter 02: Soho Desk & First Spark
-
-<!-- Book 03: Bathwater & Bourbon | Sensual Contemporary · Deep intimacy, quiet talk | Roll-top tub, Marylebone | Heat 4/5 -->
-
-## Scene Focus
-Wardour Street agency rhythm, pitch banter, or the message that sets tonight in motion.

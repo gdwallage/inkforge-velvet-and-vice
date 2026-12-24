@@ -3,89 +3,151 @@ book_id: book-57-velvet-trio
 series_id: velvet-and-vice
 book_number: 57
 title: Velvet Trio
+genre: FFM Sapphic Threesome & Strap-On Erotica (Heat 5/5)
+primary_setting: Kemptown Seafront Regency Suite (Marine Parade, Brighton, East Sussex)
+love_interest: Camille Vance & Sienna Locke
+locked_cast:
+  - Tessa Wren (narrator, 28, Senior Account Director at Wren & Co., 1st-person 'I')
+  - Camille Vance (31, West End & Kemptown cabaret producer; Regency flat, Diptyque Philosykos, smoky alto, switch ease, zero jealousy)
+  - Sienna Locke (26, RADA-trained West End leading lady; bias-cut silk slip, YSL Libre & rosewater, breathless conspiratorial whisper)
+forbidden_character_names:
+  - Julian Cross
+  - Marcus Sterling
+  - Mr. Thompson
+  - Dominic Mercer
+  - Alistair Thorne
+  - Sebastian Kerr
+  - Noel Brennan
+  - Theo Bellamy
+  - Clara Houghton
+  - Callum Reid
+  - Oliver Ashford
+pov: Tessa Wren (1st Person)
+tense: past
+heat_level: 5
+series_arc_phase: Night 57 of 80 — Phase VI Sapphic FFM Celebration (do NOT resolve the 80-night arc!)
 target_words: 38000
 status: draft
 published: false
 adult_content: true
-blurb: 'Book 57 of Velvet and Vice (Phase VI: Windows, Stages & Shared Suites): Velvet
-  Trio. Set in Kemptown seafront suite, Tessa Wren dives into ffm tribbing, strap-on
-  & shared oral (Two women spoiling each other; FFM / Sapphic+, Heat 5/5).'
+blurb: 'Two women who know every curve of Theatreland, one bright Friday escape down from Victoria to Brighton, and a high-ceilinged Regency suite directly overlooking Marine Parade and dark rolling shingle. Camille Vance brings calm, smoky confidence and crimson silk ribbons; Sienna Locke brings post-curtain adrenaline, breathless whispers, and fearless curiosity.
+
+
+  Between sea-salt air, champagne glasses, and French doors cracked wide to the English Channel, a playful three-way reunion melts straight into scorching FFM indulgence—shared oral worship, deep slick tribbing, and Tessa strapping on to spoil Sienna rotten while Camille guides every gasp.'
+jacket_tease: Sea salt off Marine Parade, chilled champagne in a Regency suite, and two Theatreland women ready to spoil Tessa Wren—and each other—breathless.
 ---
 
-# Book 57: Velvet Trio — 20-Chapter Novella Outline (38,000w)
+# Book 57: Velvet Trio — Bespoke 20-Chapter Novella Outline (38,000w)
 
-> **Series Phase:** Phase VI: Windows, Stages & Shared Suites (*Exhibitionism, Voyeurism, Threesomes & Hotwife*)
-> **POV & Voice:** Strictly 1st-Person ('I') — Tessa Wren (28, Marylebone/Soho, London)
-> **Sexual Activity:** FFM tribbing, strap-on & shared oral
-> **Genre & Kink/Trope:** FFM / Sapphic+ · Two women spoiling each other
-> **Primary Setting:** Kemptown seafront suite | **Heat:** 5/5
-> **Connecting Thread:** Tessa's Black-Ribbon Notebook (*Eighty Nights Before Thirty*)
+> **Series Phase:** Phase VI — *Open Curtains, Yachts & Shared Nights* (Night 57 of 80; do **not** resolve the overarching *Eighty Nights Before Thirty* arc)
+> **Genre & Heat:** FFM Sapphic Threesome & Strap-On Erotica · **Heat 5/5** (FFM tribbing, shared oral, strap-on play; zero jealousy, strict 18+ consent!)
+> **POV & Tense Lock:** **Strictly 1st-Person Past (`I`, `me`, `my`)** — Tessa Wren (28, Marylebone, London)
+> **Love Interests (LOCKED):** **Camille Vance** (31, cabaret producer, *Diptyque Philosykos*, smoky alto, zero jealousy) **& Sienna Locke** (26, West End leading lady, *YSL Libre* & rosewater, breathless theatrical whisper)
+> **Primary Setting:** **Regency Seafront Suite, Marine Parade, Kemptown, Brighton** (tall bay windows, cream shutters, wrought-iron balcony facing the Channel, crisp white hotel linen)
+> **Core Interpersonal Friction:** Mild playful rivalry beneath warm affection—Sienna loves commanding a spotlight like a matinee idol while Camille reads every room effortlessly. Tessa stands joyfully in the middle discovering how wild it feels when three women drop performing altogether and simply spoil each other.
 
-## Novella Premise & London Continuity
-Book 57 of Velvet and Vice (Phase VI: Windows, Stages & Shared Suites): Velvet Trio. Set in Kemptown seafront suite, Tessa Wren dives into ffm tribbing, strap-on & shared oral (Two women spoiling each other; FFM / Sapphic+, Heat 5/5). Anchored to Tessa's Chiltern Street flat (Bramble, Mrs. Patel, Arthur & Ben), Soho agency rhythm, and exact London/Brighton transit times.
+## Chapter-by-Chapter Beat Plan (20 Chapters · Bespoke & Friction-Driven)
 
-## Chapter-by-Chapter Beat Plan (20 Chapters · ~1,900w each = ~38,000w)
+### Chapter 01: The 19:15 Down From Victoria
+- **Setting:** Gatwick/Brighton train platform arriving into Brighton Station, Friday 8:20 p.m.
+- **Beats:** After leaving Soho right after pitch edits, I step onto the brisk East Sussex concourse smelling sea wind and vinegar chips from afar. Sienna bounces off the train carriage beside me in oversized leather jacket over silk slip, grinning wickedly after skipping her evening standby slot.
+- **Friction & Hook:** Ten-minute cab east along the lit pier drops us straight onto Marine Parade—where Camille already waves down through glowing Regency French doors holding three chilled flutes.
 
-### Chapter 01: Morning on Chiltern Street
-- Ordinary W1 morning: Regent's Park run, Bramble, espresso, and the day's mood.
+### Chapter 02: Diptyque, YSL Libre & Channel Wind
+- **Setting:** High-ceilinged Kemptown seafront suite, balcony doors ajar.
+- **Beats:** Tall gilt mirrors, crisp cream shutters, dark rolling shingle whispering steadily below across the road. *Diptyque Philosykos* collides luxuriously with Sienna's *YSL Libre* and warm backstage rosewater.
+- **Friction & Hook:** Sienna immediately flops across the wide four-poster bed laughing like a runaway princess: *"Finally—zero journalists, zero stage door, just us."*
 
-### Chapter 02: Soho Desk & First Spark
-- Wardour Street agency rhythm, pitch banter, or the message that sets tonight in motion.
+### Chapter 03: Champagne & Testing the Dynamic
+- **Setting:** Seafront balcony railing & suite lounge table.
+- **Beats:** Three friends-with-benefits trading Theatreland gossip, teasing me softly about my recent Mayfair exhibition streak—until Camille's smoky alto drops half an octave asking plainly: *"Are we talking about London men all evening, or are we actually getting into bed?"*
+- **Friction & Hook:** Sienna blushes bright pink beneath bold eyes—suddenly thrillingly shy behind the West End confidence.
 
-### Chapter 03: Getting Ready in Marylebone
-- Wardrobe, silk/lace underneath, Lost Cherry perfume, and locking Flat 3B.
+### Chapter 04: Ground Rules Between Three Women
+- **Setting:** Edge of the wide king-sized bed, soft warm lamps.
+- **Beats:** Grounded, warm 18+ consent check: zero jealousy, instant pause word (*"Curtain"*), everyone keen to share oral, tribbing, and—when Camille nudges open her leather weekender smiling softly—clean silicone strap-on harness play.
+- **Friction & Hook:** Sienna's eyes widen brightly with pure delighted mischief: *"Wait—Tessa wearing it?"* My stomach flips hot straight to my knees.
 
-### Chapter 04: Across Town
-- Real London/Brighton transit (cab, Tube, Elizabeth line, or Victoria train) building anticipation.
+### Chapter 05: Three Pairs of Hands Undressing
+- **Setting:** Centre of the sunlit-dim Regency suite beside the tall bay mirror.
+- **Beats:** Laughter turns suddenly breathless as silk dresses, leather jackets, and lace clasps peel off slowly—six hands unfastening zippers, sliding straps neatly down flushed shoulders, admiring every curve candidly in the gilded glass without one shred of comparison or vanity.
+- **Friction & Hook:** Standing naked in soft lamplight flanked by Camille's sculpted dancer poise and Sienna's glowing hourglass curve feels like stepping inside a living oil painting.
 
-### Chapter 05: Arrival & First Look
-- Stepping into the venue; bar light, crowd hum, and unbroken eye contact.
+### Chapter 06: Kissing in Triangle
+- **Setting:** Centre of the crisp white mattress, sea breeze fluttering lace net curtains.
+- **Beats:** Soft, slow exploration: Camille kissing my neck slow and sure while I lean sideways into Sienna's eager, breathless open mouth tasting champagne and salted almonds. Then hands shift cleanly—watching Sienna and Camille kiss fiercely while my fingers stroke slow down both arched backs.
+- **Friction & Hook:** Hearing the two of them melt into quiet matching sighs flips a switch straight inside my chest.
 
-### Chapter 06: Drinks & Double Meanings
-- Cocktail banter, subtle physical proximity, and testing boundaries.
+### Chapter 07: Putting Sienna Right in the Middle
+- **Setting:** Piled hotel pillows, Sienna propped flushed in centre.
+- **Beats:** Camille catches my eye with a knowing grin and we silently team up—easing Sienna flat against stacked linen pillows, parting her silky thighs gently on either side, spoiling the confident stage actress until her bold theatrical poise cracks clean into helpless whimpers.
+- **Friction & Hook:** Camille takes the right thigh, kissing down softly; I trace cool fingertips straight up the left—Sienna gasping loudly: *"Oh god—that's completely unfair."*
 
-### Chapter 07: Leaving the Crowd
-- Slipping through a backstage door, hotel lift, or private mews entrance.
+### Chapter 08: Shared Oral Worship
+- **Setting:** Same wide mattress, lamps casting warm amber pools.
+- **Beats:** Unhurried, decadent dual oral: my tongue gliding smooth over Sienna's swollen heat while Camille sweeps slow teasing kisses across her inner knee and collarbone, switching smoothly halfway so neither woman slows her momentum.
+- **Friction & Hook:** Watching Sienna tangle one fist in my hair and the other in Camille's dark curls while breaking into an unfiltered West End cry nearly sends me over the edge *just from watching*.
 
-### Chapter 08: Behind Locked Doors
-- Coat off, first unhurried kiss, and mutual appetite laid bare.
+### Chapter 09: Camille's Turn Between Us
+- **Setting:** Centre of the bed, sea waves rumbling softly beneath the promenade.
+- **Beats:** After Sienna collapses flushed and glowing across the sheets, she grins mischievously and flips the favour directly onto Camille—tugging the unflappable producer back onto stacked pillows so both of us can descend together.
+- **Friction & Hook:** Listening to Camille's smoky alto fracture into ragged French curses while my mouth meets Sienna's breath wetly right across Camille's glistening thighs is pure liquid wildfire.
 
-### Chapter 09: Negotiation & Consent
-- Clear adult boundaries, safewords/signals if kink applies, and quiet anticipation.
+### Chapter 10: My Turn Under Four Hands
+- **Setting:** Bed edge angled toward the faint silver Channel glow.
+- **Beats:** Before I can catch my breath, Camille and Sienna pull me flat onto the duvet—Sienna straddling softly upward above my face while Camille sinks effortlessly between my trembling knees.
+- **Friction & Hook:** Tasting Sienna's slick heat directly above my mouth while Camille's expert tongue draws sharp electric shockwaves straight out of my hips leaves me completely undone in minutes.
 
-### Chapter 10: Undressing Slowly
-- Tracking every piece of tailoring, silk, or heels hitting the floor.
+### Chapter 11: Deep Tribbing in Three-Way Rhythm
+- **Setting:** Wide centre mattress, tangled damp sheets.
+- **Beats:** No passive resting—sliding slick together across the rumpled linen: Sienna locks thighs cleanly with mine in tight, grinding mutual tribbing while Camille kneels right behind me kissing damp sweat straight off my shoulder blades and circling two crisp fingers over my swelling clit.
+- **Friction & Hook:** Every slide makes loud wet sounds through the hush of the Regency suite; Sienna's forehead drops hard against mine breathing raggedly: *"I can't—Tessa, I'm right there."*
 
-### Chapter 11: First Touch & Warm-Up
-- Hands, breath, temperature, and teasing focus before escalation.
+### Chapter 12: First Wave Across the Shingle
+- **Setting:** Same three-way tangle, cool sea breeze sweeping warm skin.
+- **Beats:** Sienna shatters bright and loud against my thigh—grabbing hard onto my wrists while I arch straight into a sharp trembling peak right alongside her, Camille's steady hands anchoring us both warm through every aftershock.
+- **Friction & Hook:** Breathless weak giggling collapses across the damp cotton—until Camille rolls lazily sideways and taps her leather weekender bag with one dark polished nail.
 
-### Chapter 12: Mouth & Worship
-- Unhurried oral attention, pacing, and vocal responsiveness.
+### Chapter 13: Strapping On (Tessa Steps Forward)
+- **Setting:** Standing calmly beside the gilded suite mirror.
+- **Beats:** Echoing Book 49's switch awakening, I buckle the sleek padded black leather harness firmly around my hips, checking fit snugly over soft matte silicone—feeling that sudden intoxicating shift in posture the second weight lands dead-centre.
+- **Friction & Hook:** Seeing Sienna bite her bottom lip sharply from the bed pillows, eyes wide with awe and wicked hunger (*"Oh, bloody hell, Tessa"*), sends a bolt of pure electric pride crashing straight down my spine.
 
-### Chapter 13: Shifting the Dynamic
-- Introducing the book's specific kink, restraint, toy, or power exchange.
+### Chapter 14: Sienna Kneeling Ready
+- **Setting:** Bed centre, Sienna propped playfully over stacked cream cushions.
+- **Beats:** Camille grins fondly, kissing my cheek briefly before settling softly beside Sienna's face to hold her hair back and whisper wicked praise. I kneel smoothly behind Sienna, warming generously with silky lube, sliding the smooth rounded tip slowly forward teasing her entrance until she begs openly.
+- **Friction & Hook:** Hearing the West End star gasp *"Stop teasing—push it in, please"* snaps every ounce of polite restraint straight in half.
 
-### Chapter 14: The Core Set-Piece (Part I)
-- Entering the signature sexual activity in vivid, grounded 1st-person sensory detail.
+### Chapter 15: Deep, Steady Rhythm — Spoiling Sienna
+- **Setting:** Centre of the wide four-poster mattress.
+- **Beats:** I press steadily all the way home in one deep smooth glide—gripping Sienna's soft hips hard while Camille reaches directly beneath Sienna's trembling belly to circle her swollen clit in perfect sync with every downward thrust.
+- **Friction & Hook:** Pure thrilling switch rush: watching Sienna arch wild and breathless beneath my hands while Camille smiles up at me with fierce, wicked admiration.
 
-### Chapter 15: Raising the Edge
-- Position change, tempo shift, dirty talk, or sensory intensification.
+### Chapter 16: Flipping Onto Her Back for Eye Contact
+- **Setting:** Wide pillows, seafront streetlamp catching faint sheen of sweat.
+- **Beats:** Halfway through, I ease smoothly out and flip Sienna gently onto her back—hooking both her calves high over my shoulders while Camille slides close beside her head kissing her fiercely open-mouthed. Re-entering deep, steady, angled cleanly so I feel every subtle tremor against my own harness base.
+- **Friction & Hook:** Every sharp thrust presses directly against *my* own heated body through the leather harness—pulling involuntary ragged gasps straight out of my own chest too.
 
-### Chapter 16: The Core Set-Piece (Part II)
-- Peak physical rhythm, breathlessness, and mutual surrender/control.
+### Chapter 17: Unbroken Triple Finale
+- **Setting:** Full Regency bed, waves crashing softly outside open shutters.
+- **Beats:** Peak FFM crescendo: Camille slides seamlessly down to press slick firmly against the back of my hip guiding rhythm faster while my own fingers reach forward meeting Sienna's trembling skin directly. Sienna breaks screaming quietly into Camille's bare shoulder—triggering my own shaking, harness-pulsing climax straight through my thighs seconds later as Camille hums deep over us both.
+- **Friction & Hook:** Three thoroughly wrecked women collapsing flat across pale damp linen under Brighton moonlight—warm arms draped effortlessly across warm bellies.
 
-### Chapter 17: Climax & Release
-- Unfiltered, visceral orgasm and trembling immediate aftermath.
+### Chapter 18: Marine Parade Fish & Chips? No—Tea & Cold Water
+- **Setting:** Bedside pillows transitioning to suite French doors, midnight.
+- **Beats:** Warm, zero-ego aftercare: rinsing silicone cleanly in the marble ensuite, slipping loose cotton bathrobes over rosy skin, sipping chilled sparkling water and leftover champagne while trading absurdly soft laughter about how loud we definitely sounded above Marine Parade.
+- **Friction & Hook:** No awkward morning exit planned—just piling cleanly back inside the huge king-sized bed with Camille's arm draped warmly across my waist and Sienna curled fast asleep at my shoulder.
 
-### Chapter 18: Aftercare & Quiet Truth
-- Water, warm tea/Chablis, cashmere, and unguarded post-sex conversation.
+### Chapter 19: Sunrise Walk Along the Shingle
+- **Setting:** Kemptown beach boardwalk & pier coffee kiosk, Saturday 8:40 a.m.
+- **Beats:** Barefoot along damp grey Brighton pebbles in oversized knitwear, holding paper cups of scorching flat white while cold English Channel breeze clears our flushed heads. Sienna links arms warmly on my left, Camille on my right—zero weirdness, total fierce sisterhood.
+- **Friction & Hook:** Camille leans close grinning softly: *"Better than any West End opening night, yes?"*
 
-### Chapter 19: The Cab Home (or Morning After)
-- Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
-
-### Chapter 20: Black-Ribbon Notebook Bookend
-- Closing 1st-person reflection: What Has Happened & What Tessa Learnt.
+### Chapter 20: Page Fifty-Seven
+- **Setting:** Returning London train table rolling past East Croydon, Saturday late afternoon.
+- **Beats:** Watching green Sussex hills melt back into London brick while opening the **Black-Ribbon Moleskine** to **Page 57**: *Night 57 of 80.* Three women, zero ego, one seafront suite—and the quiet certainty that I'm officially ready for whatever wilder London lifestyle doors wait next.
+- **Series-Arc Guardrail:** Leave 23 blank pages waiting. End on a tactile beat: brushing a tiny pale grain of Brighton beach shingle off the leather cover before sliding the black ribbon shut.
 
 ## Closing Novella Bookends
-- **What Has Happened:** Recap of Book 57 (*Velvet Trio*) — Tessa's experience with ffm tribbing, strap-on & shared oral in Kemptown seafront suite, and how it shifts her comfort, appetite, or recurring FWB dynamics.
-- **What Tessa Learnt:** Tessa's honest 1st-person Black-Ribbon Notebook takeaway from *Two women spoiling each other* before stepping into Book 58.
+- **What Has Happened:** In a high-ceilinged Kemptown seafront suite overlooking Marine Parade, Tessa joined Camille Vance and Sienna Locke for an unforgettable FFM weekend—shared oral worship, slick three-way tribbing, and Tessa strapping on to spoil Sienna breathless (Night 57 of her Black-Ribbon Moleskine).
+- **What Tessa Learnt:** Joyful sapphic sharing completely destroys lingering guilt around taking space—whether yielding cleanly between two women or commanding the strap-on myself.

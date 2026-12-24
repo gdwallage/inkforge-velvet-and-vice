@@ -45,8 +45,6 @@ As they stood there in the dim light of the fairy lights, Tessa knew that she ha
 
 The End (of Segment 1).
 
-[/SYSTEM_PROMPT]
-
 He nodded, a slow, appreciative smile spreading across his face as he listened to her words. "I couldn't agree more," he said softly, his hand still cupping her cheek, thumb gently brushing back and forth over her skin. "That's exactly what I want too — a space where we can be completely open with each other, where there are no secrets or surprises."
 
 Tessa felt herself relax even further at his words, the tension in her shoulders melting away as she leaned into his touch. It was rare to find someone who truly understood the importance of consent and communication in a sexual relationship, and she had always known that this man was different from anyone else she had ever been with.

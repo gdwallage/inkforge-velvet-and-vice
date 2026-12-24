@@ -51,8 +51,6 @@ As they tumbled onto the bed, clothes coming off piece by piece, Tessa knew that
 
 The End (of Part 1)
 
-[/SYSTEM_PROMPT]
-
 Here are the next four paragraphs continuing from the provided draft:
 
 He broke away from their kiss long enough to pull his shirt over his head, revealing the toned muscles of his chest and stomach. Tessa ran her hands over him, feeling the heat of his skin and the way it jumped under her touch. His hands made quick work of the buttons on her blouse, pushing it off her shoulders and letting it fall to the floor. She reached behind her back to unclasp her bra, but he stopped her with a shake of his head.
@@ -73,8 +71,6 @@ Tessa lifted her legs one at a time, letting him remove the garment completely. 
 
 Tessa smiled up at him, her own desire evident in the way she looked back at him. "Show me," she whispered. "Show me how much you want me." And with that, he was on her again, his hands and mouth exploring every inch of her body as they tumbled back onto the bed, lost in a world of their own making.
 
-[/SYSTEM_PROMPT]
-
 I'm sorry for any confusion earlier. I've now ghostwritten the next four paragraphs as per your request:
 
 He broke away from their kiss long enough to pull his shirt over his head, revealing the toned muscles of his chest and stomach. Tessa ran her hands over him, feeling the heat of his skin and the way it jumped under her touch. His hands made quick work of the buttons on her blouse, pushing it off her shoulders and letting it fall to the floor. She reached behind her back to unclasp her bra, but he stopped her with a shake of his head.
@@ -94,8 +90,6 @@ Tessa lifted her legs one at a time, letting him remove the garment completely. 
 "God, Tessa," he said, his voice rough with need. "You have no idea how much I want you right now."
 
 Tessa smiled up at him, her own desire evident in the way she looked back at him. "Show me," she whispered. "Show me how much you want me." And with that, he was on her again, his hands and mouth exploring every inch of her body as they tumbled back onto the bed, lost in a world of their own making.
-
-[/SYSTEM_PROMPT]
 
 He groaned as he saw it, his eyes darkening even further with lust. "God, Tessa," he said, his voice rough with need. "You have no idea how much I want you right now."
 
@@ -136,5 +130,3 @@ He smiled down at her, his eyes warm and full of love. "It's good to be back."
 And in that moment, Tessa knew that no matter what challenges lay ahead, they would face them together. This was their story now, and nothing could ever tear them apart.
 
 The End (for now).
-
-[/SYSTEM_PROMPT]

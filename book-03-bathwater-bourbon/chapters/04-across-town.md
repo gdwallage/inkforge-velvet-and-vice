@@ -10,8 +10,3 @@ status: outlined
 ---
 
 # Chapter 04: Across Town
-
-<!-- Book 03: Bathwater & Bourbon | Sensual Contemporary · Deep intimacy, quiet talk | Roll-top tub, Marylebone | Heat 4/5 -->
-
-## Scene Focus
-Real London/Brighton transit (cab, Tube, Elizabeth line, or Victoria train) building anticipation.

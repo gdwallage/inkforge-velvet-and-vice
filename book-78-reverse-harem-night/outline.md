@@ -3,90 +3,152 @@ book_id: book-78-reverse-harem-night
 series_id: velvet-and-vice
 book_number: 78
 title: Reverse Harem Night
+genre: Group Stamina / Reverse Harem Erotica (Heat 5/5)
+primary_setting: Private VIP Penthouse Suite (Mayfair / O2 Hospitality Circle, London W1)
+love_interest: Sebastian Kerr
+locked_cast:
+  - Tessa Wren (narrator, 28, Senior Account Director at Wren & Co., 1st-person 'I')
+  - Sebastian Kerr (30, Sydney-born ExCeL/O2 VIP promoter; zero-ego host anchoring the night)
+  - Rory Bennett (32, O2 sponsor-suite architect; dark-haired, dry Scottish humour, steady attentive rhythm)
+  - Gareth Cole (29, luxury hospitality sommelier; athletic, eager mouth, playful cheeky grin)
+forbidden_character_names:
+  - Callum Reid
+  - Marcus Sterling
+  - Julian Cross
+  - Dominic Mercer
+  - Alistair Thorne
+  - Theo Bellamy
+  - Camille Vance
+  - Elena Alverez
+  - Clara Houghton
+  - Oliver Ashford
+pov: Tessa Wren (1st Person)
+tense: past
+heat_level: 5
+series_arc_phase: Night 78 of 80 — Volume VIII (Latex, Teeth & Last Call)
 target_words: 38000
 status: draft
 published: false
 adult_content: true
-blurb: 'Book 78 of Velvet and Vice (Phase VIII: Deep Hardcore, Primal & Total Fetish):
-  Reverse Harem Night. Set in Mayfair private suite, Tessa Wren dives into three men,
-  tessa — paced multi-round play (Complete attention, O2/VIP; Group / Stamina, Heat
-  5/5).'
+blurb: 'Three nights before thirty, Tessa steps into a private Mayfair penthouse hosted by Sebastian Kerr—where three attentive, zero-ego men have one simple job all night long: keep her completely spoiled from champagne welcome to sunrise exhaustion.
+
+
+  Paced multi-round play, alternating mouths, six warm hands, hydration breaks between rounds, and breathless laughter—this is pure centre-of-attention stamina without a drop of hesitation left.'
+jacket_tease: Three men, one velvet Mayfair penthouse, zero jealousy—and Tessa Wren right at the breathless centre of every single round.
 ---
 
-# Book 78: Reverse Harem Night — 20-Chapter Novella Outline (38,000w)
+# Book 78: Reverse Harem Night — Bespoke 20-Chapter Novella Outline (38,000w)
 
-> **Series Phase:** Phase VIII: Deep Hardcore, Primal & Total Fetish (*Extreme Edge, DP, Latex, Primal CNC & Finale*)
-> **POV & Voice:** Strictly 1st-Person ('I') — Tessa Wren (28, Marylebone/Soho, London)
-> **Sexual Activity:** Three men, Tessa — paced multi-round play
-> **Genre & Kink/Trope:** Group / Stamina · Complete attention, O2/VIP
-> **Primary Setting:** Mayfair private suite | **Heat:** 5/5
-> **Connecting Thread:** Tessa's Black-Ribbon Notebook (*Eighty Nights Before Thirty*)
+> **Series Phase:** Volume VIII — *Latex, Teeth & Last Call* (Night 78 of 80)
+> **Genre & Heat:** Group Stamina / Reverse Harem Erotica · **Heat 5/5** (three men, Tessa, paced multi-round play, complete attention)
+> **POV & Tense Lock:** **Strictly 1st-Person Past (`I`, `me`, `my`)** — Tessa Wren (28, Marylebone, London)
+> **Anchor Host (LOCKED):** **Sebastian Kerr** (30, *Acqua di Parma Blu Mediterraneo*, warm Sydney charm, ensures zero ego & crisp pacing)
+> **Vetted VIP Partners:** **Rory Bennett** (32, dry Scottish humour, broad steady hands) & **Gareth Cole** (29, sommelier, playful cheeky grin, tireless oral skill)
+> **Primary Setting:** **Private Mayfair Hospitality Penthouse Suite, W1** (wraparound twilight balcony, velvet sectional sofa, champagne bar, huge custom four-poster king bed)
+> **Core Interpersonal Friction:** Keeping genuine personal agency and real pacing across **three eager men** without letting the night dissolve into messy crowding or exhausting performance—Tessa directs the rhythm like a conductor refusing to be rushed.
 
-## Novella Premise & London Continuity
-Book 78 of Velvet and Vice (Phase VIII: Deep Hardcore, Primal & Total Fetish): Reverse Harem Night. Set in Mayfair private suite, Tessa Wren dives into three men, tessa — paced multi-round play (Complete attention, O2/VIP; Group / Stamina, Heat 5/5). Anchored to Tessa's Chiltern Street flat (Bramble, Mrs. Patel, Arthur & Ben), Soho agency rhythm, and exact London/Brighton transit times.
+## Chapter-by-Chapter Beat Plan (20 Chapters · Bespoke & Friction-Driven)
 
-## Chapter-by-Chapter Beat Plan (20 Chapters · ~1,900w each = ~38,000w)
+### Chapter 01: Three Glasses & A Silk Slip
+- **Setting:** Mayfair penthouse lift lobby opening directly onto amber living space, Monday 8:15 p.m.
+- **Beats:** After last night's Mediterranean villa, stepping into a candlelit Mayfair suite smelling of crisp vintage Champagne and sea-salt cologne feels surreal. Sebastian introduces Rory and Gareth casually—zero stiff formality, instant easy warmth.
+- **Friction & Hook:** Three pairs of appreciative eyes landing cleanly on my dark silk slip simultaneously make my skin prickle hot from collarbone straight down to heels.
 
-### Chapter 01: Morning on Chiltern Street
-- Ordinary W1 morning: Regent's Park run, Bramble, espresso, and the day's mood.
+### Chapter 02: Ground Rules & Hydration Station
+- **Setting:** Marble bar island stocked with mineral water, chilled fruit, and fresh dark towels.
+- **Beats:** Crisp group negotiation: **Tessa directs transitions** whenever she wants a shift; safeword **"Royal Docks"** stops everything immediately; strict barrier/hygiene station; mandatory five-minute water/towel resets between rounds; zero ego or rushing.
+- **Friction & Hook:** Gareth raises a glass of sparkling water with a cheeky bow: *"We're at your mercy, boss. Pace us however you like."*
 
-### Chapter 02: Soho Desk & First Spark
-- Wardour Street agency rhythm, pitch banter, or the message that sets tonight in motion.
+### Chapter 03: Six Hands at Once
+- **Setting:** Wide low velvet sectional sofa.
+- **Beats:** Opening warm-up strictly on *my* skin—Sebastian undoing the slip straps slowly at my shoulders, Rory kneading firm warmth up both calves, Gareth tracing light lips straight across my inner knee and thigh.
+- **Friction & Hook:** Having zero spare patch of skin left cold breaks my breath into an astonished, dizzy laugh right on the opening minute.
 
-### Chapter 03: Getting Ready in Marylebone
-- Wardrobe, silk/lace underneath, Lost Cherry perfume, and locking Flat 3B.
+### Chapter 04: Choosing First Taste
+- **Setting:** Velvet sectional, sofa cushions scattered low.
+- **Beats:** Taking ownership cleanly: pointing playfully straight at Gareth while pulling Sebastian down across my left shoulder for a slow salty kiss—leaving Rory smiling dryly as he watches my flush deepen.
+- **Friction & Hook:** Directing three confident men like live instruments turns shyness straight into electric command.
 
-### Chapter 04: Across Town
-- Real London/Brighton transit (cab, Tube, Elizabeth line, or Victoria train) building anticipation.
+### Chapter 05: Round One — Spoiled Flat Out
+- **Setting:** Giant four-poster king bed, soft amber cove lighting.
+- **Beats:** **Round One (Oral & Hands Focus):** Gareth drops smoothly between my parted thighs delivering tireless, wickedly accurate tongue work while Sebastian and Rory kiss my ribs, jaw, and wrists simultaneously—zero penetration yet, pure worship.
+- **Friction & Hook:** Shaking straight into a loud, crisp opening climax barely twenty minutes in leaves all three men grinning warmly like proud conspirators.
 
-### Chapter 05: Arrival & First Look
-- Stepping into the venue; bar light, crowd hum, and unbroken eye contact.
+### Chapter 06: Reset Break & Sparkling Water
+- **Setting:** Edge of the king bed, cool citrus-scented towels.
+- **Beats:** First disciplined hydration pause—Gareth fetches icy water, Rory jokes dryly about losing track of whose hand landed where, keeping energy buoyant and completely unhurried.
+- **Friction & Hook:** Catching my breath knowing we still have *two full rounds* ahead sparks wicked endurance heat across my belly.
 
-### Chapter 06: Drinks & Double Meanings
-- Cocktail banter, subtle physical proximity, and testing boundaries.
+### Chapter 07: Round Two — Rory Takes the Lead
+- **Setting:** King bed, heavy pillows stacked high beneath my spine.
+- **Beats:** **Round Two (Slow Depth + Attention):** Stepping into slow, heavy, deep missionary penetration with Rory—his steady Scottish calm grounding my hips completely while Sebastian kisses softly beside my ear and Gareth holds my lifted ankle fondly against his shoulder.
+- **Friction & Hook:** Making firm eye contact straight up into Rory's darkened gaze while two other sets of hands cheer quietly on my skin feels outrageously decadent.
 
-### Chapter 07: Leaving the Crowd
-- Slipping through a backstage door, hotel lift, or private mews entrance.
+### Chapter 08: Switching Seamlessly Mid-Flow
+- **Setting:** King bed turning sideways across crisp cotton.
+- **Beats:** When my breath climbs sharp, I tap Rory's chest playfully to swap—rolling smoothly onto Sebastian's lap face-to-face while Rory drops quietly beside me to kiss my throat and Gareth slips back in with slick thumbs over my clit.
+- **Friction & Hook:** Seamless zero-awkward choreography keeps heat roaring continuously without a single dead second.
 
-### Chapter 08: Behind Locked Doors
-- Coat off, first unhurried kiss, and mutual appetite laid bare.
+### Chapter 09: Peak Two — Surrounded
+- **Setting:** Centre of the oversized mattress.
+- **Beats:** Riding Sebastian hard and deep while holding both Rory's and Gareth's wrists for balance—crashing into a blinding, hoarse second peak echoing across the high Mayfair ceiling while Sebastian finishes hard and breathless underneath.
+- **Friction & Hook:** Collapsing breathless across three warm chests laughing wildly—every inch glowing flush-red.
 
-### Chapter 09: Negotiation & Consent
-- Clear adult boundaries, safewords/signals if kink applies, and quiet anticipation.
+### Chapter 10: Balcony Breeze & Fresh Linen
+- **Setting:** Wraparound terrace overlooking quiet dark W1 squares, 10:40 p.m.
+- **Beats:** Half-time interlude—wrapped loosely inside an oversized hotel robe drinking chilled water and eating fresh strawberries while night air cools damp shoulders. The men swap easy hospitality stories while fresh sheets are snapped cleanly across the king bed.
+- **Friction & Hook:** Rory grins over his glass: *"Sure you've got Round Three left in you, Wren?"* — *"Don't bet against me."*
 
-### Chapter 10: Undressing Slowly
-- Tracking every piece of tailoring, silk, or heels hitting the floor.
+### Chapter 11: Flipping Into Playful Command
+- **Setting:** Freshly turned velvet suite lounge floor.
+- **Beats:** Opening Round Three by lining all three men briefly side-by-side along the plush sofa edge—testing each with lingering mouth, warm palms, and crisp filthy praise to watch all three fight politely for composure.
+- **Friction & Hook:** Owning the room completely naked while three handsome men lean forward begging softly with their eyes is peak Volume VIII confidence.
 
-### Chapter 11: First Touch & Warm-Up
-- Hands, breath, temperature, and teasing focus before escalation.
+### Chapter 12: Gareth's Turn Behind
+- **Setting:** Draped across the wide velvet armrest overlooking city glow.
+- **Beats:** Round Three fires hot: Gareth takes me firmly from behind with slick, enthusiastic stamina while Sebastian sits straight in front drawing my mouth down onto him—filling both ends simultaneously in tight, breathless rhythm.
+- **Friction & Hook:** Rory's steady warm hands hold my waist and hair calmly anchored from the flank, keeping every angle effortless and wickedly deep.
 
-### Chapter 12: Mouth & Worship
-- Unhurried oral attention, pacing, and vocal responsiveness.
+### Chapter 13: Six-Hand Symphony
+- **Setting:** Back onto the wide king bed, pure multi-angle motion.
+- **Beats:** Rotating naturally as stamina peaks—every man taking focused attention without crowding or competing: lips grazing hips, steady palms anchoring thighs, whispered encouragement ringing warm across damp linen.
+- **Friction & Hook:** Hearing three completely different low voices praise me at the exact same second makes my mind float straight free of gravity.
 
-### Chapter 13: Shifting the Dynamic
-- Introducing the book's specific kink, restraint, toy, or power exchange.
+### Chapter 14: The Endurance Wall
+- **Setting:** Centre mattress, sweat slicking across damp linen.
+- **Beats:** Honest physical edge hits—calves aching lightly, chest burning hot from ninety minutes of nonstop heat. Instead of pushing blindly, I laugh breathlessly: *"Five seconds, boys—switch me flat."*
+- **Friction & Hook:** Instant respectful adaptation confirms total control stays solidly inside *my* hands right down to the wire.
 
-### Chapter 14: The Core Set-Piece (Part I)
-- Entering the signature sexual activity in vivid, grounded 1st-person sensory detail.
+### Chapter 15: Rory's Final Deep Drive
+- **Setting:** King bed, pillows wedged cleanly under my lower back.
+- **Beats:** Final sprint: Rory settles deeply overhead driving smooth, relentless strokes straight toward the finish while Gareth holds my wrist tenderly and Sebastian traces fast, expert circles directly across my glistening clit.
+- **Friction & Hook:** Exhaustion turns oddly luminous—every nerve buzzing raw and unguarded straight into pure euphoria.
 
-### Chapter 15: Raising the Edge
-- Position change, tempo shift, dirty talk, or sensory intensification.
+### Chapter 16: Peak Three — Totally Spent
+- **Setting:** Oversized Mayfair mattress, soft amber lamps dimmed low.
+- **Beats:** Long, trembling, tear-bright third climax shattering slowly through every tired muscle—fingers gripping blindly at warm shoulders as Rory grunts deep and Gareth finishes hot and breathless beside my waist the next moment.
+- **Friction & Hook:** Not a single ounce of stamina left—utter weightless peace settling heavily over four tangled, grinning bodies.
 
-### Chapter 16: The Core Set-Piece (Part II)
-- Peak physical rhythm, breathlessness, and mutual surrender/control.
+### Chapter 17: Quiet Laughter & Clean Sheets
+- **Setting:** Wide penthouse lounge & warm rain showers.
+- **Beats:** Unhurried, affectionate multi-person aftercare: rotating through warm steam showers, fresh oversized tees, crisp cold ginger beer and toasted sourdough sandwiches ordered late from downstairs kitchen.
+- **Friction & Hook:** Zero awkward morning-after tension—just genuine camaraderie, tired grins, and gentle teasing over my hoarse voice.
 
-### Chapter 17: Climax & Release
-- Unfiltered, visceral orgasm and trembling immediate aftermath.
+### Chapter 18: One Empty Balcony Chair
+- **Setting:** W1 terrace, 2:00 a.m., wind cool off Hyde Park.
+- **Beats:** Stepping outside alone for five quiet minutes while the men laugh softly inside clearing glasses. Two nights left on the black ribbon—and strangely, the thrill of *more* suddenly goes silent.
+- **Friction & Hook:** A sudden fierce ache hits squarely beneath my ribs: *I didn't think once about anyone except Callum Reid and Marcus Sterling standing out here alone.*
 
-### Chapter 18: Aftercare & Quiet Truth
-- Water, warm tea/Chablis, cashmere, and unguarded post-sex conversation.
+### Chapter 19: Goodbyes at the Lift
+- **Setting:** Penthouse lift foyer, 2:25 a.m.
+- **Beats:** Warm hugs, easy cheek kisses, Sebastian slipping his blazer calmly over my bare shoulders for the downstairs car ride—no drama, pure clean closure to the group-play arc.
+- **Friction & Hook:** Clicking smoothly down the private lift, I know the experimental checklist is finally finished.
 
-### Chapter 19: The Cab Home (or Morning After)
-- Late-night black cab back to Marylebone — or waking up with Bramble judging from the chair.
-
-### Chapter 20: Black-Ribbon Notebook Bookend
-- Closing 1st-person reflection: What Has Happened & What Tessa Learnt.
+### Chapter 20: Seventy-Eight — Ready For Real Stakes
+- **Setting:** Flat 3B hallway, kicking heels off softly beside Bramble.
+- **Beats:** Logging *Night 78 of 80 — Reverse Harem Night* inside the Black-Ribbon Moleskine—leaving just **two blank pages** staring sharply back under desk lamplight.
+- **Series-Arc Guardrail:** End cleanly on seeing two separate unread messages glowing side-by-side on my phone screen: **Marcus Sterling** and **Callum Reid**.
 
 ## Closing Novella Bookends
-- **What Has Happened:** Recap of Book 78 (*Reverse Harem Night*) — Tessa's experience with three men, tessa — paced multi-round play in Mayfair private suite, and how it shifts her comfort, appetite, or recurring FWB dynamics.
-- **What Tessa Learnt:** Tessa's honest 1st-person Black-Ribbon Notebook takeaway from *Complete attention, O2/VIP* before stepping into Book 79.
+- **What Has Happened:** Inside a Mayfair VIP penthouse hosted by Sebastian Kerr, Tessa commanded a paced, zero-ego reverse-harem marathon across three rounds with Sebastian, Rory Bennett, and Gareth Cole—hydrated, worshipped, and completely spent.
+- **What Tessa Learnt:** She no longer wonders what her body can handle. Two nights remain—and the final question isn't physical at all, it's *who* she refuses to walk away from.

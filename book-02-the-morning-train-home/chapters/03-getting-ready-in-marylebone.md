@@ -51,7 +51,7 @@ And then, there he was – tall and handsome and smiling that smile that never f
 
 "Hello, yourself," Tessa replied, her voice barely above a whisper. "I've missed you so much."
 
-"I've missed you too," he said, taking her hand in his and leading her towards the exit. "But now that you're here, I'm going to make up for every single minute we've been apart." 
+"I've missed you too," he said, taking her hand in his and leading her towards the exit. "But now that you're here, I'm going to make up for every single minute we've been apart."
 
 Tessa let him guide her through the bustling station, her heart pounding in her chest as she thought about what lay ahead. She knew that tonight was going to be a night to remember – a night of passion and pleasure, of laughter and love.
 

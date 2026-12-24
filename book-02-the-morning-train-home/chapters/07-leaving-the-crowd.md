@@ -119,10 +119,6 @@ And as they finally made their way out of the private lounge and back into the p
 
 The End (for now).
 
-# Velvet and Vice Book 02: The Morning Train Home
-
-## Chapter 08: Behind Locked Doors
-
 > *Reunion Erotica · Longing, clothes half-off | Waterloo → Chiltern St | Heat 4/5*
 
 As the bar's main door closed behind them, sealing away the noise and energy of the party, Tessa found herself drawn into a quiet, dimly lit side room. The air here was cooler, heavy with the scent of old wood and something else — the faintest whiff of her companion's cologne, now familiar in the most intimate way.

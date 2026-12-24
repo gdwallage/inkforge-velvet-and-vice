@@ -28,7 +28,7 @@ He leaned in closer, their faces inches apart now. Tessa could feel the heat of 
 
 So she closed the remaining distance between them and pressed her lips to his, pouring all her longing into the kiss. He responded immediately, his arms wrapping around her and pulling her closer. Tessa melted into his embrace, losing herself in the taste of him, the feel of his body against hers. It was as if they had never been apart, as if no time had passed at all.
 
-When they finally pulled away, breathless and flushed, Tessa knew one thing for certain: she was exactly where she wanted to be. And with the train hurtling through the dark towards Brighton, she couldn't wait to see what the night had in store for them next. 
+When they finally pulled away, breathless and flushed, Tessa knew one thing for certain: she was exactly where she wanted to be. And with the train hurtling through the dark towards Brighton, she couldn't wait to see what the night had in store for them next.
 
 The train rattled on, carrying them closer to each other and further from the city lights. Tessa rested her head on his shoulder, her hand still entwined with his. She felt safe and at home in a way that no flat or agency office ever made her feel. This was what she had been missing — this connection, this intimacy.
 
@@ -56,7 +56,7 @@ Tessa nodded, her heart pounding in her chest.
 
 He opened the door and they stepped inside, the world outside falling away as they closed it behind them. Tessa took a deep breath, inhaling the scent of him, the promise of what was to come. She knew that whatever happened next, it would be perfect — because they were together, and that was all that mattered.
 
-And so, with a soft sigh, Tessa let herself fall into his arms, ready to lose herself in the warmth and safety of his embrace. Because sometimes, life gave you exactly what you needed when you least expected it — and tonight, Tessa knew she had hit the jackpot. 
+And so, with a soft sigh, Tessa let herself fall into his arms, ready to lose herself in the warmth and safety of his embrace. Because sometimes, life gave you exactly what you needed when you least expected it — and tonight, Tessa knew she had hit the jackpot.
 
 The rest of the night passed in a blur of sensation and emotion, Tessa and her lover exploring each other's bodies with a hunger that belied their long separation. They made love slowly at first, savoring every touch, every kiss, before giving in to the primal urges that had been building since the moment they set eyes on each other again.
 
@@ -70,19 +70,11 @@ This was what life was about — not just existing, but truly living. And with t
 
 And so they slept, their bodies entwined and their souls connected in a way that nothing could ever break apart. And as the sun rose over Brighton, casting its golden light through the curtains, Tessa knew that this was just the beginning of a love story that would last a lifetime.
 
-Because sometimes, all you needed to find your happily ever after was one train ride and a key to a room with the right person by your side. And for Tessa Wren, she had finally found hers. 
+Because sometimes, all you needed to find your happily ever after was one train ride and a key to a room with the right person by your side. And for Tessa Wren, she had finally found hers.
 
 The End (for now).
 
-# Chapter 05: Arrival & First Look
-
 <!-- Book 02: The Morning Train Home | Reunion Erotica · Longing, clothes half-off | Waterloo → Chiltern St | Heat 4/5 -->
-
-## Scene Focus
-Stepping into the venue; bar light, crowd hum, and unbroken eye contact.
-
-
-### Tessa's Sensory & Emotional State on Arrival (180w)
 
 As she stepped out of the taxi onto the rain-slick pavement, Tessa felt a shiver run down her spine that had nothing to do with the chill night air. The music from inside thrummed through the walls, setting her heart pounding in time with the bassline. She took a deep breath, trying to steady herself, but it was no use — her body was already humming with anticipation.
 

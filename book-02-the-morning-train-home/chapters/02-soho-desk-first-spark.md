@@ -53,8 +53,6 @@ Tessa knew that once she said yes, there would be no turning back. But as she lo
 
 As they stepped inside, the doors closing behind them, Tessa knew that this night was just the beginning of something truly extraordinary. And as the elevator climbed towards their room, she couldn't wait to see what lay ahead.
 
-The end of Chapter 2 — and the start of an unforgettable reunion.
-
 (Word count: 680 words)
 
 Tessa's heart raced as the elevator doors slid open onto a hushed hallway. He led her down the plush carpeted corridor, the soft click of his shoes and her heels the only sounds echoing off the high ceilings. They stopped in front of a heavy wooden door, and he pulled out an old-fashioned brass key, slipping it into the lock.
@@ -137,8 +135,6 @@ They spent the rest of the night talking and laughing, catching up on lost time 
 
 But as Tessa stepped out onto the street, her heart was light with hope and possibility. Because she knew that no matter what happened next, she had found something truly special — a connection that transcended time and distance, a love that would last a lifetime.
 
-The end of Chapter 2, and the beginning of a beautiful new chapter for Tessa and her mystery man.
-
 (Word count: 700 words)
 
 As they walked hand in hand through the quiet streets of Mayfair, the world seemed to shimmer around them — a fresh start, a clean slate. They turned down a narrow side street, the cobbles glistening with dew under the streetlights, and came to a stop outside a grand old townhouse.
@@ -166,5 +162,3 @@ Tessa took a deep breath, trying to put into words the tumult of emotions swirli
 He returned her smile, his eyes warm and filled with promise. "I'm happy too," he told her, leaning across the counter to press a soft kiss to her lips. "And I want to make sure that you stay this way — that we both do."
 
 Tessa knew then that she had found something truly special — a connection that transcended time and distance, a love that would last a lifetime. And as they sat there together, hand in hand and hearts full of hope, she couldn't wait to see where this new chapter in their lives would take them.
-
-The end of Chapter 2, and the beginning of a beautiful new journey for Tessa and her mystery man.
