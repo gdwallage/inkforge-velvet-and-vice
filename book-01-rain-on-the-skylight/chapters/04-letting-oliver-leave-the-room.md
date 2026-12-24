@@ -1,5 +1,5 @@
 ---
-chapter_number: 6
+chapter_number: 4
 title: Letting Oliver Leave the Room
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 06: Letting Oliver Leave the Room
+---# Chapter 04: Letting Oliver Leave the Room
 
 The buzz against the oak nightstand wasn't loud, yet it sliced cleanly through the warm hush of the duvet.
 

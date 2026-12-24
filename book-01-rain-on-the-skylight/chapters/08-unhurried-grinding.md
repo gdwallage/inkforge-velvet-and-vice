@@ -1,6 +1,6 @@
 ---
-chapter_number: 16
-title: Unhurried Grinding (Part II)
+chapter_number: 8
+title: Unhurried Grinding
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
 heat_level: 3
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 16: Unhurried Grinding (Part II)
+---# Chapter 08: Unhurried Grinding
 
 By midday, the flat had warmed up behind the steady drumming of rain along the skylight, the white linen tangled around our ankles while we stayed pressed chest to spine along the centre of the mattress.
 

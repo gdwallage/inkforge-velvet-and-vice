@@ -13,22 +13,27 @@ status: resolved
 
 # Multi-Model Compare & Merge: Bramble's Verdict
 
-## Scene 1 — Variants: chat-large (1256w, 100/100), prose-12b (1048w, 100/100), author-deep (849w, 100/100)
-- **chat-large:** Strongest sensory descriptions ("liquid hiss" of sheets, "pearlescent glow" of light) and the "breakfast committee" dialogue; weakest in slightly repetitive scent descriptions.
-- **prose-12b:** Strongest psychological depth regarding the "wreckage" of the previous relationship and the "nagging feeling of unease"; weakest in a slightly "Hallmark" summary ending.
-- **author-deep:** Strongest narrative pacing and clean transitions; weakest in word count and lack of "flesh" in the internal monologue.
+## Scene 1 — Variants: chat-large (1449w, 100/100), prose-12b (1579w, 100/100), author-deep (1592w, 100/100)
+- **Draft 1 (chat-large):** Strongest at atmospheric world-building ("apologetic grey," "liminal space") and the "CEO" persona for Bramble; however, it leans slightly heavy on the internal monologue regarding the boardroom.
+- **Draft 2 (prose-12b):** Strongest at tactile sensory details ("liquid hiss," "metallic" scent) and the kitchen transition; it suffers from slight repetition of the "line in the sand" metaphor.
+- **Draft 3 (author-deep):** **MAJOR FAIL** on POV (uses 3rd person "she/her" throughout); contains "AI-slop" clichés in the conclusion ("pray that she didn't lose herself") and lacks the sharp, dry wit of Tessa’s voice.
 
-## Scene 2 — Variants: chat-large (1028w, 100/100), prose-12b (1264w, 94/100), author-deep (375w, 100/100)
-- **chat-large:** Strongest sensory: "Egyptian cotton to ripple like a disturbed pond" and the "demoted to second-in-command" dialogue. Weaknesses: The internal monologue regarding the "fortress crumbling" feels slightly repetitive and leans toward "AI-slop" in its phrasing of emotional shifts.
-- **prose-12b:** Strongest sensory: The "honey" light and the specific "compass rose" tattoo detail. Weaknesses: The "something worth fighting for" line feels a bit too much like a Hallmark movie script for this specific character dynamic.
-- **author-deep:** Strongest dialogue: "He’s a judge. He’s presiding over the court." Weaknesses: Too brief to meet the word count requirements and lacks the necessary internal tension regarding their professional roles.
+## Scene 2 — Variants: chat-large (1581w, 100/100), prose-12b (666w, 100/100), author-deep (229w, 100/100)
+- **chat-large:** Strongest: The internal monologue regarding the "no-feelings pact" and the "fortress crumbling" provides excellent psychological depth. Weakness: Repetitive phrasing regarding the "line in the sand."
+- **prose-12b:** Strongest: The "bespoke" vs. "off-the-peg" wordplay perfectly captures the agency-adjacent wit of the characters. Weakness: The ending leans slightly too far into "Hallmark" summary territory.
+- **author-deep:** Strongest: The auditory "thump" and "whump" sounds and the "presiding over the court" dialogue are sharp and punchy. Weakness: Too brief to sustain the required scene length.
 
-## Scene 3 — Variants: chat-large (1337w, 100/100), prose-12b (782w, 100/100)
-- **Draft 1 (chat-large):** Strongest on the psychological "work-wife" vs. "weekend-lover" friction and the sharp, professional internal monologue of a Senior Account Director; weakest on physical progression and the "Bramble" element.
-- **Draft 2 (prose-12b):** Strongest on the tactile transition to the kitchen and the domestic ritual of the kettle/kibble; weakest on internal depth and contains banned "Hallmark" clichés and "shiver down my spine" US-isms.
+## Scene 3 — Variants: chat-large (1341w, 100/100), prose-12b (853w, 100/100), author-deep (1150w, 100/100)
+- **chat-large:** Strongest: The sophisticated "work-wife/weekend-lover" compartmentalisation and the "HR nightmare" anxiety. Weakness: Slightly over-reliant on the "suit of armour" metaphor.
+- **prose-12b:** Strongest: The auditory texture of the rain on the skylight and the "beautiful woman" flirtation. Weakness: Repetitive "rain" descriptions and a slightly more "Hallmark" tone.
+- **author-deep:** Strongest: The psychological depth of the "procedural habit" and the specific "Manchester lilt" in Callum's voice. Weakness: Lacks the sensory "rain" opening found in the other drafts.
 
-## Scene 4 — Variants: chat-large (1052w, 100/100), prose-12b (839w, 100/100), author-deep (1811w, 100/100)
-Judge (chat-large) failed (Server disconnected without sending a response.); selected best draft (chat-large).
+## Scene 4 — Variants: chat-large (1473w, 100/100), prose-12b (1047w, 100/100), author-deep (299w, 100/100)
+- **chat-large:** Strongest sensory grounding (Egyptian cotton, silk robe, "grey-blue light") and atmospheric "London Sunday" vibes; weakest in slightly "purple" prose and repetitive metaphorical descriptions.
+- **prose-12b:** Strongest dialogue regarding the "glass box" of the office and the "do you regret it?" beat; weakest in repetitive "worth fighting for" sentiment and some "AI-slop" phrasing in the conclusion.
+- **author-deep:** Strongest "real-world" tension and the "let's not make it weird" line; weakest in length and lack of sensory texture.
 
-## Scene 5 — Variants: chat-large (1051w, 100/100), prose-12b (674w, 100/100), author-deep (455w, 100/100)
-Judge (chat-large) failed (All connection attempts failed); selected best draft (chat-large).
+## Scene 5 — Variants: chat-large (1578w, 100/100), prose-12b (1031w, 100/100), author-deep (1634w, 94/100)
+- **chat-large:** Strongest on the "procedural" anxiety of the London advertising world (HMRC/FCA references) and the "work-wife" internal monologue; weakest on the tactile "morningised" ritual.
+- **prose-12b:** Strongest on the physical "hand-finding" beat and the specific "morningised" Moleskine ritual; weakest on the internal professional tension.
+- **author-deep:** Strongest on the "threshold" imagery and the "procedural" background radiation; weakest on the sensory description of the bed's textures.

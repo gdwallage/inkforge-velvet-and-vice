@@ -1,5 +1,5 @@
 ---
-chapter_number: 9
+chapter_number: 6
 title: Lazy Morning Hands
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 09: Lazy Morning Hands
+---# Chapter 06: Lazy Morning Hands
 
 We didn't hurry onto our backs or chase some dramatic rush to the centre of the mattress. Instead, we stayed tangled sideways across the crumpled linen—my knee hooked loosely between his calves, his bare forearm braced over the curve of my waist while the grey skylight softened every angle in the room.
 

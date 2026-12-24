@@ -1,5 +1,5 @@
 ---
-chapter_number: 4
+chapter_number: 2
 title: The Unspoken Line
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 04: The Unspoken Line
+---# Chapter 02: The Unspoken Line
 
 The kettle clicked off with a sharp snap that neither of us moved to answer.
 

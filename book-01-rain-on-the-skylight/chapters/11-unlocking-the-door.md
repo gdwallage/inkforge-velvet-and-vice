@@ -1,5 +1,5 @@
 ---
-chapter_number: 19
+chapter_number: 11
 title: Unlocking the Door
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday early afternoon goodbye
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 19: Unlocking the Door
+---# Chapter 11: Unlocking the Door
 
 By half past one, the damp wool of Callum's jacket on the hallway hook had mostly stopped dripping onto the parquet floor.
 

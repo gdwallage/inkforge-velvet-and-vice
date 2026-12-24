@@ -1,5 +1,5 @@
 ---
-chapter_number: 20
+chapter_number: 12
 title: Page One of Eighty
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday dusk bookend
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 20: Page One of Eighty
+---# Chapter 12: Page One of Eighty
 
 Sunday dusk crept in early over Marylebone—slate-blue clouds flattening behind the chimney pots while streetlamps flickered awake along Chiltern Street one pale pool at a time.
 

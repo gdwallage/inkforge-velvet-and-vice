@@ -1,6 +1,6 @@
 ---
-chapter_number: 18
-title: Cold Water & Burnt Toast Round Two
+chapter_number: 10
+title: Cold Water & Burnt Toast
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday late morning aftercare
 heat_level: 2
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 18: Cold Water & Burnt Toast Round Two
+---# Chapter 10: Cold Water & Burnt Toast
 
 Ten minutes after the bedroom finally stopped spinning, we were both absurdly proud of ourselves for locating the floor.
 

@@ -1,5 +1,5 @@
 ---
-chapter_number: 17
+chapter_number: 9
 title: Release
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday midday peak intimacy
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 17: Release
+---# Chapter 09: Release
 
 For three slow breaths after I said his name, the only thing moving in the room was the thin shift of grey light across the skylight.
 

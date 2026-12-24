@@ -1,5 +1,5 @@
 ---
-chapter_number: 5
+chapter_number: 3
 title: Back Under the Duvet
 pov: Tessa Wren (1st Person)
 tone: Vanilla Romance · Sunday morning, no rush
@@ -10,9 +10,7 @@ status: ready
 published: true
 love_interest: Callum Reid
 tense: past
----
-
-# Chapter 05: Back Under the Duvet
+---# Chapter 03: Back Under the Duvet
 
 Rain had shifted from a rattle to a steady grey hush across the skylight by the time we made it back to the bedroom.
 
